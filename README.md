@@ -1,5 +1,7 @@
 # PianoLes
 
+[Nederlands](./) · [English](./en/) · [Deutsch](./de/) · [Français](./fr/) · [Español](./es/)
+
 PianoLes is een Android-app om zelfstandig piano te oefenen. De app helpt beginners en gevorderde spelers om noten te leren vinden, passages te herhalen en nauwkeuriger in de maat te spelen. Je kunt oefenen op een akoestische of digitale piano via de microfoon, of direct op het schermklavier.
 
 ## Hoe je oefent
