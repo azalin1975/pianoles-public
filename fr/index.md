@@ -8,6 +8,8 @@ description: Travaille le piano en autonomie avec une partition ou des notes qui
 
 [Nederlands](../) · [English](../en/) · [Deutsch](../de/) · [Français](./) · [Español](../es/) · [Politique de confidentialité](./privacy/)
 
+![PianoLes : travaille à ton rythme avec des notes qui défilent au-dessus du clavier.](../assets/pianoles-functieafbeelding.png)
+
 PianoLes est une application Android pour travailler le piano en autonomie. Elle aide les débutants et les pianistes expérimentés à trouver les notes, à répéter des passages et à jouer plus précisément en mesure. Tu peux jouer sur un piano acoustique ou numérique avec le microphone ou utiliser les touches à l’écran.
 
 ## Comment pratiquer
