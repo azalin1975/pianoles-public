@@ -25,6 +25,10 @@ Unter **Musikquellen** im App-Menü findest du für jedes Stück die Urheber, Au
 
 Die App nutzt Symbole aus [Font Awesome Free 7.3.1](https://fontawesome.com/) von Fonticons, Inc. unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Die SVG-Symbole wurden in Android-Vektorgrafiken umgewandelt. Die Notensymbole stammen aus [Bravura](https://github.com/steinbergmedia/bravura) von Steinberg Media Technologies GmbH unter der [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/).
 
+| ☕ Spendier mir einen Kaffee |
+| --- |
+| Ich entwickle PianoLes in meiner Freizeit. Am meisten freut mich, dass etwas, das ich selbst gemacht habe, dir dabei hilft, mit Spaß Klavier zu üben. Wenn du die App gern nutzt und mir einen Kaffee spendieren möchtest, kannst du das über [Ko-fi](https://ko-fi.com/alexvanniel) tun. Das ist völlig freiwillig: Du schaltest damit keine zusätzlichen Funktionen frei und kannst die App auch ohne einen Beitrag nutzen. <br><br> Viel Spaß beim Spielen!<br>Alex |
+
 ## Datenschutzerklärung
 
 Diese Erklärung gilt für **PianoLes für Android aus Google Play** und diese öffentliche Informationsseite. Alex van Niel ist der Herausgeber und Ansprechpartner für Datenschutzfragen. Du erreichst ihn unter [alexvanniel@gmail.com](mailto:alexvanniel@gmail.com).

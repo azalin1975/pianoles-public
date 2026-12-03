@@ -25,6 +25,10 @@ Open **Music sources** in the app menu to find each piece’s creator, edition o
 
 The app uses [Font Awesome Free 7.3.1](https://fontawesome.com/) icons by Fonticons, Inc. under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The SVG icons were converted to Android vector drawables. Music symbols use [Bravura](https://github.com/steinbergmedia/bravura) by Steinberg Media Technologies GmbH under the [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/).
 
+| ☕ Buy me a coffee |
+| --- |
+| I build PianoLes in my spare time. What I enjoy most is knowing that something I made can help you enjoy practising the piano. If you like using the app and fancy buying me a coffee, you can do so on [Ko-fi](https://ko-fi.com/alexvanniel). It’s entirely optional: tipping doesn’t unlock extra features, and you don’t need to contribute to use the app. <br><br> Happy playing!<br>Alex |
+
 ## Privacy policy
 
 This policy covers **PianoLes for Android from Google Play** and this public information page. Alex van Niel is the publisher and privacy contact. You can reach him at [alexvanniel@gmail.com](mailto:alexvanniel@gmail.com).

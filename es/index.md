@@ -25,6 +25,10 @@ En **Fuentes musicales**, dentro del menú de la aplicación, figuran, para cada
 
 La aplicación usa iconos de [Font Awesome Free 7.3.1](https://fontawesome.com/), de Fonticons, Inc., con licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Los SVG se convirtieron en recursos vectoriales de Android. Los símbolos musicales usan [Bravura](https://github.com/steinbergmedia/bravura), de Steinberg Media Technologies GmbH, con la licencia [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/).
 
+| ☕ Invítame a un café |
+| --- |
+| Desarrollo PianoLes en mi tiempo libre. Lo que más me gusta es saber que algo que he creado puede ayudarte a disfrutar practicando piano. Si te gusta usar la aplicación y te apetece invitarme a un café, puedes hacerlo en [Ko-fi](https://ko-fi.com/alexvanniel). Es totalmente voluntario: no desbloquea funciones adicionales y no tienes que aportar nada para usar la aplicación. <br><br> ¡Que disfrutes tocando!<br>Alex |
+
 ## Política de privacidad
 
 Esta política se aplica a **PianoLes para Android en Google Play** y a esta página pública de información. Alex van Niel es el editor y el contacto para consultas de privacidad. Puedes escribirle a [alexvanniel@gmail.com](mailto:alexvanniel@gmail.com).
