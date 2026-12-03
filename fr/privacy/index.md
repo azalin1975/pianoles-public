@@ -1,0 +1,40 @@
+---
+title: "Politique de confidentialité | PianoLes"
+lang: fr
+---
+
+# Politique de confidentialité
+
+[Nederlands](../../privacy/) · [English](../../en/privacy/) · [Deutsch](../../de/privacy/) · **Français** · [Español](../../es/privacy/)
+
+[Retour à PianoLes](../)
+
+Cette politique s’applique à **PianoLes pour Android sur Google Play** et à cette page d’information publique. Alex van Niel est l’éditeur et le contact pour les questions de confidentialité. Tu peux le joindre à [alexvanniel@gmail.com](mailto:alexvanniel@gmail.com).
+
+## Données sur ton appareil
+
+PianoLes fonctionne sans compte. L’application traite tes données de pratique sur ton appareil. Elle n’utilise ni publicité ni SDK d’analyse et n’envoie ni son, ni fichiers, ni réglages, ni résultats à l’éditeur, à des annonceurs ou à des partenaires.
+
+- **Microphone.** Si tu choisis le microphone et autorises l’accès dans Android, PianoLes analyse le son pendant la pratique pour reconnaître les notes et le moment où elles sont jouées. L’application ne conserve ni ne transmet le son du microphone. Tu peux utiliser les touches à l’écran et retirer l’autorisation à tout moment dans les réglages d’Android.
+- **Données de pratique.** L’application conserve la date et la durée active, le morceau ou le passage, le tempo, la main et le mode de pratique choisis, la méthode de saisie, l’état de la tentative, le score et les données de rythme et de frappe disponibles. Ces données servent à afficher les résultats, l’historique et les records personnels.
+- **Réglages et musique importée.** L’application mémorise la langue et les préférences de pratique et de son. Si tu importes un fichier MIDI ou audio pris en charge, elle le traite sur ton appareil et garde une copie locale ainsi que les informations du fichier pour une utilisation ultérieure.
+
+## Conservation, export et suppression
+
+Les données locales restent disponibles tant qu’elles se trouvent dans le stockage de l’application. Tu peux retirer la musique importée de ta bibliothèque. Pour effacer les données locales, supprime les données de PianoLes dans Android ou désinstalle l’application.
+
+La rubrique **Données d’entraînement** du menu permet d’exporter et de réimporter un fichier JSON avec ton historique et tes records. Tu choisis où conserver le fichier et avec qui le partager. Si tu choisis un dossier dans le cloud ou un autre service de stockage, ce fournisseur traite la copie selon ses propres conditions. Tu gères et supprimes séparément les copies exportées et les fichiers musicaux d’origine.
+
+## Google Play, cette page et liens externes
+
+Google traite des données pour les fonctions de Play, comme les téléchargements et les mises à jour. GitHub Pages héberge cette page et GitHub journalise l’adresse IP des visiteurs à des fins de sécurité. Les sites externes appliquent leur propre politique de confidentialité. [Politique de Google](https://policies.google.com/privacy?hl=fr) · [Collecte de données de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) · [Déclaration de confidentialité de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+
+## Contact par e-mail
+
+Si tu écris à l’éditeur, il utilise ton adresse, ton message et les éventuelles pièces jointes pour répondre et assurer le suivi nécessaire. La base juridique est l’intérêt légitime à traiter les demandes et à fournir de l’assistance, ou une obligation légale lorsqu’elle s’applique. Tu peux poser une question sans envoyer de fichier de pratique ni d’audio.
+
+Gmail héberge la boîte de réception. Les messages sont conservés le temps nécessaire au traitement et au suivi. Une obligation légale de conservation ou un litige en cours peut nécessiter une durée plus longue. La politique de Google détaille ses traitements, les transferts internationaux et les garanties applicables. [Politique de Google](https://policies.google.com/privacy?hl=fr)
+
+## Tes droits
+
+Selon les cas, tu peux demander l’accès à tes données personnelles traitées par l’éditeur, leur rectification, leur effacement, la limitation du traitement ou leur portabilité. Tu peux aussi t’opposer au traitement fondé sur un intérêt légitime. Adresse ta demande à [alexvanniel@gmail.com](mailto:alexvanniel@gmail.com). Pour les données présentes sur ton appareil, utilise les options d’export et de suppression décrites ci-dessus. Tu peux déposer une réclamation auprès de l’autorité néerlandaise de protection des données. [Autoriteit Persoonsgegevens](https://autoriteitpersoonsgegevens.nl/nl/zelf-doen/privacyrechten/klacht-over-gebruik-persoonsgegevens)
