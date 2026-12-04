@@ -6,7 +6,7 @@ description: Übe selbstständig Klavier mit Noten oder fallenden Notenbalken. I
 
 # PianoLes
 
-[Nederlands](../) · [English](../en/) · [Deutsch](./) · [Français](../fr/) · [Español](../es/) · [Datenschutzerklärung](./privacy/) · [Roadmap](./roadmap/)
+[Nederlands](../) · [English](../en/) · [Deutsch](./) · [Français](../fr/) · [Español](../es/) · [Datenschutzerklärung](./privacy/) · [Roadmap](./roadmap/) · [Funktionen](./features/)
 
 ![PianoLes: Übe in deinem eigenen Tempo mit fallenden Noten über einer Klaviatur.](../assets/pianoles-feature-de.webp)
 
@@ -38,3 +38,7 @@ Die App nutzt Symbole aus [Font Awesome Free 7.3.1](https://fontawesome.com/) vo
 ## Roadmap
 
 [Geplante Funktionen ansehen →](./roadmap/)
+
+## Funktionen
+
+[Alle Funktionen ansehen →](./features/)

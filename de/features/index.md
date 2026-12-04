@@ -1,0 +1,45 @@
+---
+title: "Funktionen | PianoLes"
+lang: de
+---
+
+# Funktionen
+
+[Nederlands](../../features/) · [English](../../en/features/) · **Deutsch** · [Français](../../fr/features/) · [Español](../../es/features/)
+
+[Zurück zu PianoLes](../)
+
+Das kannst du jetzt mit PianoLes tun.
+
+## Üben und anhören
+
+- Wähle aus 71 Stücken in fünf Schwierigkeitsstufen. Suche nach Titel oder Komponist und höre dir die Aufführung vor dem Üben an.
+- Spiele nach Noten oder fallenden Notenbalken. Beim Üben hilft dir ein Positionszeiger oder eine Notenmarkierung, die Stelle im Stück zu finden.
+- Übe je nach Stück mit einer oder beiden Händen oder spiele alle Noten. Bei geeigneten Stücken kannst du eine Übungsphrase mit einem eigenen Ziel und gegebenenfalls eine Hand auswählen.
+- Spiele mit mehreren Fingern auf der Bildschirmklaviatur oder nutze das Mikrofon für dein akustisches oder digitales Klavier.
+
+## Übung einstellen
+
+- Wähle **Geführtes Üben**, wenn PianoLes auf die richtigen Tasten warten soll, oder **Im Tempo spielen**, wenn das Stück durchlaufen soll.
+- Stelle das Tempo zwischen einem Viertel und dem Zweieinhalbfachen des Originals ein. Den dreisekündigen Vorzähler kannst du ein- oder ausschalten.
+- Zeige Notennamen und Markierungen an und gib den relevanten Übungstasten bei Bedarf mehr Platz.
+- Regle die Lautstärke deiner Stimme und der Begleitung getrennt oder schalte sie stumm.
+
+## Rückmeldung und Fortschritt
+
+- Sieh beim Pausieren und am Ende, welche Anschläge zu früh, zu spät, fehlend oder zusätzlich waren. Die Mikrofonerkennung liefert Schätzwerte, besonders bei Akkorden.
+- Für abgeschlossene Versuche erhältst du Punkte und gegebenenfalls eine Medaille. Deine Bestleistungen findest du unter **Bestleistungen und Medaillen**.
+- Über das Diagrammsymbol neben **Menü** siehst du die Punktzahlen vergleichbarer Übungsvarianten. Sieh frühere Versuche, aktive Übungszeit, Timing, Fehlerquoten und oft schwierige Takte ein.
+- Bei einem vorgeschlagenen schwierigen Übergang öffnest du zwei Takte mit Anlauf. Wähle dein Übungstempo und spiele anschließend das ganze Stück im Tempo deiner früheren Versuche, um dein Timing zu vergleichen.
+
+## Eigene Musik und Übungsdaten
+
+- Importiere MP3-, WAV- und MIDI-Dateien in **Meine Musik**. Bei Audioaufnahmen funktioniert die Melodieerkennung am besten mit jeweils einem Ton. MIDI-Dateien können auch Akkorde enthalten.
+- Übungsverlauf und Einstellungen bleiben lokal gespeichert. PianoLes speichert keine Mikrofonaufnahmen.
+- Exportiere und importiere Übungsverlauf, Punkte, Timing und Bestleistungen als JSON. Vor dem Import siehst du den Inhalt, und der höchste Rekord pro Variante bleibt erhalten.
+
+## PianoLes verwenden
+
+- Übe offline ohne Konto. Die Oberfläche passt sich an Hoch- und Querformat an. Unter Android bleibt der Bildschirm beim Üben eingeschaltet.
+- Wähle Niederländisch, Englisch, Deutsch, Französisch, Spanisch oder die Systemsprache. Eine kurze Einführung zeigt die wichtigsten Bedienelemente.
+- Unter **Musikquellen** findest du zu jedem Stück Urheber, Quelle, Lizenz und Bearbeitungen, auch offline.
