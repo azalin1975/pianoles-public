@@ -1,0 +1,49 @@
+---
+title: "Roadmap | PianoLes"
+lang: en
+---
+
+# Roadmap
+
+[Nederlands](../../roadmap/) · **English** · [Deutsch](../../de/roadmap/) · [Français](../../fr/roadmap/) · [Español](../../es/roadmap/)
+
+[Back to PianoLes](../)
+
+These are PianoLes’s outstanding plans. Priorities may change.
+
+## Focused practice
+
+- Extend backup and restore to settings, optionally imported music, and later skill levels and rewards. Preview what will be restored.
+- Choose the first and last bar to practise while keeping the selected hand mode.
+- Loop a selected passage automatically.
+- Check the microphone or MIDI connection before practice and see which notes PianoLes recognises.
+
+## Personal guidance and new ways to practise
+
+- Extend adaptive suggestions to more error patterns, practice phrases and hand modes.
+- Offer a daily five-minute practice session with one goal and a short review.
+- Reward measurable reductions in errors across comparable attempts.
+- Reward milestones such as playing with both hands for the first time or reaching the original tempo.
+- Offer short beginner lessons with optional fingering for the first exercises.
+- Add an audible metronome and a visual bar pulse.
+- Support USB MIDI as live input on Android and in browsers with Web MIDI.
+
+## Further development
+
+- Offer optional fingering across the wider music catalogue, tailored to the practice part and hand mode.
+- Offer an optional initial assessment of note accuracy, rhythm and two-hand coordination.
+- Continuously estimate the learner’s skill level and rank.
+- Optionally raise the tempo after several successful repeats, with a way to return to the previous tempo.
+- Revisit mastered passages after a few days to see what the learner remembers.
+- Practise neighbouring passages together, with attention to the transition.
+- Turn recurring mistakes into short, focused exercises.
+- Gradually reduce cues in familiar passages and let learners turn them back on.
+- Offer separate exercises for sight-reading, rhythm, ear training, scales and arpeggios.
+
+## First Google Play release
+
+- Check current Play requirements and test a clean installation on Android 16 and the oldest supported version.
+- Sign the final Android App Bundle and plan the transition for existing APK users.
+- Review and finalise the privacy policy and store disclosures.
+- Check music rights in the distribution countries and audit the release credits.
+- Finalise the developer account, store listing and production access, and decide where and how to distribute the app.

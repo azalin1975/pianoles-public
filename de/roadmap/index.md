@@ -1,0 +1,49 @@
+---
+title: "Roadmap | PianoLes"
+lang: de
+---
+
+# Roadmap
+
+[Nederlands](../../roadmap/) · [English](../../en/roadmap/) · **Deutsch** · [Français](../../fr/roadmap/) · [Español](../../es/roadmap/)
+
+[Zurück zu PianoLes](../)
+
+Diese Vorhaben für PianoLes stehen noch aus. Die Reihenfolge kann sich ändern.
+
+## Gezieltes Üben
+
+- Sicherung und Wiederherstellung auf Einstellungen, optional eigene Musik und später auch Spielniveau und Belohnungen ausweiten. Vorab anzeigen, welche Daten wiederhergestellt werden.
+- Den ersten und letzten Übungstakt selbst wählen und dabei die Handeinstellung beibehalten.
+- Einen ausgewählten Abschnitt automatisch wiederholen.
+- Vor dem Üben Mikrofon oder MIDI-Verbindung prüfen und anzeigen, welche Noten PianoLes erkennt.
+
+## Persönliche Begleitung und neue Übungsformen
+
+- Adaptive Vorschläge auf weitere Fehlermuster, Übungsphrasen und Handeinstellungen ausweiten.
+- Eine tägliche Fünf-Minuten-Übung mit einem Ziel und einem kurzen Rückblick anbieten.
+- Nachweisbar weniger Fehler in vergleichbaren Versuchen belohnen.
+- Meilensteine belohnen, etwa das erste Spielen mit beiden Händen oder das Erreichen des Originaltempos.
+- Kurze Anfängerlektionen mit optionalem Fingersatz für die ersten Übungen anbieten.
+- Ein hörbares Metronom und eine sichtbare Taktanzeige ergänzen.
+- USB-MIDI als Live-Eingabe unter Android und in Browsern mit Web MIDI unterstützen.
+
+## Vertiefung
+
+- Für weitere Stücke der Musikbibliothek einen optionalen Fingersatz anbieten, abgestimmt auf Übungsstimme und Handeinstellung.
+- Einen freiwilligen Einstiegstest für Notengenauigkeit, Rhythmus und Koordination beider Hände anbieten.
+- Spielniveau und Rang fortlaufend einschätzen.
+- Das Tempo nach mehreren gelungenen Wiederholungen auf Wunsch automatisch erhöhen und das Zurückschalten ermöglichen.
+- Bereits beherrschte Passagen nach einigen Tagen erneut anbieten, um zu sehen, was im Gedächtnis geblieben ist.
+- Benachbarte Abschnitte gemeinsam üben und dabei auf den Übergang achten.
+- Aus wiederkehrenden Fehlern kurze, gezielte Übungen machen.
+- Hinweise in vertrauten Passagen schrittweise reduzieren und jederzeit wieder einschaltbar machen.
+- Eigenständige Übungen für Blattspiel, Rhythmus, Gehörbildung, Tonleitern und Arpeggien anbieten.
+
+## Erste Veröffentlichung bei Google Play
+
+- Aktuelle Play-Anforderungen prüfen und eine Neuinstallation unter Android 16 sowie unter der ältesten unterstützten Version testen.
+- Das endgültige Android App Bundle signieren und den Umstieg für bestehende APK-Nutzende vorbereiten.
+- Datenschutzerklärung und Angaben im Store prüfen und abschließen.
+- Musikrechte für die Vertriebsländer und Quellenangaben in der Veröffentlichung prüfen.
+- Entwicklerkonto, Store-Eintrag und Produktionszugang abschließen und über die Vertriebsform entscheiden.

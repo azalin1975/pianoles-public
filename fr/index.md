@@ -6,7 +6,7 @@ description: Travaille le piano en autonomie avec une partition ou des notes qui
 
 # PianoLes
 
-[Nederlands](../) · [English](../en/) · [Deutsch](../de/) · [Français](./) · [Español](../es/) · [Politique de confidentialité](./privacy/)
+[Nederlands](../) · [English](../en/) · [Deutsch](../de/) · [Français](./) · [Español](../es/) · [Politique de confidentialité](./privacy/) · [Feuille de route](./roadmap/)
 
 ![PianoLes : travaille à ton rythme avec des notes qui défilent au-dessus du clavier.](../assets/pianoles-feature-fr.webp)
 
@@ -34,3 +34,7 @@ L’application utilise les icônes de [Font Awesome Free 7.3.1](https://fontawe
 ## Politique de confidentialité
 
 [Lire la politique de confidentialité complète →](./privacy/)
+
+## Feuille de route
+
+[Voir les nouveautés prévues →](./roadmap/)

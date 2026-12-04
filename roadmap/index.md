@@ -1,0 +1,49 @@
+---
+title: "Roadmap | PianoLes"
+lang: nl
+---
+
+# Roadmap
+
+**Nederlands** · [English](../en/roadmap/) · [Deutsch](../de/roadmap/) · [Français](../fr/roadmap/) · [Español](../es/roadmap/)
+
+[Terug naar PianoLes](../)
+
+Dit zijn de openstaande plannen voor PianoLes. De volgorde kan veranderen.
+
+## Gericht oefenen
+
+- Back-up en herstel uitbreiden met instellingen, optioneel eigen muziek en later ook niveau en beloningen. Vóór herstel tonen welke gegevens worden teruggezet.
+- Zelf een begin- en eindmaat kiezen met behoud van de handmodus.
+- Een gekozen fragment automatisch laten herhalen.
+- Vóór het oefenen de microfoon of MIDI-verbinding testen en tonen welke noten PianoLes herkent.
+
+## Persoonlijke begeleiding en nieuwe oefenvormen
+
+- Adaptieve oefeningen voorstellen voor meer foutpatronen, oefenfrasen en handmodi.
+- Een dagelijks oefenblokje van vijf minuten aanbieden met één doel en een korte terugblik.
+- Aantoonbaar minder fouten belonen op basis van vergelijkbare pogingen.
+- Mijlpalen belonen, zoals voor het eerst met beide handen spelen of het oorspronkelijke tempo halen.
+- Korte beginnerslessen aanbieden met optionele vingerzetting bij de eerste oefeningen.
+- Een hoorbare metronoom en een visuele maatpuls toevoegen.
+- USB-MIDI als live invoer ondersteunen op Android en in browsers met Web MIDI.
+
+## Verdieping
+
+- Optionele vingerzetting aanbieden voor de bredere muziekcatalogus, afgestemd op oefenpartij en handmodus.
+- Een optionele nulmeting aanbieden voor nootnauwkeurigheid, ritme en tweehandscoördinatie.
+- Het niveau en de rang van de leerling doorlopend inschatten.
+- Het tempo optioneel automatisch verhogen na meerdere geslaagde herhalingen, met de mogelijkheid terug te schakelen.
+- Beheerste passages na een paar dagen opnieuw aanbieden om te zien wat is blijven hangen.
+- Aangrenzende fragmenten samen oefenen, met aandacht voor de overgang.
+- Van terugkerende foutpatronen korte, gerichte oefeningen maken.
+- Bij bekende passages geleidelijk minder aanwijzingen geven, met een optie om ze weer aan te zetten.
+- Losse oefeningen aanbieden voor van blad spelen, ritme, gehoortraining, toonladders en arpeggio’s.
+
+## Eerste Google Play-release
+
+- De actuele Play-eisen controleren en een schone installatie testen op Android 16 en de oudste ondersteunde versie.
+- De definitieve Android App Bundle ondertekenen en de overstap voor bestaande APK-gebruikers regelen.
+- De privacyverklaring en winkelverklaringen controleren en afronden.
+- De muziekrechten voor de distributielanden en de credits in de release controleren.
+- Het ontwikkelaarsaccount, de winkelvermelding en de productietoegang afronden en kiezen waar en hoe de app wordt aangeboden.

@@ -6,7 +6,7 @@ description: Practica piano por tu cuenta con partituras o notas que caen. Conoc
 
 # PianoLes
 
-[Nederlands](../) · [English](../en/) · [Deutsch](../de/) · [Français](../fr/) · [Español](./) · [Política de privacidad](./privacy/)
+[Nederlands](../) · [English](../en/) · [Deutsch](../de/) · [Français](../fr/) · [Español](./) · [Política de privacidad](./privacy/) · [Hoja de ruta](./roadmap/)
 
 ![PianoLes: practica a tu ritmo con notas que caen sobre el teclado.](../assets/pianoles-feature-es.webp)
 
@@ -34,3 +34,7 @@ La aplicación usa iconos de [Font Awesome Free 7.3.1](https://fontawesome.com/)
 ## Política de privacidad
 
 [Leer la política de privacidad completa →](./privacy/)
+
+## Hoja de ruta
+
+[Ver las mejoras previstas →](./roadmap/)
