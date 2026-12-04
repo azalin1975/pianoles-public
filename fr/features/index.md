@@ -1,0 +1,45 @@
+---
+title: "Fonctionnalités | PianoLes"
+lang: fr
+---
+
+# Fonctionnalités
+
+[Nederlands](../../features/) · [English](../../en/features/) · [Deutsch](../../de/features/) · **Français** · [Español](../../es/features/)
+
+[Retour à PianoLes](../)
+
+Voici ce que tu peux faire dès maintenant avec PianoLes.
+
+## Pratiquer et écouter
+
+- Choisis parmi 71 morceaux répartis sur cinq niveaux. Recherche un titre ou un compositeur et écoute l’interprétation avant de jouer.
+- Joue sur partition ou avec les notes défilantes. Un curseur ou un repère de note t’aide à garder ta place pendant la pratique.
+- Travaille à une main, à deux mains ou joue toutes les notes selon le morceau. Lorsque c’est possible, choisis une phrase avec un objectif précis et sélectionne la main à travailler.
+- Utilise le clavier tactile avec plusieurs doigts ou laisse PianoLes écouter ton piano acoustique ou numérique via le microphone.
+
+## Régler la pratique
+
+- En **Entraînement guidé**, PianoLes attend les bonnes touches. En mode **Jouer au tempo**, le morceau continue.
+- Règle le tempo entre un quart et deux fois et demie la vitesse d’origine. Tu peux activer ou désactiver le décompte de trois secondes.
+- Affiche le nom des notes et les repères visuels. Agrandis si nécessaire les touches utiles pour l’exercice.
+- Règle séparément le volume de ta partie et de l’accompagnement, ou coupe-les.
+
+## Retours et progression
+
+- Pendant une pause ou à la fin, repère les notes jouées trop tôt, trop tard, manquées ou ajoutées. La reconnaissance par microphone reste une estimation, surtout pour les accords.
+- Après une tentative terminée, obtiens un score et éventuellement une médaille. Consulte tes records personnels dans **Records et médailles**.
+- Utilise l’icône du graphique à côté de **Menu** pour suivre tes scores par variante comparable. Consulte les tentatives précédentes, le temps de pratique actif, la précision rythmique, le taux d’erreurs et les mesures souvent difficiles.
+- Si PianoLes te propose une transition difficile, ouvre deux mesures avec une mesure d’approche. Choisis ton tempo, puis rejoue le morceau entier au tempo de tes tentatives précédentes pour comparer ta précision rythmique.
+
+## Ta musique et tes données de pratique
+
+- Importe des fichiers MP3, WAV ou MIDI dans **Ma musique**. Pour l’audio, la reconnaissance de la mélodie fonctionne mieux avec une seule note à la fois. Les fichiers MIDI peuvent aussi contenir des accords.
+- L’historique de pratique et les réglages sont conservés localement. PianoLes ne conserve aucun enregistrement du microphone.
+- Exporte ou importe l’historique, les scores, la précision rythmique et les records personnels au format JSON. Le contenu s’affiche avant l’importation, et le meilleur score de chaque variante est conservé.
+
+## Utiliser PianoLes
+
+- Pratique hors ligne et sans compte. L’interface s’adapte aux orientations portrait et paysage. Sur Android, l’écran reste allumé pendant la pratique.
+- Choisis le néerlandais, l’anglais, l’allemand, le français, l’espagnol ou la langue du système. Une courte visite présente les commandes principales.
+- Consulte pour chaque morceau l’auteur, la source, la licence et les adaptations dans **Sources musicales**, même hors ligne.

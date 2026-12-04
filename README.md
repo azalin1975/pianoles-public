@@ -1,6 +1,6 @@
 # PianoLes
 
-[Nederlands](./) · [English](./en/) · [Deutsch](./de/) · [Français](./fr/) · [Español](./es/) · [Privacyverklaring](./privacy/) · [Roadmap](./roadmap/)
+[Nederlands](./) · [English](./en/) · [Deutsch](./de/) · [Français](./fr/) · [Español](./es/) · [Privacyverklaring](./privacy/) · [Roadmap](./roadmap/) · [Functies](./features/)
 
 ![PianoLes: oefen op je eigen tempo met vallende noten boven een pianoklavier.](./assets/pianoles-functieafbeelding.png)
 
@@ -32,3 +32,7 @@ De app gebruikt pictogrammen uit [Font Awesome Free 7.3.1](https://fontawesome.c
 ## Roadmap
 
 [Bekijk de openstaande punten →](./roadmap/)
+
+## Functies
+
+[Bekijk alle functies →](./features/)
