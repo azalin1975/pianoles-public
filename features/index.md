@@ -14,6 +14,7 @@ Dit kun je nu met PianoLes doen.
 ## Oefenen en luisteren
 
 - Kies uit 71 stukken op vijf niveaus. Zoek op titel of componist en luister naar de uitvoering voordat je begint.
+- Oefen onder **Beginner** de toonladders van C en G majeur over één octaaf, omhoog en omlaag, één hand tegelijk. De oefenfrasen tonen de vingerzetting.
 - Speel vanaf bladmuziek of met vallende noten. Tijdens het oefenen helpt een leeslijn of nootmarkering je om je plaats te houden.
 - Oefen één hand, twee handen of alle noten, afhankelijk van het stuk. Bij geschikte stukken kies je een oefenfrase met een eigen oefendoel en zo mogelijk een hand.
 - Gebruik het schermklavier met meerdere vingers of laat PianoLes via de microfoon luisteren naar je akoestische of digitale piano.

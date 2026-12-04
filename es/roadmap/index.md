@@ -38,7 +38,7 @@ Estos son los planes pendientes de PianoLes. El orden puede cambiar.
 - Practicar juntos fragmentos contiguos, prestando atención a la transición.
 - Convertir los errores recurrentes en ejercicios breves y específicos.
 - Reducir de forma gradual las indicaciones en pasajes conocidos y permitir volver a activarlas.
-- Ofrecer ejercicios independientes de lectura a primera vista, ritmo, entrenamiento auditivo, escalas y arpegios.
+- Ofrecer ejercicios independientes de lectura a primera vista, ritmo, entrenamiento auditivo, más escalas y arpegios.
 
 ## Primera publicación en Google Play
 

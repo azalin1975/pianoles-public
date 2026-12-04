@@ -38,7 +38,7 @@ These are PianoLes’s outstanding plans. Priorities may change.
 - Practise neighbouring passages together, with attention to the transition.
 - Turn recurring mistakes into short, focused exercises.
 - Gradually reduce cues in familiar passages and let learners turn them back on.
-- Offer separate exercises for sight-reading, rhythm, ear training, scales and arpeggios.
+- Offer separate exercises for sight-reading, rhythm, ear training, more scales and arpeggios.
 
 ## First Google Play release
 
