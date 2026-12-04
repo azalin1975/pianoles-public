@@ -38,7 +38,7 @@ Dit zijn de openstaande plannen voor PianoLes. De volgorde kan veranderen.
 - Aangrenzende fragmenten samen oefenen, met aandacht voor de overgang.
 - Van terugkerende foutpatronen korte, gerichte oefeningen maken.
 - Bij bekende passages geleidelijk minder aanwijzingen geven, met een optie om ze weer aan te zetten.
-- Losse oefeningen aanbieden voor van blad spelen, ritme, gehoortraining, toonladders en arpeggio’s.
+- Losse oefeningen aanbieden voor van blad spelen, ritme, gehoortraining, meer toonladders en arpeggio’s.
 
 ## Eerste Google Play-release
 

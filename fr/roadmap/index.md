@@ -38,7 +38,7 @@ Voici les projets encore ouverts pour PianoLes. Leur ordre peut évoluer.
 - Travailler ensemble des passages voisins en prêtant attention à la transition.
 - Transformer les erreurs récurrentes en exercices courts et ciblés.
 - Réduire progressivement les indications dans les passages familiers et permettre de les réactiver.
-- Proposer des exercices de lecture à vue, de rythme, de formation de l’oreille, de gammes et d’arpèges.
+- Proposer des exercices de lecture à vue, de rythme, de formation de l’oreille, d’autres gammes et des arpèges.
 
 ## Première publication sur Google Play
 

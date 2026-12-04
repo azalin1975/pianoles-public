@@ -38,7 +38,7 @@ Diese Vorhaben für PianoLes stehen noch aus. Die Reihenfolge kann sich ändern.
 - Benachbarte Abschnitte gemeinsam üben und dabei auf den Übergang achten.
 - Aus wiederkehrenden Fehlern kurze, gezielte Übungen machen.
 - Hinweise in vertrauten Passagen schrittweise reduzieren und jederzeit wieder einschaltbar machen.
-- Eigenständige Übungen für Blattspiel, Rhythmus, Gehörbildung, Tonleitern und Arpeggien anbieten.
+- Eigenständige Übungen für Blattspiel, Rhythmus, Gehörbildung, weitere Tonleitern und Arpeggien anbieten.
 
 ## Erste Veröffentlichung bei Google Play
 
