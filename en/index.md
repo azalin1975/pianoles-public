@@ -6,7 +6,7 @@ description: Practise piano independently with sheet music or falling notes. Lea
 
 # PianoLes
 
-[Nederlands](../) · [English](./) · [Deutsch](../de/) · [Français](../fr/) · [Español](../es/) · [Privacy policy](./privacy/)
+[Nederlands](../) · [English](./) · [Deutsch](../de/) · [Français](../fr/) · [Español](../es/) · [Privacy policy](./privacy/) · [Roadmap](./roadmap/)
 
 ![PianoLes: practise at your own pace with falling notes above a piano keyboard.](../assets/pianoles-feature-en.webp)
 
@@ -34,3 +34,7 @@ The app uses [Font Awesome Free 7.3.1](https://fontawesome.com/) icons by Fontic
 ## Privacy policy
 
 [Read the full privacy policy →](./privacy/)
+
+## Roadmap
+
+[See what’s planned →](./roadmap/)
