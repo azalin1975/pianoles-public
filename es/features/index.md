@@ -14,7 +14,7 @@ Esto es lo que ya puedes hacer con PianoLes.
 ## Practicar y escuchar
 
 - Elige entre 71 piezas repartidas en cinco niveles. Busca por título o compositor y escucha la interpretación antes de tocar.
-- En **Principiante**, practica una octava de las escalas de do mayor y sol mayor, ascendente y descendente, con una mano cada vez. Las frases de práctica muestran la digitación.
+- En **Principiante**, practica una octava de las escalas de do mayor, sol mayor y fa mayor, ascendente y descendente, con una mano cada vez. Las frases de práctica muestran la digitación.
 - Toca siguiendo la partitura o las notas descendentes. Un cursor o un resaltado te ayuda a seguir el lugar de la pieza durante la práctica.
 - Practica con una mano, con ambas o con todas las notas, según la pieza. Cuando esté disponible, elige una frase con un objetivo concreto y selecciona la mano.
 - Toca el teclado en pantalla con varios dedos o deja que PianoLes escuche tu piano acústico o digital a través del micrófono.

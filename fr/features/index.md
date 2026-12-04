@@ -14,7 +14,7 @@ Voici ce que tu peux faire dès maintenant avec PianoLes.
 ## Pratiquer et écouter
 
 - Choisis parmi 71 morceaux répartis sur cinq niveaux. Recherche un titre ou un compositeur et écoute l’interprétation avant de jouer.
-- Sous **Débutant**, travaille les gammes de do majeur et de sol majeur sur une octave, en montant et en descendant, une main à la fois. Les passages d’exercice indiquent le doigté.
+- Sous **Débutant**, travaille les gammes de do majeur, de sol majeur et de fa majeur sur une octave, en montant et en descendant, une main à la fois. Les passages d’exercice indiquent le doigté.
 - Joue sur partition ou avec les notes défilantes. Un curseur ou un repère de note t’aide à garder ta place pendant la pratique.
 - Travaille à une main, à deux mains ou joue toutes les notes selon le morceau. Lorsque c’est possible, choisis une phrase avec un objectif précis et sélectionne la main à travailler.
 - Utilise le clavier tactile avec plusieurs doigts ou laisse PianoLes écouter ton piano acoustique ou numérique via le microphone.

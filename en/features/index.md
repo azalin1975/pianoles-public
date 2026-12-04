@@ -14,7 +14,7 @@ Here’s what you can do with PianoLes today.
 ## Practise and listen
 
 - Choose from 71 pieces across five difficulty levels. Search by title or composer and listen to a performance before playing.
-- Under **Beginner**, practise one octave of C major and G major up and down, one hand at a time. The practice sections show the fingering.
+- Under **Beginner**, practise one octave of C major, G major and F major up and down, one hand at a time. The practice sections show the fingering.
 - Follow sheet music or falling notes. A playhead or note marker helps you keep your place during practice.
 - Practise with one hand, both hands or all notes, depending on the piece. Where available, choose a practice phrase with a specific goal and select a hand.
 - Play the on-screen keyboard with several fingers, or let PianoLes listen to your acoustic or digital piano through the microphone.

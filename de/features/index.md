@@ -14,7 +14,7 @@ Das kannst du jetzt mit PianoLes tun.
 ## Üben und anhören
 
 - Wähle aus 71 Stücken in fünf Schwierigkeitsstufen. Suche nach Titel oder Komponist und höre dir die Aufführung vor dem Üben an.
-- Übe unter **Anfänger** die C-Dur- und G-Dur-Tonleitern über eine Oktave auf- und abwärts, jeweils mit einer Hand. Die Übungsabschnitte zeigen den Fingersatz.
+- Übe unter **Anfänger** die C-Dur-, G-Dur- und F-Dur-Tonleitern über eine Oktave auf- und abwärts, jeweils mit einer Hand. Die Übungsabschnitte zeigen den Fingersatz.
 - Spiele nach Noten oder fallenden Notenbalken. Beim Üben hilft dir ein Positionszeiger oder eine Notenmarkierung, die Stelle im Stück zu finden.
 - Übe je nach Stück mit einer oder beiden Händen oder spiele alle Noten. Bei geeigneten Stücken kannst du eine Übungsphrase mit einem eigenen Ziel und gegebenenfalls eine Hand auswählen.
 - Spiele mit mehreren Fingern auf der Bildschirmklaviatur oder nutze das Mikrofon für dein akustisches oder digitales Klavier.
