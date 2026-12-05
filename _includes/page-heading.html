@@ -24,7 +24,7 @@
       {%- elsif include.section -%}
         {%- assign destination = destination | append: include.section | append: "/" -%}
       {%- endif -%}
-      <a href="{{ destination | relative_url }}" lang="{{ language }}" hreflang="{{ language }}"{%- if language == current_language -%} aria-current="page"{%- endif -%}>{{ language_name | escape }}</a>
+      <a href="{{ destination | relative_url }}" lang="{{ language }}" hreflang="{{ language }}"{% if language == current_language %} aria-current="page"{% endif %}>{{ language_name | escape }}</a>
     {%- endfor -%}
   </nav>
 </div>
