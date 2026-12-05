@@ -9,15 +9,14 @@ lang: nl
 
 Dit kun je nu met PianoLes doen.
 
-## PianoLes in beeld
-
-{% include feature-screenshots.html captions="Vallende noten|Bladmuziek|Muziekbibliotheek|Timinganalyse" %}
-
 ## Oefenen en luisteren
 
 - Kies uit 71 stukken op vijf niveaus. Zoek op titel of componist en luister naar de uitvoering voordat je begint.
 - Oefen onder **Beginner** de toonladders van C, G en F majeur over één octaaf, omhoog en omlaag, één hand tegelijk. De oefenfrasen tonen de vingerzetting.
 - Speel vanaf bladmuziek of met vallende noten. Tijdens het oefenen helpt een leeslijn of nootmarkering je om je plaats te houden.
+
+{% include feature-screenshots.html items="0|1" captions="Vallende noten|Bladmuziek" %}
+
 - Oefen één hand, twee handen of alle noten, afhankelijk van het stuk. Bij geschikte stukken kies je een oefenfrase met een eigen oefendoel en zo mogelijk een hand.
 - Gebruik het schermklavier met meerdere vingers of laat PianoLes via de microfoon luisteren naar je akoestische of digitale piano.
 - Met toetsfocus krijgen de benodigde schermtoetsen meer ruimte. Op brede schermen staan linkerhandtoonladders volledig links en rechterhandtoonladders volledig rechts, ook met toetsfocus.
@@ -35,6 +34,9 @@ Dit kun je nu met PianoLes doen.
 ## Feedback en voortgang
 
 - Bekijk bij pauze en na afloop welke aanslagen vroeg, laat, gemist of extra waren. Microfoonherkenning is een schatting, vooral bij akkoorden.
+
+{% include feature-screenshots.html items="3" captions="Timinganalyse" %}
+
 - Krijg na een afgeronde poging een score en eventueel een medaille. Open **Records en medailles** om je persoonlijke records te bekijken.
 - Gebruik het grafiekicoon naast **Menu** om scores per vergelijkbare oefenvariant te zien. Bekijk eerdere pogingen, je actieve oefentijd, timing, foutpercentages en maten die vaak lastig zijn.
 - Open bij een voorgestelde lastige overgang twee maten met aanloop. Kies een oefentempo en speel daarna het hele stuk opnieuw op het tempo van je eerdere pogingen om je timing te vergelijken.
@@ -42,6 +44,9 @@ Dit kun je nu met PianoLes doen.
 ## Eigen muziek en oefengegevens
 
 - Importeer MP3-, WAV- en MIDI-bestanden in **Eigen muziek**. Bij audio werkt de melodieherkenning het best met één toon tegelijk. MIDI-bestanden kunnen ook akkoorden bevatten.
+
+{% include feature-screenshots.html items="2" captions="Muziekbibliotheek" %}
+
 - Je oefengeschiedenis en voorkeuren blijven lokaal bewaard. PianoLes bewaart geen microfoonopnamen.
 - Exporteer en importeer oefengeschiedenis, scores, timing en persoonlijke records als JSON. Je ziet vóór import wat het bestand bevat, en PianoLes behoudt het hoogste record per variant.
 
