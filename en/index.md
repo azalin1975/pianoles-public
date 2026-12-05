@@ -4,9 +4,20 @@ lang: en
 description: Practise piano independently with sheet music or falling notes. Learn about the Android app, its music sources and its privacy policy.
 ---
 
-# PianoLes
+<link rel="stylesheet" href="../assets/home-heading.css">
 
-[Nederlands](../) · [English](./) · [Deutsch](../de/) · [Français](../fr/) · [Español](../es/) · [Privacy policy](./privacy/) · [Roadmap](./roadmap/) · [Features](./features/) · [Music sources](./music-sources/)
+<div class="home-heading">
+  <h1>PianoLes</h1>
+  <nav class="home-languages" aria-label="Language selection">
+    <a href="../" lang="nl" hreflang="nl">Nederlands</a>
+    <a href="./" lang="en" hreflang="en" aria-current="page">English</a>
+    <a href="../de/" lang="de" hreflang="de">Deutsch</a>
+    <a href="../fr/" lang="fr" hreflang="fr">Français</a>
+    <a href="../es/" lang="es" hreflang="es">Español</a>
+  </nav>
+</div>
+
+[Privacy policy](./privacy/) · [Roadmap](./roadmap/) · [Features](./features/) · [Music sources](./music-sources/)
 
 ![PianoLes: practise at your own pace with falling notes above a piano keyboard.](../assets/pianoles-feature-en.webp)
 
