@@ -18,6 +18,7 @@ Esto es lo que ya puedes hacer con PianoLes.
 - Toca siguiendo la partitura o las notas descendentes. Un cursor o un resaltado te ayuda a seguir el lugar de la pieza durante la práctica.
 - Practica con una mano, con ambas o con todas las notas, según la pieza. Cuando esté disponible, elige una frase con un objetivo concreto y selecciona la mano.
 - Toca el teclado en pantalla con varios dedos o deja que PianoLes escuche tu piano acústico o digital a través del micrófono.
+- El enfoque del teclado da más espacio a las teclas de práctica en pantalla. En pantallas anchas, las escalas de mano izquierda quedan enteramente a la izquierda y las de mano derecha a la derecha, incluso con el enfoque del teclado.
 - Conecta un teclado digital por USB y elige **MIDI** para la práctica guiada o a tempo. Funciona en Android y en los navegadores compatibles con Web MIDI. Si se pierde la conexión, la práctica se pausa. Vuelve a conectar el teclado para continuar o elige otra entrada en el menú. Cuando PianoLes detecta un teclado tras estar sin entrada MIDI, selecciona **MIDI** automáticamente. Después puedes elegir otra entrada.
 - Abre el **Menú** para consultar los ajustes de práctica, el idioma y la información adicional en una ventana desplazable sobre el ejercicio.
 - Abre **Menú → Comenzar con PianoLes** para aprender a elegir una pieza, ajustar la práctica y consultar tu progreso.
