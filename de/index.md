@@ -6,7 +6,7 @@ description: Übe selbstständig Klavier mit Noten oder fallenden Notenbalken. I
 
 # PianoLes
 
-[Nederlands](../) · [English](../en/) · [Deutsch](./) · [Français](../fr/) · [Español](../es/) · [Datenschutzerklärung](./privacy/) · [Roadmap](./roadmap/) · [Funktionen](./features/)
+[Nederlands](../) · [English](../en/) · [Deutsch](./) · [Français](../fr/) · [Español](../es/) · [Datenschutzerklärung](./privacy/) · [Roadmap](./roadmap/) · [Funktionen](./features/) · [Musikquellen](./music-sources/)
 
 ![PianoLes: Übe in deinem eigenen Tempo mit fallenden Noten über einer Klaviatur.](../assets/pianoles-feature-de.webp)
 
