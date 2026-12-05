@@ -5,8 +5,6 @@ lang: es
 
 {% include page-heading.html title="Hoja de ruta" section="roadmap" %}
 
-[Volver a PianoLes](../)
-
 Estos son los planes pendientes de PianoLes. El orden puede cambiar.
 
 ## Práctica específica

@@ -5,8 +5,6 @@ lang: en
 
 {% include page-heading.html title="Privacy policy" section="privacy" %}
 
-[Back to PianoLes](../)
-
 This policy covers **PianoLes for Android from Google Play** and this public information page. Alex van Niel is the publisher and privacy contact. You can reach him at [alexvanniel@gmail.com](mailto:alexvanniel@gmail.com).
 
 ## Data on your device

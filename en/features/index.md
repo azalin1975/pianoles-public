@@ -5,8 +5,6 @@ lang: en
 
 {% include page-heading.html title="Features" section="features" %}
 
-[Back to PianoLes](../)
-
 Here’s what you can do with PianoLes today.
 
 ## Practise and listen

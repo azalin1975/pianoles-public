@@ -5,8 +5,6 @@ lang: en
 
 {% include page-heading.html title="Roadmap" section="roadmap" %}
 
-[Back to PianoLes](../)
-
 These are PianoLes’s outstanding plans. Priorities may change.
 
 ## Focused practice

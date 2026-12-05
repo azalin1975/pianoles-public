@@ -7,8 +7,6 @@ lang: de
 
 {% include page-heading.html title="Musikquellen" section="music-sources" %}
 
-[Zurück zu PianoLes](../)
-
 <p>Dieses Verzeichnis enthält die 71 mitgelieferten Stücke und sechs Tonleiterübungen. Die Lizenz gilt für die genannte Aufführung, Transkription oder Quellausgabe. Die Bibliothek nutzt ausschließlich Quellen, deren veröffentlichte Bedingungen die kommerzielle Weiterverwendung und die beschriebenen Bearbeitungen erlauben.</p>
 <p>PianoLes gibt die Notendaten mit einem eigenen Klavierklang wieder und leitet daraus eine vereinfachte Melodie sowie, falls möglich, eine zweihändige Fassung ab. Die Zeitangaben der Quelle werden in Hundertstelsekunden umgerechnet. Bei jedem Stück ist angegeben, ob es wiederholt, beschleunigt oder als Ausschnitt enthalten ist.</p>
 <h3>Lizenzbedingungen</h3>

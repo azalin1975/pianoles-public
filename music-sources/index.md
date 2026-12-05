@@ -7,8 +7,6 @@ lang: nl
 
 {% include page-heading.html title="Muziekbronnen" section="music-sources" %}
 
-[Terug naar PianoLes](../)
-
 <p>Dit overzicht bevat de 71 meegeleverde stukken en zes toonladderoefeningen. De licentie geldt voor de genoemde uitvoering, transcriptie of broneditie. Voor de catalogus worden alleen bronnen gebruikt waarvan de gepubliceerde voorwaarden commercieel hergebruik en de beschreven aanpassingen toestaan.</p>
 <p>PianoLes speelt de nootdata af met eigen pianoklank en leidt er een vereenvoudigde melodie- en eventueel tweehandslijn uit af. Brontiming wordt omgezet naar honderdsten van seconden. Waar een stuk herhaald, versneld of als fragment opgenomen is, staat dat bij het stuk.</p>
 <h3>Licentievoorwaarden</h3>

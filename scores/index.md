@@ -6,8 +6,6 @@ description: Download de drie eigen PianoLes-oefenpartituren en vind hun histori
 
 {% include page-heading.html title="PianoLes-partituren" section="scores" %}
 
-[Terug naar PianoLes](../)
-
 Deze JSON-bestanden bevatten de PianoLes-oefenbewerkingen van drie historische melodieën uit het publieke domein. Ze bevatten de speelnoten, partituur en waar beschikbaar de oefenfrasen. PianoLes heeft voor deze drie bewerkingen de melodie en baspartij zelf uitgewerkt. Bij de historische verwijzingen vind je de herkomst van de melodie.
 
 | Partituur downloaden | Componist en historische bron |
