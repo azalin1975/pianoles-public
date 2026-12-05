@@ -26,7 +26,6 @@ These are PianoLes’s outstanding plans. Priorities may change.
 - Reward milestones such as playing with both hands for the first time or reaching the original tempo.
 - Offer short beginner lessons with optional fingering for the first exercises.
 - Add an audible metronome and a visual bar pulse.
-- Support USB MIDI as live input on Android and in browsers with Web MIDI.
 
 ## Further development
 

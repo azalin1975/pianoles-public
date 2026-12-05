@@ -18,10 +18,13 @@ Voici ce que tu peux faire dès maintenant avec PianoLes.
 - Joue sur partition ou avec les notes défilantes. Un curseur ou un repère de note t’aide à garder ta place pendant la pratique.
 - Travaille à une main, à deux mains ou joue toutes les notes selon le morceau. Lorsque c’est possible, choisis une phrase avec un objectif précis et sélectionne la main à travailler.
 - Utilise le clavier tactile avec plusieurs doigts ou laisse PianoLes écouter ton piano acoustique ou numérique via le microphone.
+- Branche ton clavier numérique en USB et choisis **MIDI** pour la pratique guidée ou la pratique en rythme. Cette fonction est disponible sur Android et dans les navigateurs compatibles avec Web MIDI. Si la connexion est interrompue, l’exercice se met en pause. Rebranche ton clavier pour reprendre ou choisis une autre entrée dans le menu. Lorsque PianoLes détecte un clavier après une période sans entrée MIDI, l’application sélectionne automatiquement **MIDI**. Tu peux ensuite choisir une autre entrée.
+- Ouvre le **Menu** pour accéder aux réglages de pratique, à la langue et aux informations dans une fenêtre défilante au-dessus de l’exercice.
+- Ouvre **Menu → Commencer avec PianoLes** pour apprendre à choisir un morceau, à régler la pratique et à consulter ta progression.
 
 ## Régler la pratique
 
-- En **Entraînement guidé**, PianoLes attend les bonnes touches. En mode **Jouer au tempo**, le morceau continue.
+- En **Entraînement guidé**, PianoLes attend les bonnes touches. En mode **Jouer au tempo**, le morceau continue. Pendant la pratique, tu joues ta partie toi-même. Utilise **Écouter** pour l’entendre.
 - Règle le tempo entre un quart et deux fois et demie la vitesse d’origine. Tu peux activer ou désactiver le décompte de trois secondes.
 - Affiche le nom des notes et les repères visuels. Agrandis si nécessaire les touches utiles pour l’exercice.
 - Règle séparément le volume de ta partie et de l’accompagnement, ou coupe-les.

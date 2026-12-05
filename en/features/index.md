@@ -18,10 +18,13 @@ Here’s what you can do with PianoLes today.
 - Follow sheet music or falling notes. A playhead or note marker helps you keep your place during practice.
 - Practise with one hand, both hands or all notes, depending on the piece. Where available, choose a practice phrase with a specific goal and select a hand.
 - Play the on-screen keyboard with several fingers, or let PianoLes listen to your acoustic or digital piano through the microphone.
+- Connect a digital keyboard by USB and choose **MIDI** for guided practice or practice at tempo. This works on Android and in browsers that support Web MIDI. If the connection drops, practice pauses. Reconnect the keyboard to resume or choose another input in the menu. When a keyboard becomes available after no MIDI input was detected, PianoLes selects **MIDI** automatically. You can then choose a different input.
+- Open **Menu** to access practice settings, language and additional information in one scrollable window over the lesson.
+- Open **Menu → Getting started with PianoLes** to learn how to choose a piece, adjust practice settings and review your progress.
 
 ## Set up your practice
 
-- Choose **Guided practice** to wait for the right keys, or **Play at tempo** to keep the piece moving.
+- Choose **Guided practice** to wait for the right keys, or **Play at tempo** to keep the piece moving. During practice, you play your own part. Use **Listen** to hear it played back.
 - Set the tempo between a quarter and two and a half times the original speed. Turn the three-second count-in on or off.
 - Show note names and markers, and give the relevant practice keys more room when needed.
 - Adjust or mute your part and the backing track independently.

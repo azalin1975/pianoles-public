@@ -26,7 +26,6 @@ Voici les projets encore ouverts pour PianoLes. Leur ordre peut évoluer.
 - Récompenser des étapes comme jouer pour la première fois à deux mains ou atteindre le tempo d’origine.
 - Proposer de courtes leçons pour débutants avec un doigté facultatif pour les premiers exercices.
 - Ajouter un métronome sonore et un repère visuel de la pulsation.
-- Prendre en charge l’entrée MIDI USB en direct sur Android et dans les navigateurs compatibles avec Web MIDI.
 
 ## Approfondissement
 
