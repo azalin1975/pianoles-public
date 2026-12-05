@@ -1,6 +1,17 @@
-# PianoLes
+<link rel="stylesheet" href="./assets/home-heading.css">
 
-[Nederlands](./) · [English](./en/) · [Deutsch](./de/) · [Français](./fr/) · [Español](./es/) · [Privacyverklaring](./privacy/) · [Roadmap](./roadmap/) · [Functies](./features/) · [Muziekbronnen](./music-sources/)
+<div class="home-heading">
+  <h1>PianoLes</h1>
+  <nav class="home-languages" aria-label="Taalkeuze">
+    <a href="./" lang="nl" hreflang="nl" aria-current="page">Nederlands</a>
+    <a href="./en/" lang="en" hreflang="en">English</a>
+    <a href="./de/" lang="de" hreflang="de">Deutsch</a>
+    <a href="./fr/" lang="fr" hreflang="fr">Français</a>
+    <a href="./es/" lang="es" hreflang="es">Español</a>
+  </nav>
+</div>
+
+[Privacyverklaring](./privacy/) · [Roadmap](./roadmap/) · [Functies](./features/) · [Muziekbronnen](./music-sources/)
 
 ![PianoLes: oefen op je eigen tempo met vallende noten boven een pianoklavier.](./assets/pianoles-functieafbeelding.png)
 

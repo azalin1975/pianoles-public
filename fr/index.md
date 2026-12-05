@@ -4,9 +4,20 @@ lang: fr
 description: Travaille le piano en autonomie avec une partition ou des notes qui défilent. Découvre l’application Android, les sources musicales et la politique de confidentialité.
 ---
 
-# PianoLes
+<link rel="stylesheet" href="../assets/home-heading.css">
 
-[Nederlands](../) · [English](../en/) · [Deutsch](../de/) · [Français](./) · [Español](../es/) · [Politique de confidentialité](./privacy/) · [Feuille de route](./roadmap/) · [Fonctionnalités](./features/) · [Sources musicales](./music-sources/)
+<div class="home-heading">
+  <h1>PianoLes</h1>
+  <nav class="home-languages" aria-label="Choix de la langue">
+    <a href="../" lang="nl" hreflang="nl">Nederlands</a>
+    <a href="../en/" lang="en" hreflang="en">English</a>
+    <a href="../de/" lang="de" hreflang="de">Deutsch</a>
+    <a href="./" lang="fr" hreflang="fr" aria-current="page">Français</a>
+    <a href="../es/" lang="es" hreflang="es">Español</a>
+  </nav>
+</div>
+
+[Politique de confidentialité](./privacy/) · [Feuille de route](./roadmap/) · [Fonctionnalités](./features/) · [Sources musicales](./music-sources/)
 
 ![PianoLes : travaille à ton rythme avec des notes qui défilent au-dessus du clavier.](../assets/pianoles-feature-fr.webp)
 
