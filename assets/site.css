@@ -95,6 +95,15 @@ a:focus-visible { outline: 3px solid #8761c8; outline-offset: 3px; border-radius
   border-radius: 1rem;
 }
 .markdown-body table { width: 100%; margin-bottom: 1rem; font-size: .9rem; }
+
+/* Give data labels room without changing tables on the rest of the site. */
+.privacy-page table { table-layout: fixed; }
+.privacy-page thead th:first-child { width: 30%; }
+
+@media (max-width: 575.98px) {
+  .privacy-page thead th:first-child { width: 7.5rem; }
+}
+
 .markdown-body th, .markdown-body td {
   border: 1px solid var(--piano-border);
   padding: clamp(.32rem, 1vw, .65rem);
