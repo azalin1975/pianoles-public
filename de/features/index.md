@@ -18,6 +18,7 @@ Das kannst du jetzt mit PianoLes tun.
 - Spiele nach Noten oder fallenden Notenbalken. Beim Üben hilft dir ein Positionszeiger oder eine Notenmarkierung, die Stelle im Stück zu finden.
 - Übe je nach Stück mit einer oder beiden Händen oder spiele alle Noten. Bei geeigneten Stücken kannst du eine Übungsphrase mit einem eigenen Ziel und gegebenenfalls eine Hand auswählen.
 - Spiele mit mehreren Fingern auf der Bildschirmklaviatur oder nutze das Mikrofon für dein akustisches oder digitales Klavier.
+- Mit dem Tastenfokus bekommen die benötigten Bildschirmtasten mehr Platz. Auf breiten Bildschirmen liegen Tonleitern für die linke Hand vollständig links und für die rechte Hand vollständig rechts, auch mit Tastenfokus.
 - Schließe ein Digitalpiano per USB an und wähle **MIDI** für geführtes Üben oder Spielen im Tempo. Das funktioniert unter Android und in Browsern mit Web MIDI. Bei einer unterbrochenen Verbindung wird die Übung pausiert. Schließe das Keyboard wieder an oder wähle im Menü eine andere Eingabe. Sobald nach einer Zeit ohne MIDI-Eingabe ein Keyboard erkannt wird, wählt PianoLes automatisch **MIDI**. Danach kannst du eine andere Eingabe wählen.
 - Öffne **Menü**, um Übungseinstellungen, Sprache und weitere Informationen in einem scrollbaren Fenster über der Übung aufzurufen.
 - Unter **Menü → Erste Schritte mit PianoLes** erfährst du, wie du Stücke auswählst, Übungseinstellungen anpasst und deinen Fortschritt ansiehst.
