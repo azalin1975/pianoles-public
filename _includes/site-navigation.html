@@ -1,0 +1,47 @@
+{%- assign locale = page.lang | default: site.lang | split: "-" | first -%}
+{%- assign locale_root = "/" -%}
+{%- unless locale == "nl" -%}
+  {%- assign locale_root = locale_root | append: locale | append: "/" -%}
+{%- endunless -%}
+{%- case locale -%}
+  {%- when "en" -%}
+    {%- assign links = "Home|Features|Roadmap|Music sources|Privacy" -%}
+    {%- assign nav_label = "Main navigation" -%}
+  {%- when "de" -%}
+    {%- assign links = "Startseite|Funktionen|Roadmap|Musikquellen|Datenschutz" -%}
+    {%- assign nav_label = "Hauptnavigation" -%}
+  {%- when "fr" -%}
+    {%- assign links = "Accueil|Fonctionnalités|Feuille de route|Sources musicales|Confidentialité" -%}
+    {%- assign nav_label = "Navigation principale" -%}
+  {%- when "es" -%}
+    {%- assign links = "Inicio|Funciones|Hoja de ruta|Fuentes musicales|Privacidad" -%}
+    {%- assign nav_label = "Navegación principal" -%}
+  {%- else -%}
+    {%- assign links = "Home|Functies|Roadmap|Muziekbronnen|Privacy" -%}
+    {%- assign nav_label = "Hoofdnavigatie" -%}
+{%- endcase -%}
+{%- assign names = links | split: "|" -%}
+{%- assign sections = "home,features/,roadmap/,music-sources/,privacy/" | split: "," -%}
+{%- assign current_url = page.url | replace: "index.html", "" -%}
+<header class="site-header navbar navbar-dark">
+  <div class="container flex-column flex-lg-row align-items-start align-items-lg-center gap-2 gap-lg-4">
+    <a class="navbar-brand d-inline-flex align-items-center gap-2 m-0" href="{{ locale_root | relative_url }}">
+      <svg class="site-mark" viewBox="0 0 36 36" width="36" height="36" aria-hidden="true" focusable="false">
+        <rect width="36" height="36" rx="10" fill="#c8a9ff"/>
+        <path d="M10 10h16v16H10z" fill="#fff"/>
+        <path d="M14 10h3v10h-3zm6 0h3v10h-3z" fill="#201335"/>
+        <path d="M15.5 20v6m6-6v6" stroke="#382951"/>
+      </svg>
+      <span>PianoLes</span>
+    </a>
+    <nav class="site-menu nav nav-pills flex-wrap gap-1" aria-label="{{ nav_label | escape }}">
+    {%- for section in sections -%}
+      {%- assign target = locale_root -%}
+      {%- unless section == "home" -%}
+        {%- assign target = target | append: section -%}
+      {%- endunless -%}
+      <a class="nav-link{% if current_url == target %} active{% endif %}" href="{{ target | relative_url }}"{% if current_url == target %} aria-current="page"{% endif %}>{{ names[forloop.index0] | escape }}</a>
+    {%- endfor -%}
+    </nav>
+  </div>
+</header>
