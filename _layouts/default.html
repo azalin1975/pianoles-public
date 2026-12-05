@@ -13,7 +13,7 @@
   <body>
     {% include site-navigation.html %}
     <main class="container py-4 py-lg-5">
-      <article class="markdown-body content-surface">
+      <article class="markdown-body content-surface{% if page.url contains '/privacy/' %} privacy-page{% endif %}">
         {{ content }}
       </article>
     </main>
