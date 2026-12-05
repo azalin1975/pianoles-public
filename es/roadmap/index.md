@@ -39,6 +39,10 @@ Estos son los planes pendientes de PianoLes. El orden puede cambiar.
 - Reducir de forma gradual las indicaciones en pasajes conocidos y permitir volver a activarlas.
 - Ofrecer ejercicios independientes de lectura a primera vista, ritmo, entrenamiento auditivo, más escalas y arpegios.
 
+## Nuevas plataformas
+
+- Crear una versión de PianoLes para iPhone y iPad (iOS y iPadOS).
+
 ## Primera publicación en Google Play
 
 - Comprobar los requisitos actuales de Google Play y probar una instalación limpia en Android 16 y en la versión más antigua compatible.

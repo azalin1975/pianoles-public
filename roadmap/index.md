@@ -39,6 +39,10 @@ Dit zijn de openstaande plannen voor PianoLes. De volgorde kan veranderen.
 - Bij bekende passages geleidelijk minder aanwijzingen geven, met een optie om ze weer aan te zetten.
 - Losse oefeningen aanbieden voor van blad spelen, ritme, gehoortraining, meer toonladders en arpeggio’s.
 
+## Platformuitbreiding
+
+- Maak een versie van PianoLes voor iPhone en iPad (iOS en iPadOS).
+
 ## Eerste Google Play-release
 
 - De actuele Play-eisen controleren en een schone installatie testen op Android 16 en de oudste ondersteunde versie.
