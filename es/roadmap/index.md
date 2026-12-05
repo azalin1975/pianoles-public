@@ -26,7 +26,6 @@ Estos son los planes pendientes de PianoLes. El orden puede cambiar.
 - Recompensar hitos como tocar por primera vez con ambas manos o alcanzar el tempo original.
 - Ofrecer lecciones breves para principiantes con digitación opcional en los primeros ejercicios.
 - Añadir un metrónomo audible y una indicación visual del pulso.
-- Admitir la entrada MIDI USB en directo en Android y en navegadores compatibles con Web MIDI.
 
 ## Profundización
 

@@ -26,7 +26,6 @@ Dit zijn de openstaande plannen voor PianoLes. De volgorde kan veranderen.
 - Mijlpalen belonen, zoals voor het eerst met beide handen spelen of het oorspronkelijke tempo halen.
 - Korte beginnerslessen aanbieden met optionele vingerzetting bij de eerste oefeningen.
 - Een hoorbare metronoom en een visuele maatpuls toevoegen.
-- USB-MIDI als live invoer ondersteunen op Android en in browsers met Web MIDI.
 
 ## Verdieping
 

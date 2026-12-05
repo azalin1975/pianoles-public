@@ -18,10 +18,13 @@ Dit kun je nu met PianoLes doen.
 - Speel vanaf bladmuziek of met vallende noten. Tijdens het oefenen helpt een leeslijn of nootmarkering je om je plaats te houden.
 - Oefen één hand, twee handen of alle noten, afhankelijk van het stuk. Bij geschikte stukken kies je een oefenfrase met een eigen oefendoel en zo mogelijk een hand.
 - Gebruik het schermklavier met meerdere vingers of laat PianoLes via de microfoon luisteren naar je akoestische of digitale piano.
+- Sluit een digitaal klavier via USB aan en kies **MIDI** voor begeleid oefenen of oefenen op tempo. Dit werkt op Android en in browsers met Web MIDI. Bij een verbroken verbinding pauzeert de oefening. Sluit het klavier opnieuw aan om te hervatten of kies in het menu een andere invoer. Zodra PianoLes een klavier detecteert na een periode zonder MIDI-invoer, selecteert de app **MIDI** automatisch. Je kunt daarna zelf een andere invoer kiezen.
+- Open **Menu** om oefeninstellingen, taal en aanvullende informatie in één scrollbaar venster boven de oefening te bekijken.
+- Bekijk via **Menu → Wegwijs in PianoLes** hoe je een stuk kiest, de oefeninstellingen aanpast en je voortgang terugziet.
 
 ## Oefening instellen
 
-- Kies **Gewoon oefenen** om op de juiste toetsen te wachten, of **Doorspelen op tempo** om het stuk te laten doorlopen.
+- Kies **Gewoon oefenen** om op de juiste toetsen te wachten, of **Doorspelen op tempo** om het stuk te laten doorlopen. Bij het oefenen speel je zelf de eigen partij. Met **Luisteren** hoor je die partij weer.
 - Stel het tempo in van een kwart tot tweeënhalf keer de originele snelheid. Zet de aftel van drie seconden desgewenst aan of uit.
 - Toon nootnamen en markeringen en geef de relevante oefentoetsen zo nodig meer ruimte.
 - Regel het volume van je eigen partij en de begeleiding afzonderlijk, of demp ze.

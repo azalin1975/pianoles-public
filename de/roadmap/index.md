@@ -26,7 +26,6 @@ Diese Vorhaben für PianoLes stehen noch aus. Die Reihenfolge kann sich ändern.
 - Meilensteine belohnen, etwa das erste Spielen mit beiden Händen oder das Erreichen des Originaltempos.
 - Kurze Anfängerlektionen mit optionalem Fingersatz für die ersten Übungen anbieten.
 - Ein hörbares Metronom und eine sichtbare Taktanzeige ergänzen.
-- USB-MIDI als Live-Eingabe unter Android und in Browsern mit Web MIDI unterstützen.
 
 ## Vertiefung
 
