@@ -4,18 +4,7 @@ lang: es
 description: Practica piano por tu cuenta con partituras o notas que caen. Conoce la aplicación para Android, sus fuentes musicales y su política de privacidad.
 ---
 
-<link rel="stylesheet" href="../assets/home-heading.css">
-
-<div class="home-heading">
-  <h1>PianoLes</h1>
-  <nav class="home-languages" aria-label="Selección de idioma">
-    <a href="../" lang="nl" hreflang="nl">Nederlands</a>
-    <a href="../en/" lang="en" hreflang="en">English</a>
-    <a href="../de/" lang="de" hreflang="de">Deutsch</a>
-    <a href="../fr/" lang="fr" hreflang="fr">Français</a>
-    <a href="./" lang="es" hreflang="es" aria-current="page">Español</a>
-  </nav>
-</div>
+{% include page-heading.html title="PianoLes" %}
 
 [Política de privacidad](./privacy/) · [Hoja de ruta](./roadmap/) · [Funciones](./features/) · [Fuentes musicales](./music-sources/)
 

@@ -1,0 +1,30 @@
+{%- assign current_language = page.lang | default: site.lang | split: "-" | first -%}
+{%- assign languages = "nl,en,de,fr,es" | split: "," -%}
+{%- assign language_names = "Nederlands,English,Deutsch,Français,Español" | split: "," -%}
+{%- assign navigation_labels = "Taalkeuze,Language selection,Sprachauswahl,Choix de la langue,Selección de idioma" | split: "," -%}
+{%- for language in languages -%}
+  {%- if language == current_language -%}
+    {%- assign navigation_label = navigation_labels[forloop.index0] -%}
+    {%- break -%}
+  {%- endif -%}
+{%- endfor -%}
+<div class="page-heading">
+  <h1>{{ include.title | escape }}</h1>
+  <nav class="page-languages" aria-label="{{ navigation_label | escape }}">
+    {%- for language in languages -%}
+      {%- assign language_name = language_names[forloop.index0] -%}
+      {%- assign destination = "/" -%}
+      {%- unless language == "nl" -%}
+        {%- assign destination = destination | append: language | append: "/" -%}
+      {%- endunless -%}
+      {%- if include.section == "scores" -%}
+        {%- if language == "nl" -%}
+          {%- assign destination = "/scores/" -%}
+        {%- endif -%}
+      {%- elsif include.section -%}
+        {%- assign destination = destination | append: include.section | append: "/" -%}
+      {%- endif -%}
+      <a href="{{ destination | relative_url }}" lang="{{ language }}" hreflang="{{ language }}"{%- if language == current_language -%} aria-current="page"{%- endif -%}>{{ language_name | escape }}</a>
+    {%- endfor -%}
+  </nav>
+</div>

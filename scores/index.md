@@ -4,7 +4,7 @@ lang: nl-NL
 description: Download de drie eigen PianoLes-oefenpartituren en vind hun historische bronnen en licentie.
 ---
 
-# PianoLes-partituren
+{% include page-heading.html title="PianoLes-partituren" section="scores" %}
 
 [Terug naar PianoLes](../)
 

@@ -3,9 +3,7 @@ title: "Features | PianoLes"
 lang: en
 ---
 
-# Features
-
-[Nederlands](../../features/) · **English** · [Deutsch](../../de/features/) · [Français](../../fr/features/) · [Español](../../es/features/)
+{% include page-heading.html title="Features" section="features" %}
 
 [Back to PianoLes](../)
 

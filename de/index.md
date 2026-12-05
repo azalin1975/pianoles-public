@@ -4,18 +4,7 @@ lang: de
 description: Übe selbstständig Klavier mit Noten oder fallenden Notenbalken. Informationen zur Android-App, zu Musikquellen und zum Datenschutz.
 ---
 
-<link rel="stylesheet" href="../assets/home-heading.css">
-
-<div class="home-heading">
-  <h1>PianoLes</h1>
-  <nav class="home-languages" aria-label="Sprachauswahl">
-    <a href="../" lang="nl" hreflang="nl">Nederlands</a>
-    <a href="../en/" lang="en" hreflang="en">English</a>
-    <a href="./" lang="de" hreflang="de" aria-current="page">Deutsch</a>
-    <a href="../fr/" lang="fr" hreflang="fr">Français</a>
-    <a href="../es/" lang="es" hreflang="es">Español</a>
-  </nav>
-</div>
+{% include page-heading.html title="PianoLes" %}
 
 [Datenschutzerklärung](./privacy/) · [Roadmap](./roadmap/) · [Funktionen](./features/) · [Musikquellen](./music-sources/)
 
