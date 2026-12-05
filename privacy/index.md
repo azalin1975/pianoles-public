@@ -5,8 +5,6 @@ lang: nl
 
 {% include page-heading.html title="Privacyverklaring" section="privacy" %}
 
-[Terug naar PianoLes](../)
-
 Deze verklaring geldt voor **PianoLes voor Android via Google Play** en voor deze publieke informatiepagina. Alex van Niel is de uitgever en het aanspreekpunt voor privacyvragen. Je kunt hem bereiken via [alexvanniel@gmail.com](mailto:alexvanniel@gmail.com).
 
 ## Gegevens op je toestel

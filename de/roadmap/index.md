@@ -5,8 +5,6 @@ lang: de
 
 {% include page-heading.html title="Roadmap" section="roadmap" %}
 
-[Zurück zu PianoLes](../)
-
 Diese Vorhaben für PianoLes stehen noch aus. Die Reihenfolge kann sich ändern.
 
 ## Gezieltes Üben

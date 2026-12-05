@@ -5,8 +5,6 @@ lang: fr
 
 {% include page-heading.html title="Feuille de route" section="roadmap" %}
 
-[Retour à PianoLes](../)
-
 Voici les projets encore ouverts pour PianoLes. Leur ordre peut évoluer.
 
 ## Pratique ciblée

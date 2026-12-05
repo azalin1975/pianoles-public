@@ -7,8 +7,6 @@ lang: es
 
 {% include page-heading.html title="Fuentes musicales" section="music-sources" %}
 
-[Volver a PianoLes](../)
-
 <p>Esta lista reúne las 71 piezas incluidas y seis ejercicios de escalas. La licencia se aplica a la interpretación, transcripción o edición de origen indicada. La biblioteca solo utiliza fuentes cuyas condiciones publicadas permiten la reutilización comercial y las adaptaciones descritas.</p>
 <p>PianoLes reproduce los datos de las notas con su propio sonido de piano y extrae una melodía simplificada y, cuando es posible, una parte a dos manos. Los tiempos de la fuente se convierten a centésimas de segundo. Cada ficha indica si la pieza se repite, se acelera o se incluye como fragmento.</p>
 <h3>Términos de licencia</h3>

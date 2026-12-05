@@ -5,8 +5,6 @@ lang: nl
 
 {% include page-heading.html title="Functies" section="features" %}
 
-[Terug naar PianoLes](../)
-
 Dit kun je nu met PianoLes doen.
 
 ## Oefenen en luisteren

@@ -5,8 +5,6 @@ lang: fr
 
 {% include page-heading.html title="Fonctionnalités" section="features" %}
 
-[Retour à PianoLes](../)
-
 Voici ce que tu peux faire dès maintenant avec PianoLes.
 
 ## Pratiquer et écouter

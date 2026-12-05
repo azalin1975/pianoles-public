@@ -7,8 +7,6 @@ lang: en
 
 {% include page-heading.html title="Music sources" section="music-sources" %}
 
-[Back to PianoLes](../)
-
 <p>This list covers the 71 included pieces and six scale exercises. The licence applies to the performance, transcription or source edition listed. The library uses only sources whose published terms permit commercial reuse and the adaptations described.</p>
 <p>PianoLes plays the notes using its own piano sound and creates a simplified melody and, where available, a two-hand arrangement. The timing in the source is converted to hundredths of a second. Each entry says whether the piece is repeated, sped up or used as an excerpt.</p>
 <h3>Licence terms</h3>

@@ -5,8 +5,6 @@ lang: nl
 
 {% include page-heading.html title="Roadmap" section="roadmap" %}
 
-[Terug naar PianoLes](../)
-
 Dit zijn de openstaande plannen voor PianoLes. De volgorde kan veranderen.
 
 ## Gericht oefenen

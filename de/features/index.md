@@ -5,8 +5,6 @@ lang: de
 
 {% include page-heading.html title="Funktionen" section="features" %}
 
-[Zurück zu PianoLes](../)
-
 Das kannst du jetzt mit PianoLes tun.
 
 ## Üben und anhören

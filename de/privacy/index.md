@@ -5,8 +5,6 @@ lang: de
 
 {% include page-heading.html title="Datenschutzerklärung" section="privacy" %}
 
-[Zurück zu PianoLes](../)
-
 Diese Erklärung gilt für **PianoLes für Android aus Google Play** und diese öffentliche Informationsseite. Alex van Niel ist der Herausgeber und Ansprechpartner für Datenschutzfragen. Du erreichst ihn unter [alexvanniel@gmail.com](mailto:alexvanniel@gmail.com).
 
 ## Daten auf deinem Gerät

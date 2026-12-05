@@ -7,8 +7,6 @@ lang: fr
 
 {% include page-heading.html title="Sources musicales" section="music-sources" %}
 
-[Retour à PianoLes](../)
-
 <p>Cette liste couvre les 71 morceaux et les six exercices de gammes fournis. La licence s’applique à l’interprétation, à la transcription ou à l’édition source indiquée. La bibliothèque utilise uniquement des sources dont les conditions publiées autorisent la réutilisation commerciale et les adaptations décrites.</p>
 <p>PianoLes joue les données de notes avec son propre son de piano et en tire une mélodie simplifiée et, si possible, une partie à deux mains. Les repères temporels sont convertis en centièmes de seconde. Chaque fiche indique si le morceau a été répété, accéléré ou présenté sous forme d’extrait.</p>
 <h3>Conditions de licence</h3>
