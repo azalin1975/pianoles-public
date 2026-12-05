@@ -17,7 +17,11 @@ De oefenmethode maakt ruimte voor twee aparte vaardigheden. Je oefent om de juis
 
 ## Muziekbronnen en credits
 
-In **Menu → Muziekbronnen** vind je per stuk de maker, de gebruikte editie of transcriptie, de bronbestanden, de toepasselijke licentie en de bewerkingen in PianoLes. De credits zijn ook offline leesbaar. PianoLes gebruikt onder meer bronnen van het [Mutopia Project](https://www.mutopiaproject.org/legal.html), [Noctave](https://noctavepiano.com/en/) en eigen arrangementen. Waar een bewerking onder CC BY-SA wordt verspreid, staat de toepasselijke licentie bij het stuk.
+Het volledige overzicht vermeldt per stuk de maker, de gebruikte editie of transcriptie, de bronbestanden, de licentie en de bewerkingen in PianoLes. Je vindt er ook de bronnen van de toonladderoefeningen.
+
+[Bekijk alle muziekbronnen →](./music-sources/)
+
+In de app kun je dezelfde credits offline lezen via **Menu → Muziekbronnen**.
 
 De app gebruikt pictogrammen uit [Font Awesome Free 7.3.1](https://fontawesome.com/) van Fonticons, Inc. onder [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Voor Android zijn de SVG-pictogrammen omgezet naar vectortekeningen. De muzieksymbolen komen uit [Bravura](https://github.com/steinbergmedia/bravura) van Steinberg Media Technologies GmbH, onder de [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/).
 

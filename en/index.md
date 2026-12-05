@@ -23,7 +23,11 @@ Research on piano practice and tempo variation provides background for practisin
 
 ## Music sources and credits
 
-Open **Music sources** in the app menu to find each piece’s creator, edition or transcription, source files, licence and PianoLes adaptations. The credits are available offline. The catalogue includes material from the [Mutopia Project](https://www.mutopiaproject.org/legal.html), [Noctave](https://noctavepiano.com/en/) and arrangements made for PianoLes. Where an adaptation is distributed under CC BY-SA, its licence is listed with the piece.
+The full list gives each piece’s creator, edition or transcription, source files, licence and PianoLes adaptations. It also covers the scale exercises.
+
+[View all music sources →](./music-sources/)
+
+You can read the same credits offline in the app under **Menu → Music sources**.
 
 The app uses [Font Awesome Free 7.3.1](https://fontawesome.com/) icons by Fonticons, Inc. under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The SVG icons were converted to Android vector drawables. Music symbols use [Bravura](https://github.com/steinbergmedia/bravura) by Steinberg Media Technologies GmbH under the [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/).
 

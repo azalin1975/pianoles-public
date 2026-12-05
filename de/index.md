@@ -23,7 +23,11 @@ Forschung zum Klavierüben und zur Tempovariation liefert Hintergrund zum Üben 
 
 ## Musikquellen und Lizenzen
 
-Unter **Musikquellen** im App-Menü findest du für jedes Stück die Urheber, Ausgabe oder Transkription, Quelldateien, Lizenz und Bearbeitungen von PianoLes. Die Angaben sind offline verfügbar. Die Bibliothek umfasst unter anderem Quellen des [Mutopia Project](https://www.mutopiaproject.org/legal.html), von [Noctave](https://noctavepiano.com/en/) und eigene Arrangements. Bei Bearbeitungen unter CC BY-SA steht die jeweilige Lizenz beim Stück.
+Die vollständige Übersicht nennt zu jedem Stück die Urheber, die verwendete Ausgabe oder Transkription, die Quelldateien, die Lizenz und die Bearbeitungen von PianoLes. Sie enthält auch die Angaben zu den Tonleiterübungen.
+
+[Alle Musikquellen ansehen →](./music-sources/)
+
+In der App kannst du dieselben Angaben unter **Menü → Musikquellen** offline lesen.
 
 Die App nutzt Symbole aus [Font Awesome Free 7.3.1](https://fontawesome.com/) von Fonticons, Inc. unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Die SVG-Symbole wurden in Android-Vektorgrafiken umgewandelt. Die Notensymbole stammen aus [Bravura](https://github.com/steinbergmedia/bravura) von Steinberg Media Technologies GmbH unter der [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/).
 

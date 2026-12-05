@@ -23,7 +23,11 @@ Les recherches sur l’étude du piano et la variation du tempo éclairent le tr
 
 ## Sources musicales et crédits
 
-Dans **Sources musicales**, le menu de l’application indique pour chaque morceau les créateurs, l’édition ou la transcription, les fichiers sources, la licence et les adaptations de PianoLes. Les crédits sont consultables hors ligne. Le catalogue comprend notamment des sources du [Mutopia Project](https://www.mutopiaproject.org/legal.html), de [Noctave](https://noctavepiano.com/en/) et des arrangements réalisés pour PianoLes. Pour les adaptations distribuées sous CC BY-SA, la licence correspondante est indiquée avec le morceau.
+La liste complète indique pour chaque morceau les créateurs, l’édition ou la transcription utilisée, les fichiers sources, la licence et les adaptations de PianoLes. Elle couvre aussi les exercices de gammes.
+
+[Voir toutes les sources musicales →](./music-sources/)
+
+Tu peux consulter les mêmes crédits hors ligne dans l’application via **Menu → Sources musicales**.
 
 L’application utilise les icônes de [Font Awesome Free 7.3.1](https://fontawesome.com/) de Fonticons, Inc. sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Les SVG ont été convertis en ressources vectorielles Android. Les symboles musicaux proviennent de [Bravura](https://github.com/steinbergmedia/bravura), de Steinberg Media Technologies GmbH, sous [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/).
 
