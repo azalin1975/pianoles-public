@@ -1,0 +1,19 @@
+{% assign captions = include.captions | split: "|" %}
+{% assign filenames = "01-vallende-noten.png|02-bladmuziek.png|03-muziekbibliotheek.png|04-timinganalyse.png" | split: "|" %}
+<ul class="feature-screenshots">
+{% for filename in filenames %}
+  {% if page.lang == "nl" %}
+    {% assign image = '/assets/feature-screenshots/' | append: filename %}
+  {% else %}
+    {% assign localized_filename = filename | replace: '.png', '.webp' %}
+    {% assign image = '/assets/feature-screenshots/' | append: page.lang | append: '/' | append: localized_filename %}
+  {% endif %}
+  {% assign image_url = image | relative_url %}
+  <li>
+    <a href="{{ image_url }}">
+      <img src="{{ image_url }}" alt="" width="1080" height="1920" loading="lazy" decoding="async">
+      <span>{{ captions[forloop.index0] | escape }}</span>
+    </a>
+  </li>
+{% endfor %}
+</ul>

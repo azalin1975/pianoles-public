@@ -1,0 +1,29 @@
+.markdown-body .feature-screenshots {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.markdown-body .feature-screenshots li {
+  margin: 0;
+}
+
+.feature-screenshots a {
+  display: block;
+}
+
+.feature-screenshots img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+  margin-bottom: 0.4rem;
+}
+
+@media (max-width: 600px) {
+  .markdown-body .feature-screenshots {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

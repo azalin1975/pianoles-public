@@ -9,6 +9,10 @@ lang: en
 
 Here’s what you can do with PianoLes today.
 
+## PianoLes screenshots
+
+{% include feature-screenshots.html captions="Falling notes|Sheet music|Music library|Timing analysis" %}
+
 ## Practise and listen
 
 - Choose from 71 pieces across five difficulty levels. Search by title or composer and listen to a performance before playing.

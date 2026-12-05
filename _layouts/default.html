@@ -33,6 +33,9 @@ THE SOFTWARE.
 {% seo %}
     <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/page-heading.css' | relative_url }}">
+    {% if page.url contains '/features/' %}
+    <link rel="stylesheet" href="{{ '/assets/feature-screenshots.css' | relative_url }}">
+    {% endif %}
     {% include head-custom.html %}
   </head>
   <body>

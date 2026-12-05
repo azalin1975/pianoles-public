@@ -9,6 +9,10 @@ lang: fr
 
 Voici ce que tu peux faire dès maintenant avec PianoLes.
 
+## PianoLes en images
+
+{% include feature-screenshots.html captions="Notes qui défilent|Partition|Bibliothèque musicale|Analyse du timing" %}
+
 ## Pratiquer et écouter
 
 - Choisis parmi 71 morceaux répartis sur cinq niveaux. Recherche un titre ou un compositeur et écoute l’interprétation avant de jouer.

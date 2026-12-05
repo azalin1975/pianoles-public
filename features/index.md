@@ -9,6 +9,10 @@ lang: nl
 
 Dit kun je nu met PianoLes doen.
 
+## PianoLes in beeld
+
+{% include feature-screenshots.html captions="Vallende noten|Bladmuziek|Muziekbibliotheek|Timinganalyse" %}
+
 ## Oefenen en luisteren
 
 - Kies uit 71 stukken op vijf niveaus. Zoek op titel of componist en luister naar de uitvoering voordat je begint.

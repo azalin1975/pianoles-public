@@ -9,6 +9,10 @@ lang: de
 
 Das kannst du jetzt mit PianoLes tun.
 
+## PianoLes in Bildern
+
+{% include feature-screenshots.html captions="Fallende Noten|Notenansicht|Musikbibliothek|Timinganalyse" %}
+
 ## Üben und anhören
 
 - Wähle aus 71 Stücken in fünf Schwierigkeitsstufen. Suche nach Titel oder Komponist und höre dir die Aufführung vor dem Üben an.
