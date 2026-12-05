@@ -1,29 +1,47 @@
 .markdown-body .feature-screenshots {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 1rem;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.8rem;
+  width: min(28%, 10.5rem);
+  margin: 0 0 1rem 1.5rem;
   padding: 0;
+  float: right;
   list-style: none;
+}
+
+.markdown-body .feature-screenshots--pair {
+  width: min(46%, 20rem);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
 .markdown-body .feature-screenshots li {
   margin: 0;
 }
 
-.feature-screenshots a {
+.feature-screenshots a,
+.feature-screenshots img {
   display: block;
 }
 
 .feature-screenshots img {
-  display: block;
   width: 100%;
   height: auto;
-  border-radius: 0.5rem;
   margin-bottom: 0.4rem;
+  border-radius: 0.5rem;
 }
 
-@media (max-width: 600px) {
+.markdown-body h2 {
+  clear: both;
+}
+
+@media (max-width: 640px) {
   .markdown-body .feature-screenshots {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: min(100%, 12rem);
+    margin: 0.75rem auto 1rem;
+    float: none;
+  }
+
+  .markdown-body .feature-screenshots--pair {
+    width: min(100%, 24rem);
   }
 }

@@ -9,15 +9,14 @@ lang: es
 
 Esto es lo que ya puedes hacer con PianoLes.
 
-## PianoLes en imágenes
-
-{% include feature-screenshots.html captions="Notas que caen|Partitura|Biblioteca musical|Análisis de la pulsación" %}
-
 ## Practicar y escuchar
 
 - Elige entre 71 piezas repartidas en cinco niveles. Busca por título o compositor y escucha la interpretación antes de tocar.
 - En **Principiante**, practica una octava de las escalas de do mayor, sol mayor y fa mayor, ascendente y descendente, con una mano cada vez. Las frases de práctica muestran la digitación.
 - Toca siguiendo la partitura o las notas descendentes. Un cursor o un resaltado te ayuda a seguir el lugar de la pieza durante la práctica.
+
+{% include feature-screenshots.html items="0|1" captions="Notas que caen|Partitura" %}
+
 - Practica con una mano, con ambas o con todas las notas, según la pieza. Cuando esté disponible, elige una frase con un objetivo concreto y selecciona la mano.
 - Toca el teclado en pantalla con varios dedos o deja que PianoLes escuche tu piano acústico o digital a través del micrófono.
 - El enfoque del teclado da más espacio a las teclas de práctica en pantalla. En pantallas anchas, las escalas de mano izquierda quedan enteramente a la izquierda y las de mano derecha a la derecha, incluso con el enfoque del teclado.
@@ -35,6 +34,9 @@ Esto es lo que ya puedes hacer con PianoLes.
 ## Resultados y progreso
 
 - Al pausar o terminar, consulta qué notas fueron adelantadas, tardías, omitidas o adicionales. El reconocimiento por micrófono es una estimación, especialmente con acordes.
+
+{% include feature-screenshots.html items="3" captions="Análisis de la pulsación" %}
+
 - Obtén una puntuación y, cuando corresponda, una medalla al completar un intento. Consulta tus mejores marcas en **Récords y medallas**.
 - Usa el icono del gráfico junto a **Menú** para consultar las puntuaciones de variantes comparables. Revisa intentos anteriores, tiempo de práctica activo, precisión rítmica, tasas de errores y compases difíciles.
 - Cuando PianoLes sugiera una transición difícil, abre dos compases con la preparación. Elige el tempo de práctica y vuelve a tocar la pieza completa al tempo de tus intentos anteriores para comparar tu precisión rítmica.
@@ -42,6 +44,9 @@ Esto es lo que ya puedes hacer con PianoLes.
 ## Tu música y tus datos de práctica
 
 - Importa archivos MP3, WAV o MIDI en **Mi música**. Con audio, el reconocimiento melódico funciona mejor con una nota a la vez. Los archivos MIDI también pueden contener acordes.
+
+{% include feature-screenshots.html items="2" captions="Biblioteca musical" %}
+
 - El historial y los ajustes se conservan en el dispositivo. PianoLes no guarda grabaciones del micrófono.
 - Exporta o importa el historial, las puntuaciones, la precisión rítmica y los récords personales en formato JSON. Antes de importar se muestra el contenido y se conserva la mejor marca de cada variante.
 

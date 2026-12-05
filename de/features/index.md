@@ -9,15 +9,14 @@ lang: de
 
 Das kannst du jetzt mit PianoLes tun.
 
-## PianoLes in Bildern
-
-{% include feature-screenshots.html captions="Fallende Noten|Notenansicht|Musikbibliothek|Timinganalyse" %}
-
 ## Üben und anhören
 
 - Wähle aus 71 Stücken in fünf Schwierigkeitsstufen. Suche nach Titel oder Komponist und höre dir die Aufführung vor dem Üben an.
 - Übe unter **Anfänger** die C-Dur-, G-Dur- und F-Dur-Tonleitern über eine Oktave auf- und abwärts, jeweils mit einer Hand. Die Übungsabschnitte zeigen den Fingersatz.
 - Spiele nach Noten oder fallenden Notenbalken. Beim Üben hilft dir ein Positionszeiger oder eine Notenmarkierung, die Stelle im Stück zu finden.
+
+{% include feature-screenshots.html items="0|1" captions="Fallende Noten|Notenansicht" %}
+
 - Übe je nach Stück mit einer oder beiden Händen oder spiele alle Noten. Bei geeigneten Stücken kannst du eine Übungsphrase mit einem eigenen Ziel und gegebenenfalls eine Hand auswählen.
 - Spiele mit mehreren Fingern auf der Bildschirmklaviatur oder nutze das Mikrofon für dein akustisches oder digitales Klavier.
 - Mit dem Tastenfokus bekommen die benötigten Bildschirmtasten mehr Platz. Auf breiten Bildschirmen liegen Tonleitern für die linke Hand vollständig links und für die rechte Hand vollständig rechts, auch mit Tastenfokus.
@@ -35,6 +34,9 @@ Das kannst du jetzt mit PianoLes tun.
 ## Rückmeldung und Fortschritt
 
 - Sieh beim Pausieren und am Ende, welche Anschläge zu früh, zu spät, fehlend oder zusätzlich waren. Die Mikrofonerkennung liefert Schätzwerte, besonders bei Akkorden.
+
+{% include feature-screenshots.html items="3" captions="Timinganalyse" %}
+
 - Für abgeschlossene Versuche erhältst du Punkte und gegebenenfalls eine Medaille. Deine Bestleistungen findest du unter **Bestleistungen und Medaillen**.
 - Über das Diagrammsymbol neben **Menü** siehst du die Punktzahlen vergleichbarer Übungsvarianten. Sieh frühere Versuche, aktive Übungszeit, Timing, Fehlerquoten und oft schwierige Takte ein.
 - Bei einem vorgeschlagenen schwierigen Übergang öffnest du zwei Takte mit Anlauf. Wähle dein Übungstempo und spiele anschließend das ganze Stück im Tempo deiner früheren Versuche, um dein Timing zu vergleichen.
@@ -42,6 +44,9 @@ Das kannst du jetzt mit PianoLes tun.
 ## Eigene Musik und Übungsdaten
 
 - Importiere MP3-, WAV- und MIDI-Dateien in **Meine Musik**. Bei Audioaufnahmen funktioniert die Melodieerkennung am besten mit jeweils einem Ton. MIDI-Dateien können auch Akkorde enthalten.
+
+{% include feature-screenshots.html items="2" captions="Musikbibliothek" %}
+
 - Übungsverlauf und Einstellungen bleiben lokal gespeichert. PianoLes speichert keine Mikrofonaufnahmen.
 - Exportiere und importiere Übungsverlauf, Punkte, Timing und Bestleistungen als JSON. Vor dem Import siehst du den Inhalt, und der höchste Rekord pro Variante bleibt erhalten.
 

@@ -9,15 +9,14 @@ lang: en
 
 Here’s what you can do with PianoLes today.
 
-## PianoLes screenshots
-
-{% include feature-screenshots.html captions="Falling notes|Sheet music|Music library|Timing analysis" %}
-
 ## Practise and listen
 
 - Choose from 71 pieces across five difficulty levels. Search by title or composer and listen to a performance before playing.
 - Under **Beginner**, practise one octave of C major, G major and F major up and down, one hand at a time. The practice sections show the fingering.
 - Follow sheet music or falling notes. A playhead or note marker helps you keep your place during practice.
+
+{% include feature-screenshots.html items="0|1" captions="Falling notes|Sheet music" %}
+
 - Practise with one hand, both hands or all notes, depending on the piece. Where available, choose a practice phrase with a specific goal and select a hand.
 - Play the on-screen keyboard with several fingers, or let PianoLes listen to your acoustic or digital piano through the microphone.
 - Keyboard focus gives the required on-screen keys more space. On wide screens, left-hand scales stay entirely on the left and right-hand scales stay entirely on the right, including with keyboard focus.
@@ -35,6 +34,9 @@ Here’s what you can do with PianoLes today.
 ## Feedback and progress
 
 - When you pause or finish, see which notes were early, late, missed or extra. Microphone recognition is an estimate, especially for chords.
+
+{% include feature-screenshots.html items="3" captions="Timing analysis" %}
+
 - Get a score and, where earned, a medal after a completed attempt. Open **Records and medals** to see your personal bests.
 - Use the chart icon next to **Menu** to view scores for comparable exercise variants. Review earlier attempts, active practice time, timing, error rates and frequently difficult bars.
 - When PianoLes suggests a difficult transition, open two bars including the lead-in. Choose a practice speed, then replay the full piece at the tempo of your earlier attempts to compare your timing.
@@ -42,6 +44,9 @@ Here’s what you can do with PianoLes today.
 ## Your music and practice data
 
 - Import MP3, WAV and MIDI files into **My music**. With audio, melody recognition works best with one note at a time. MIDI files can also contain chords.
+
+{% include feature-screenshots.html items="2" captions="Music library" %}
+
 - Practice history and preferences are stored locally. PianoLes does not keep microphone recordings.
 - Export or import practice history, scores, timing and personal bests as JSON. Preview the import and keep the highest record for each variant.
 

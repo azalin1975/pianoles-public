@@ -1,7 +1,10 @@
 {% assign captions = include.captions | split: "|" %}
+{% assign items = include.items | split: "|" %}
 {% assign filenames = "01-vallende-noten.png|02-bladmuziek.png|03-muziekbibliotheek.png|04-timinganalyse.png" | split: "|" %}
-<ul class="feature-screenshots">
-{% for filename in filenames %}
+<ul class="feature-screenshots{% if items.size > 1 %} feature-screenshots--pair{% endif %}">
+{% for item in items %}
+  {% assign image_index = item | plus: 0 %}
+  {% assign filename = filenames[image_index] %}
   {% if page.lang == "nl" %}
     {% assign image = '/assets/feature-screenshots/' | append: filename %}
   {% else %}
