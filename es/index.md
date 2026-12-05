@@ -6,7 +6,7 @@ description: Practica piano por tu cuenta con partituras o notas que caen. Conoc
 
 # PianoLes
 
-[Nederlands](../) · [English](../en/) · [Deutsch](../de/) · [Français](../fr/) · [Español](./) · [Política de privacidad](./privacy/) · [Hoja de ruta](./roadmap/) · [Funciones](./features/)
+[Nederlands](../) · [English](../en/) · [Deutsch](../de/) · [Français](../fr/) · [Español](./) · [Política de privacidad](./privacy/) · [Hoja de ruta](./roadmap/) · [Funciones](./features/) · [Fuentes musicales](./music-sources/)
 
 ![PianoLes: practica a tu ritmo con notas que caen sobre el teclado.](../assets/pianoles-feature-es.webp)
 

@@ -6,7 +6,7 @@ description: Practise piano independently with sheet music or falling notes. Lea
 
 # PianoLes
 
-[Nederlands](../) · [English](./) · [Deutsch](../de/) · [Français](../fr/) · [Español](../es/) · [Privacy policy](./privacy/) · [Roadmap](./roadmap/) · [Features](./features/)
+[Nederlands](../) · [English](./) · [Deutsch](../de/) · [Français](../fr/) · [Español](../es/) · [Privacy policy](./privacy/) · [Roadmap](./roadmap/) · [Features](./features/) · [Music sources](./music-sources/)
 
 ![PianoLes: practise at your own pace with falling notes above a piano keyboard.](../assets/pianoles-feature-en.webp)
 

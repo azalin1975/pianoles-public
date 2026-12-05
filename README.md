@@ -1,6 +1,6 @@
 # PianoLes
 
-[Nederlands](./) · [English](./en/) · [Deutsch](./de/) · [Français](./fr/) · [Español](./es/) · [Privacyverklaring](./privacy/) · [Roadmap](./roadmap/) · [Functies](./features/)
+[Nederlands](./) · [English](./en/) · [Deutsch](./de/) · [Français](./fr/) · [Español](./es/) · [Privacyverklaring](./privacy/) · [Roadmap](./roadmap/) · [Functies](./features/) · [Muziekbronnen](./music-sources/)
 
 ![PianoLes: oefen op je eigen tempo met vallende noten boven een pianoklavier.](./assets/pianoles-functieafbeelding.png)
 

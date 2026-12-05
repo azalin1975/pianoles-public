@@ -6,7 +6,7 @@ description: Travaille le piano en autonomie avec une partition ou des notes qui
 
 # PianoLes
 
-[Nederlands](../) · [English](../en/) · [Deutsch](../de/) · [Français](./) · [Español](../es/) · [Politique de confidentialité](./privacy/) · [Feuille de route](./roadmap/) · [Fonctionnalités](./features/)
+[Nederlands](../) · [English](../en/) · [Deutsch](../de/) · [Français](./) · [Español](../es/) · [Politique de confidentialité](./privacy/) · [Feuille de route](./roadmap/) · [Fonctionnalités](./features/) · [Sources musicales](./music-sources/)
 
 ![PianoLes : travaille à ton rythme avec des notes qui défilent au-dessus du clavier.](../assets/pianoles-feature-fr.webp)
 
