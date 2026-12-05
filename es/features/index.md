@@ -9,6 +9,10 @@ lang: es
 
 Esto es lo que ya puedes hacer con PianoLes.
 
+## PianoLes en imágenes
+
+{% include feature-screenshots.html captions="Notas que caen|Partitura|Biblioteca musical|Análisis de la pulsación" %}
+
 ## Practicar y escuchar
 
 - Elige entre 71 piezas repartidas en cinco niveles. Busca por título o compositor y escucha la interpretación antes de tocar.
