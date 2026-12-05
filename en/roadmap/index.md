@@ -39,6 +39,10 @@ These are PianoLes’s outstanding plans. Priorities may change.
 - Gradually reduce cues in familiar passages and let learners turn them back on.
 - Offer separate exercises for sight-reading, rhythm, ear training, more scales and arpeggios.
 
+## Platform expansion
+
+- Create a version of PianoLes for iPhone and iPad (iOS and iPadOS).
+
 ## First Google Play release
 
 - Check current Play requirements and test a clean installation on Android 16 and the oldest supported version.

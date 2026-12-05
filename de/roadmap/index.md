@@ -39,6 +39,10 @@ Diese Vorhaben für PianoLes stehen noch aus. Die Reihenfolge kann sich ändern.
 - Hinweise in vertrauten Passagen schrittweise reduzieren und jederzeit wieder einschaltbar machen.
 - Eigenständige Übungen für Blattspiel, Rhythmus, Gehörbildung, weitere Tonleitern und Arpeggien anbieten.
 
+## Weitere Plattformen
+
+- Eine Version von PianoLes für iPhone und iPad (iOS und iPadOS) entwickeln.
+
 ## Erste Veröffentlichung bei Google Play
 
 - Aktuelle Play-Anforderungen prüfen und eine Neuinstallation unter Android 16 sowie unter der ältesten unterstützten Version testen.
