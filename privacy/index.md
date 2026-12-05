@@ -3,9 +3,7 @@ title: "Privacyverklaring | PianoLes"
 lang: nl
 ---
 
-# Privacyverklaring
-
-**Nederlands** · [English](../en/privacy/) · [Deutsch](../de/privacy/) · [Français](../fr/privacy/) · [Español](../es/privacy/)
+{% include page-heading.html title="Privacyverklaring" section="privacy" %}
 
 [Terug naar PianoLes](../)
 

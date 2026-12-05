@@ -3,9 +3,7 @@ title: "Datenschutzerklärung | PianoLes"
 lang: de
 ---
 
-# Datenschutzerklärung
-
-[Nederlands](../../privacy/) · [English](../../en/privacy/) · **Deutsch** · [Français](../../fr/privacy/) · [Español](../../es/privacy/)
+{% include page-heading.html title="Datenschutzerklärung" section="privacy" %}
 
 [Zurück zu PianoLes](../)
 

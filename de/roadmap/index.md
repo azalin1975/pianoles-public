@@ -3,9 +3,7 @@ title: "Roadmap | PianoLes"
 lang: de
 ---
 
-# Roadmap
-
-[Nederlands](../../roadmap/) · [English](../../en/roadmap/) · **Deutsch** · [Français](../../fr/roadmap/) · [Español](../../es/roadmap/)
+{% include page-heading.html title="Roadmap" section="roadmap" %}
 
 [Zurück zu PianoLes](../)
 

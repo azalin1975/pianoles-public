@@ -3,9 +3,7 @@ title: "Privacy policy | PianoLes"
 lang: en
 ---
 
-# Privacy policy
-
-[Nederlands](../../privacy/) · **English** · [Deutsch](../../de/privacy/) · [Français](../../fr/privacy/) · [Español](../../es/privacy/)
+{% include page-heading.html title="Privacy policy" section="privacy" %}
 
 [Back to PianoLes](../)
 

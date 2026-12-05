@@ -3,9 +3,7 @@ title: "Feuille de route | PianoLes"
 lang: fr
 ---
 
-# Feuille de route
-
-[Nederlands](../../roadmap/) · [English](../../en/roadmap/) · [Deutsch](../../de/roadmap/) · **Français** · [Español](../../es/roadmap/)
+{% include page-heading.html title="Feuille de route" section="roadmap" %}
 
 [Retour à PianoLes](../)
 

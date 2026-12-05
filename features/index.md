@@ -3,9 +3,7 @@ title: "Functies | PianoLes"
 lang: nl
 ---
 
-# Functies
-
-**Nederlands** · [English](../en/features/) · [Deutsch](../de/features/) · [Français](../fr/features/) · [Español](../es/features/)
+{% include page-heading.html title="Functies" section="features" %}
 
 [Terug naar PianoLes](../)
 
