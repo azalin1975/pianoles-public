@@ -1,5 +1,7 @@
 {% include page-heading.html title="PianoLes" %}
 
+{% include tester-recruitment.html %}
+
 ![PianoLes: oefen op je eigen tempo met vallende noten boven een pianoklavier.](./assets/pianoles-functieafbeelding.png)
 
 PianoLes is een Android-app om zelfstandig piano te oefenen. De app helpt beginners en gevorderde spelers om noten te leren vinden, passages te herhalen en nauwkeuriger in de maat te spelen. Je kunt oefenen op een akoestische of digitale piano via de microfoon, of direct op het schermklavier.
@@ -23,7 +25,9 @@ In de app kun je dezelfde credits offline lezen via **Menu → Muziekbronnen**.
 
 De app gebruikt pictogrammen uit [Font Awesome Free 7.3.1](https://fontawesome.com/) van Fonticons, Inc. onder [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Voor Android zijn de SVG-pictogrammen omgezet naar vectortekeningen. De muzieksymbolen komen uit [Bravura](https://github.com/steinbergmedia/bravura) van Steinberg Media Technologies GmbH, onder de [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/).
 
-| ☕ Trakteer me op een koffie |
+{% capture kofi_button %}{% include kofi-button.html %}{% endcapture %}
+
+| <span class="kofi-heading">☕ Trakteer me op een koffie {{ kofi_button | strip }}</span> |
 | --- |
 | Ik bouw PianoLes in mijn vrije tijd. Het leukste vind ik dat iets wat ik zelf heb gemaakt jou kan helpen om met plezier piano te oefenen. Gebruik je de app graag en wil je me een keer op koffie trakteren? Dat kan via [Ko-fi](https://ko-fi.com/alexvanniel). Helemaal vrijblijvend: je krijgt er geen extra functies voor en je hoeft niets bij te dragen om de app te gebruiken. <br><br> Veel speelplezier!<br>Alex |
 

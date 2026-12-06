@@ -6,6 +6,8 @@ description: Practise piano independently with sheet music or falling notes. Lea
 
 {% include page-heading.html title="PianoLes" %}
 
+{% include tester-recruitment.html %}
+
 ![PianoLes: practise at your own pace with falling notes above a piano keyboard.](../assets/pianoles-feature-en.webp)
 
 PianoLes is an Android app for independent piano practice. It helps beginners and experienced players find notes, repeat passages and play more accurately in time. Practise on an acoustic or digital piano using the microphone, or play the on-screen keys.
@@ -29,7 +31,9 @@ You can read the same credits offline in the app under **Menu → Music sources*
 
 The app uses [Font Awesome Free 7.3.1](https://fontawesome.com/) icons by Fonticons, Inc. under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The SVG icons were converted to Android vector drawables. Music symbols use [Bravura](https://github.com/steinbergmedia/bravura) by Steinberg Media Technologies GmbH under the [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/).
 
-| ☕ Buy me a coffee |
+{% capture kofi_button %}{% include kofi-button.html %}{% endcapture %}
+
+| <span class="kofi-heading">☕ Buy me a coffee {{ kofi_button | strip }}</span> |
 | --- |
 | I build PianoLes in my spare time. What I enjoy most is knowing that something I made can help you enjoy practising the piano. If you like using the app and fancy buying me a coffee, you can do so on [Ko-fi](https://ko-fi.com/alexvanniel). It’s entirely optional: tipping doesn’t unlock extra features, and you don’t need to contribute to use the app. <br><br> Happy playing!<br>Alex |
 

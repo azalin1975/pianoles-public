@@ -114,3 +114,54 @@ a:focus-visible { outline: 3px solid #8761c8; outline-offset: 3px; border-radius
 .markdown-body tbody tr:nth-child(even) { background: #faf7fe; }
 .markdown-body blockquote { border-inline-start: .2rem solid #b992f4; padding-inline-start: 1rem; }
 .markdown-body pre { max-width: 100%; overflow-x: auto; }
+
+.tester-recruitment {
+  margin-bottom: 1.5rem;
+  padding: clamp(1.3rem, 4vw, 2.5rem);
+  border: 1px solid #6f4a96;
+  border-radius: 1rem;
+  background: linear-gradient(115deg, #28183d, #4a2d68);
+  color: #fff;
+}
+.tester-recruitment h2 {
+  margin: 0 0 .75rem;
+  padding: 0;
+  border: 0;
+  font-size: clamp(1.65rem, 4vw, 2.65rem);
+  line-height: 1.1;
+}
+.tester-recruitment p { max-width: 62ch; margin-bottom: 1.15rem; color: #f1e8fb; }
+.tester-signup {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .1rem;
+  max-width: 100%;
+  padding: .65rem 1rem;
+  border-radius: .65rem;
+  background: var(--piano-lilac);
+  color: #28183d;
+  font-weight: 750;
+  text-decoration: none;
+}
+.tester-signup span { font-size: .9rem; font-weight: 550; }
+.tester-signup:hover { background: #f7efff; color: #28183d; text-decoration: underline; }
+.tester-signup:focus-visible { outline-color: #fff; }
+
+.kofi-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .55rem;
+}
+.kofi-button {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+}
+.kofi-button img {
+  display: block;
+  width: clamp(6.5rem, 26vw, 8rem);
+  height: auto;
+}

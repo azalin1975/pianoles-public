@@ -6,6 +6,8 @@ description: Übe selbstständig Klavier mit Noten oder fallenden Notenbalken. I
 
 {% include page-heading.html title="PianoLes" %}
 
+{% include tester-recruitment.html %}
+
 ![PianoLes: Übe in deinem eigenen Tempo mit fallenden Noten über einer Klaviatur.](../assets/pianoles-feature-de.webp)
 
 PianoLes ist eine Android-App zum selbstständigen Klavierüben. Sie hilft Einsteigern und Fortgeschrittenen, Noten zu finden, Passagen zu wiederholen und genauer im Takt zu spielen. Übe am akustischen oder digitalen Klavier mit dem Mikrofon oder direkt über die Bildschirmtasten.
@@ -29,7 +31,9 @@ In der App kannst du dieselben Angaben unter **Menü → Musikquellen** offline 
 
 Die App nutzt Symbole aus [Font Awesome Free 7.3.1](https://fontawesome.com/) von Fonticons, Inc. unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Die SVG-Symbole wurden in Android-Vektorgrafiken umgewandelt. Die Notensymbole stammen aus [Bravura](https://github.com/steinbergmedia/bravura) von Steinberg Media Technologies GmbH unter der [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/).
 
-| ☕ Spendier mir einen Kaffee |
+{% capture kofi_button %}{% include kofi-button.html %}{% endcapture %}
+
+| <span class="kofi-heading">☕ Spendier mir einen Kaffee {{ kofi_button | strip }}</span> |
 | --- |
 | Ich entwickle PianoLes in meiner Freizeit. Am meisten freut mich, dass etwas, das ich selbst gemacht habe, dir dabei hilft, mit Spaß Klavier zu üben. Wenn du die App gern nutzt und mir einen Kaffee spendieren möchtest, kannst du das über [Ko-fi](https://ko-fi.com/alexvanniel) tun. Das ist völlig freiwillig: Du schaltest damit keine zusätzlichen Funktionen frei und kannst die App auch ohne einen Beitrag nutzen. <br><br> Viel Spaß beim Spielen!<br>Alex |
 

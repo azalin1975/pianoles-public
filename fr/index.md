@@ -6,6 +6,8 @@ description: Travaille le piano en autonomie avec une partition ou des notes qui
 
 {% include page-heading.html title="PianoLes" %}
 
+{% include tester-recruitment.html %}
+
 ![PianoLes : travaille à ton rythme avec des notes qui défilent au-dessus du clavier.](../assets/pianoles-feature-fr.webp)
 
 PianoLes est une application Android pour travailler le piano en autonomie. Elle aide les débutants et les pianistes expérimentés à trouver les notes, à répéter des passages et à jouer plus précisément en mesure. Tu peux jouer sur un piano acoustique ou numérique avec le microphone ou utiliser les touches à l’écran.
@@ -29,7 +31,9 @@ Tu peux consulter les mêmes crédits hors ligne dans l’application via **Menu
 
 L’application utilise les icônes de [Font Awesome Free 7.3.1](https://fontawesome.com/) de Fonticons, Inc. sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Les SVG ont été convertis en ressources vectorielles Android. Les symboles musicaux proviennent de [Bravura](https://github.com/steinbergmedia/bravura), de Steinberg Media Technologies GmbH, sous [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/).
 
-| ☕ Offre-moi un café |
+{% capture kofi_button %}{% include kofi-button.html %}{% endcapture %}
+
+| <span class="kofi-heading">☕ Offre-moi un café {{ kofi_button | strip }}</span> |
 | --- |
 | Je développe PianoLes sur mon temps libre. Ce qui me fait le plus plaisir, c’est de savoir qu’une appli que j’ai créée peut t’aider à prendre plaisir à jouer du piano. Si tu aimes l’appli et que tu veux m’offrir un café, tu peux le faire sur [Ko-fi](https://ko-fi.com/alexvanniel). C’est entièrement facultatif : ça ne débloque aucune fonctionnalité et tu n’as pas besoin de contribuer pour utiliser l’appli. <br><br> Amuse-toi bien au piano !<br>Alex |
 
