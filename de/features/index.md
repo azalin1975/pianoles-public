@@ -39,7 +39,7 @@ Das kannst du jetzt mit PianoLes tun.
 
 - Für abgeschlossene Versuche erhältst du Punkte und gegebenenfalls eine Medaille. Deine Bestleistungen findest du unter **Bestleistungen und Medaillen**.
 - Über das Diagrammsymbol neben **Menü** siehst du die Punktzahlen vergleichbarer Übungsvarianten. Sieh frühere Versuche, aktive Übungszeit, Timing, Fehlerquoten und oft schwierige Takte ein.
-- Oben in den **Übungsdaten** siehst du eine Niveaueinschätzung aus deinem gesamten Übungsverlauf. Alle fünf Bibliotheksstufen haben die Schritte **In Entwicklung** und **Beherrscht**. Die Karte kennzeichnet eine vorläufige Einschätzung.
+- Oben in den **Übungsdaten** zeigt **Dein Spielniveau** eine Einschätzung vom **Anfänger** bis zum **Expertenniveau** anhand deines Übungsverlaufs. Du siehst, worauf die Einschätzung beruht und ob du auch auf einer höheren Stufe übst. Für das **Expertenniveau** zählen vollständige Ausführungen auf der höchsten Bibliotheksstufe.
 - Bei einem vorgeschlagenen schwierigen Übergang öffnest du zwei Takte mit Anlauf. Wähle dein Übungstempo und spiele anschließend das ganze Stück im Tempo deiner früheren Versuche, um dein Timing zu vergleichen.
 
 ## Eigene Musik und Übungsdaten

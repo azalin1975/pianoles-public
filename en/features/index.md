@@ -39,7 +39,7 @@ Here’s what you can do with PianoLes today.
 
 - Get a score and, where earned, a medal after a completed attempt. Open **Records and medals** to see your personal bests.
 - Use the chart icon next to **Menu** to view scores for comparable exercise variants. Review earlier attempts, active practice time, timing, error rates and frequently difficult bars.
-- At the top of **Practice data**, you see one level estimate based on your practice history. The five catalogue levels each have **Developing** and **Mastered** stages. The card indicates when the estimate is provisional.
+- At the top of **Practice data**, **Your playing level** estimates your level from **Beginner** to **Expert** using your practice history. See what the estimate is based on and whether you also practise at a higher level. **Expert** requires complete performances at the highest catalogue difficulty.
 - When PianoLes suggests a difficult transition, open two bars including the lead-in. Choose a practice speed, then replay the full piece at the tempo of your earlier attempts to compare your timing.
 
 ## Your music and practice data
