@@ -12,7 +12,7 @@ Here’s what you can do with PianoLes today.
 - Choose from 71 pieces across five difficulty levels. Search by title or composer and listen to a performance before playing.
 - Under **Beginner**, practise one octave of C major, G major and F major up and down, one hand at a time.
 - Fingering practice is available for all 31 pieces and exercises in **Beginner** and **Easy**. Turn it on when choosing a phrase. In **Menu → Practise fingering**, choose **All numbers**, **Key moments** or **Off**. You can use the hints in a phrase or the whole piece. **Key moments** shows numbers at the start and at selected transitions.
-- PianoLes shows finger numbers on the keyboard, falling notes and sheet music. A pink square marks the left hand and a lilac circle marks the right. Numbers appear when practice starts, stay visible while paused and clear when you reset or finish.
+- In falling-note view, finger numbers appear above the corresponding keys and leave the hit line clear. In sheet music, they appear next to the written notes. A pink square marks the left hand and a lilac circle marks the right. Numbers appear when practice starts, stay visible while paused and clear when you reset or finish.
 - Follow sheet music or falling notes. A playhead or note marker helps you keep your place during practice.
 
 {% include feature-screenshots.html items="0|1" captions="Falling notes|Sheet music" %}

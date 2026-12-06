@@ -12,7 +12,7 @@ Das kannst du jetzt mit PianoLes tun.
 - Wähle aus 71 Stücken in fünf Schwierigkeitsstufen. Suche nach Titel oder Komponist und höre dir die Aufführung vor dem Üben an.
 - Übe unter **Anfänger** die C-Dur-, G-Dur- und F-Dur-Tonleitern über eine Oktave auf- und abwärts, jeweils mit einer Hand.
 - Für alle 31 Stücke und Übungen unter **Anfänger** und **Leicht** kannst du den Fingersatz üben. Schalte die Hilfe in der Phrasenauswahl ein. Unter **Menü → Fingersatz üben** wählst du **Alle Zahlen**, **Schlüsselstellen** oder **Aus**. Die Hilfe steht für einzelne Phrasen und für das ganze Stück zur Verfügung. Bei **Schlüsselstellen** erscheinen Zahlen am Anfang und an ausgewählten Übergängen.
-- PianoLes zeigt die Fingerzahlen auf der Tastatur, in den fallenden Noten und in der Notenschrift. Ein rosa Quadrat steht für die linke Hand, ein fliederfarbener Kreis für die rechte. Die Zahlen erscheinen beim Übungsstart, bleiben während einer Pause sichtbar und verschwinden beim Zurücksetzen oder am Ende.
+- In der Ansicht mit fallenden Noten stehen die Fingerzahlen über den zugehörigen Tasten und lassen die Anschlaglinie frei. Im Notenbild stehen sie bei den geschriebenen Noten. Ein rosa Quadrat steht für die linke Hand, ein fliederfarbener Kreis für die rechte. Die Zahlen erscheinen beim Übungsstart, bleiben während einer Pause sichtbar und verschwinden beim Zurücksetzen oder am Ende.
 - Spiele nach Noten oder fallenden Notenbalken. Beim Üben hilft dir ein Positionszeiger oder eine Notenmarkierung, die Stelle im Stück zu finden.
 
 {% include feature-screenshots.html items="0|1" captions="Fallende Noten|Notenansicht" %}
