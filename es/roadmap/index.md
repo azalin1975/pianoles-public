@@ -27,7 +27,7 @@ Estos son los planes pendientes de PianoLes. El orden puede cambiar.
 
 - Ofrecer digitación opcional en más piezas del catálogo, adaptada a la parte que se practica y a la configuración de manos.
 - Ofrecer una evaluación inicial opcional de la precisión de las notas, el ritmo y la coordinación con ambas manos.
-- Estimar el nivel y el rango del alumno a lo largo de las sesiones.
+- Calibrar la estimación provisional del nivel con historiales reales y distintos métodos de entrada.
 - Aumentar el tempo de forma automática y opcional tras varias repeticiones logradas, con la posibilidad de volver al anterior.
 - Volver a practicar los pasajes dominados unos días después para comprobar qué se ha retenido.
 - Practicar juntos fragmentos contiguos, prestando atención a la transición.

@@ -27,7 +27,7 @@ These are PianoLes’s outstanding plans. Priorities may change.
 
 - Offer optional fingering across the wider music catalogue, tailored to the practice part and hand mode.
 - Offer an optional initial assessment of note accuracy, rhythm and two-hand coordination.
-- Continuously estimate the learner’s skill level and rank.
+- Calibrate the provisional level estimate with real practice histories and different input methods.
 - Optionally raise the tempo after several successful repeats, with a way to return to the previous tempo.
 - Revisit mastered passages after a few days to see what the learner remembers.
 - Practise neighbouring passages together, with attention to the transition.

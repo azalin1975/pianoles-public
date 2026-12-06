@@ -37,6 +37,7 @@ Esto es lo que ya puedes hacer con PianoLes.
 
 - Obtén una puntuación y, cuando corresponda, una medalla al completar un intento. Consulta tus mejores marcas en **Récords y medallas**.
 - Usa el icono del gráfico junto a **Menú** para consultar las puntuaciones de variantes comparables. Revisa intentos anteriores, tiempo de práctica activo, precisión rítmica, tasas de errores y compases difíciles.
+- En la parte superior de **Datos de práctica** aparece una estimación del nivel basada en todo el historial. Cada uno de los cinco niveles del catálogo tiene las etapas **En desarrollo** y **Dominado**. La tarjeta indica si la estimación es provisional.
 - Cuando PianoLes sugiera una transición difícil, abre dos compases con la preparación. Elige el tempo de práctica y vuelve a tocar la pieza completa al tempo de tus intentos anteriores para comparar tu precisión rítmica.
 
 ## Tu música y tus datos de práctica

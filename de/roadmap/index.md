@@ -27,7 +27,7 @@ Diese Vorhaben für PianoLes stehen noch aus. Die Reihenfolge kann sich ändern.
 
 - Für weitere Stücke der Musikbibliothek einen optionalen Fingersatz anbieten, abgestimmt auf Übungsstimme und Handeinstellung.
 - Einen freiwilligen Einstiegstest für Notengenauigkeit, Rhythmus und Koordination beider Hände anbieten.
-- Spielniveau und Rang fortlaufend einschätzen.
+- Die vorläufige Niveaueinschätzung mit echten Übungsverläufen und verschiedenen Eingabemethoden kalibrieren.
 - Das Tempo nach mehreren gelungenen Wiederholungen auf Wunsch automatisch erhöhen und das Zurückschalten ermöglichen.
 - Bereits beherrschte Passagen nach einigen Tagen erneut anbieten, um zu sehen, was im Gedächtnis geblieben ist.
 - Benachbarte Abschnitte gemeinsam üben und dabei auf den Übergang achten.

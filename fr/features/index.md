@@ -37,6 +37,7 @@ Voici ce que tu peux faire dès maintenant avec PianoLes.
 
 - Après une tentative terminée, obtiens un score et éventuellement une médaille. Consulte tes records personnels dans **Records et médailles**.
 - Utilise l’icône du graphique à côté de **Menu** pour suivre tes scores par variante comparable. Consulte les tentatives précédentes, le temps de pratique actif, la précision rythmique, le taux d’erreurs et les mesures souvent difficiles.
+- En haut des **Données de pratique**, tu vois une estimation du niveau fondée sur ton historique. Les cinq niveaux du catalogue ont chacun les étapes **En cours d’acquisition** et **Maîtrisé**. La carte indique si l’estimation est provisoire.
 - Si PianoLes te propose une transition difficile, ouvre deux mesures avec une mesure d’approche. Choisis ton tempo, puis rejoue le morceau entier au tempo de tes tentatives précédentes pour comparer ta précision rythmique.
 
 ## Ta musique et tes données de pratique

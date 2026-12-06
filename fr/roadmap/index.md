@@ -27,7 +27,7 @@ Voici les projets encore ouverts pour PianoLes. Leur ordre peut évoluer.
 
 - Proposer des doigtés facultatifs pour davantage de morceaux du catalogue, selon la partie travaillée et la configuration des mains.
 - Proposer une évaluation initiale facultative de la précision des notes, du rythme et de la coordination à deux mains.
-- Estimer le niveau et le rang de l’élève au fil des séances.
+- Calibrer l’estimation provisoire du niveau à partir de véritables historiques et de différents modes de saisie.
 - Permettre au tempo d’augmenter automatiquement après plusieurs répétitions réussies, avec la possibilité de revenir au tempo précédent.
 - Reproposer les passages maîtrisés quelques jours plus tard pour vérifier ce qui a été retenu.
 - Travailler ensemble des passages voisins en prêtant attention à la transition.
