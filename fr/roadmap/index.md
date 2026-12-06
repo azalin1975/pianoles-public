@@ -42,8 +42,10 @@ Voici les projets encore ouverts pour PianoLes. Leur ordre peut évoluer.
 
 ## Première publication sur Google Play
 
+La [politique de confidentialité](../privacy/) est publiée et accessible depuis l’application. Des Android App Bundles précédents ont été compilés et signés localement. Les visuels de la fiche ont été préparés.
+
 - Vérifier les exigences actuelles de Google Play et tester une installation neuve sur Android 16 et sur la version minimale prise en charge.
-- Signer l’Android App Bundle final et préparer la transition pour les personnes qui utilisent l’APK.
-- Vérifier et finaliser la politique de confidentialité et les déclarations de la fiche Play Store.
+- Signer l’Android App Bundle final, vérifier Play App Signing dans la Play Console et préparer la transition pour les personnes qui utilisent l’APK.
+- Ajouter ou vérifier le lien vers la politique de confidentialité dans la fiche Play Store et finaliser les déclarations.
 - Vérifier les droits musicaux dans les pays de distribution et les crédits de la version publiée.
 - Finaliser le compte développeur, la fiche Play Store et l’accès à la production, puis choisir où et comment diffuser l’application.

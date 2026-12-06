@@ -10,8 +10,9 @@ Dit kun je nu met PianoLes doen.
 ## Oefenen en luisteren
 
 - Kies uit 71 stukken op vijf niveaus. Zoek op titel of componist en luister naar de uitvoering voordat je begint.
-- Oefen onder **Beginner** de toonladders van C, G en F majeur over één octaaf, omhoog en omlaag, één hand tegelijk. De oefenfrasen tonen de vingerzetting.
-- Oefen vingerzetting in alle 31 items onder **Beginner** en **Makkelijk**. Zet **Vingerzetting oefenen** aan of uit in de frasekiezer. Via **Menu → Vingerzetting oefenen** kies je voor een frase of het hele stuk alle cijfers, alleen sleutelmomenten of uit. De cijfers blijven tijdens een oefenpauze zichtbaar en verdwijnen bij reset en na afloop. PianoLes toont de voorgestelde vingers op het klavier, op vallende noten en in de bladmuziek van de oefenpartij. Een roze vierkant hoort bij je linkerhand en een lila cirkel bij je rechterhand.
+- Oefen onder **Beginner** de toonladders van C, G en F majeur over één octaaf, omhoog en omlaag, één hand tegelijk.
+- Bij alle 31 stukken en oefeningen onder **Beginner** en **Makkelijk** kun je vingerzetting oefenen. Zet de hulp aan in de frasekiezer. Via **Menu → Vingerzetting oefenen** kies je **Alle cijfers**, **Sleutelmomenten** of **Uit**. De hulp is beschikbaar voor een oefenfrase én voor het hele stuk. Met **Sleutelmomenten** zie je cijfers aan het begin en bij belangrijke overgangen.
+- PianoLes toont de vingercijfers op het klavier, op de vallende noten en in de bladmuziek. Een roze vierkant staat voor links, een lila cirkel voor rechts. De cijfers verschijnen bij de start van het oefenen, blijven staan tijdens een pauze en verdwijnen als je herstart of klaar bent.
 - Speel vanaf bladmuziek of met vallende noten. Tijdens het oefenen helpt een leeslijn of nootmarkering je om je plaats te houden.
 
 {% include feature-screenshots.html items="0|1" captions="Vallende noten|Bladmuziek" %}

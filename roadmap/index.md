@@ -42,8 +42,10 @@ Dit zijn de openstaande plannen voor PianoLes. De volgorde kan veranderen.
 
 ## Eerste Google Play-release
 
+Het [privacybeleid](../privacy/) is gepubliceerd en vanuit de app bereikbaar. Eerdere Android App Bundles zijn lokaal gebouwd en ondertekend, en het beeldmateriaal voor de winkelvermelding is voorbereid.
+
 - De actuele Play-eisen controleren en een schone installatie testen op Android 16 en de oudste ondersteunde versie.
-- De definitieve Android App Bundle ondertekenen en de overstap voor bestaande APK-gebruikers regelen.
-- De privacyverklaring en winkelverklaringen controleren en afronden.
+- De definitieve Android App Bundle ondertekenen, Play App Signing in Play Console verifiëren en de overstap voor bestaande APK-gebruikers regelen.
+- De link naar het privacybeleid in de winkelvermelding invullen of controleren en de winkelverklaringen afronden.
 - De muziekrechten voor de distributielanden en de credits in de release controleren.
 - Het ontwikkelaarsaccount, de winkelvermelding en de productietoegang afronden en kiezen waar en hoe de app wordt aangeboden.

@@ -42,8 +42,10 @@ These are PianoLes’s outstanding plans. Priorities may change.
 
 ## First Google Play release
 
+The [privacy policy](../privacy/) is published and linked from the app. Previous Android App Bundles have been built and signed locally, and store graphics are prepared.
+
 - Check current Play requirements and test a clean installation on Android 16 and the oldest supported version.
-- Sign the final Android App Bundle and plan the transition for existing APK users.
-- Review and finalise the privacy policy and store disclosures.
+- Sign the final Android App Bundle, verify Play App Signing in Play Console and plan the transition for existing APK users.
+- Add or verify the privacy policy link in the store listing and finalise the store disclosures.
 - Check music rights in the distribution countries and audit the release credits.
 - Finalise the developer account, store listing and production access, and decide where and how to distribute the app.
