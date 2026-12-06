@@ -1,0 +1,7 @@
+{% assign tester_language = page.lang | default: site.lang | split: "-" | first %}
+{% assign tester_copy = site.data.tester_recruitment[tester_language] | default: site.data.tester_recruitment.nl %}
+<section class="tester-recruitment" aria-labelledby="tester-recruitment-title">
+  <h2 id="tester-recruitment-title">{{ tester_copy.title | escape }}</h2>
+  <p>{{ tester_copy.description | escape }} <strong>{{ tester_copy.commitment | escape }}</strong></p>
+  <a class="tester-signup" href="mailto:alexvanniel@gmail.com?subject=PianoLes%20Android%20test">{{ tester_copy.signup | escape }}<span>alexvanniel@gmail.com</span></a>
+</section>

@@ -6,6 +6,8 @@ description: Practica piano por tu cuenta con partituras o notas que caen. Conoc
 
 {% include page-heading.html title="PianoLes" %}
 
+{% include tester-recruitment.html %}
+
 ![PianoLes: practica a tu ritmo con notas que caen sobre el teclado.](../assets/pianoles-feature-es.webp)
 
 PianoLes es una aplicación para Android que te ayuda a practicar piano por tu cuenta. Sirve tanto a principiantes como a pianistas con experiencia para encontrar notas, repetir pasajes y tocar con mayor precisión rítmica. Puedes usar el micrófono con un piano acústico o digital, o tocar con las teclas en pantalla.
@@ -29,7 +31,9 @@ Puedes consultar los mismos créditos sin conexión en la aplicación, en **Men�
 
 La aplicación usa iconos de [Font Awesome Free 7.3.1](https://fontawesome.com/), de Fonticons, Inc., con licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Los SVG se convirtieron en recursos vectoriales de Android. Los símbolos musicales usan [Bravura](https://github.com/steinbergmedia/bravura), de Steinberg Media Technologies GmbH, con la licencia [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/).
 
-| ☕ Invítame a un café |
+{% capture kofi_button %}{% include kofi-button.html %}{% endcapture %}
+
+| <span class="kofi-heading">☕ Invítame a un café {{ kofi_button | strip }}</span> |
 | --- |
 | Desarrollo PianoLes en mi tiempo libre. Lo que más me gusta es saber que algo que he creado puede ayudarte a disfrutar practicando piano. Si te gusta usar la aplicación y te apetece invitarme a un café, puedes hacerlo en [Ko-fi](https://ko-fi.com/alexvanniel). Es totalmente voluntario: no desbloquea funciones adicionales y no tienes que aportar nada para usar la aplicación. <br><br> ¡Que disfrutes tocando!<br>Alex |
 

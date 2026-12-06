@@ -1,0 +1,25 @@
+nl:
+  title: "Ik zoek nog testers voor PianoLes"
+  description: "Probeer de Android-app via de gesloten test van Google Play. Oefen met PianoLes en laat me weten wat goed werkt en waar je tegenaan loopt."
+  commitment: "Blijf minimaal twee weken aangemeld als tester."
+  signup: "Meld je per e-mail aan"
+en:
+  title: "I’m still looking for PianoLes testers"
+  description: "Try the Android app through the Google Play closed test. Practise with PianoLes and tell me what works well and where you run into problems."
+  commitment: "Stay enrolled as a tester for at least two weeks."
+  signup: "Sign up by email"
+de:
+  title: "Ich suche noch Tester für PianoLes"
+  description: "Probiere die Android-App im geschlossenen Test bei Google Play aus. Übe mit PianoLes und sag mir, was gut funktioniert und wo du auf Probleme stößt."
+  commitment: "Bleib mindestens zwei Wochen für den Test angemeldet."
+  signup: "Per E-Mail anmelden"
+fr:
+  title: "Je cherche encore des volontaires pour tester PianoLes"
+  description: "Essaie l’application Android via le test fermé de Google Play. Entraîne-toi avec PianoLes et dis-moi ce qui fonctionne bien et quels problèmes tu rencontres."
+  commitment: "Reste inscrit au test pendant au moins deux semaines."
+  signup: "S’inscrire par e-mail"
+es:
+  title: "Sigo buscando personas para probar PianoLes"
+  description: "Prueba la aplicación para Android a través de la prueba cerrada de Google Play. Practica con PianoLes y cuéntame qué funciona bien y con qué problemas te encuentras."
+  commitment: "Sigue inscrito en la prueba durante al menos dos semanas."
+  signup: "Inscríbete por correo"
