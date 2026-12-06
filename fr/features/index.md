@@ -11,6 +11,7 @@ Voici ce que tu peux faire dès maintenant avec PianoLes.
 
 - Choisis parmi 71 morceaux répartis sur cinq niveaux. Recherche un titre ou un compositeur et écoute l’interprétation avant de jouer.
 - Sous **Débutant**, travaille les gammes de do majeur, de sol majeur et de fa majeur sur une octave, en montant et en descendant, une main à la fois. Les passages d’exercice indiquent le doigté.
+- Travaille le doigté des 31 entrées des niveaux **Débutant** et **Facile**. Active ou désactive **Travailler le doigté** dans le sélecteur de phrases. Dans **Menu → Travailler le doigté**, choisis tous les chiffres, les passages clés ou désactivé pour une phrase ou un morceau entier. Les chiffres restent visibles en pause et disparaissent à la réinitialisation et à la fin. PianoLes montre les doigts suggérés sur le clavier, les notes descendantes et la partition de la partie travaillée. Un carré rose indique la main gauche et un cercle lilas la main droite.
 - Joue sur partition ou avec les notes défilantes. Un curseur ou un repère de note t’aide à garder ta place pendant la pratique.
 
 {% include feature-screenshots.html items="0|1" captions="Notes qui défilent|Partition" %}
@@ -19,7 +20,7 @@ Voici ce que tu peux faire dès maintenant avec PianoLes.
 - Utilise le clavier tactile avec plusieurs doigts ou laisse PianoLes écouter ton piano acoustique ou numérique via le microphone.
 - Le réglage de la zone de jeu agrandit les touches utiles à l’écran. Sur écran large, les gammes pour la main gauche restent entièrement à gauche et celles pour la main droite à droite, même avec la zone de jeu ciblée.
 - Branche ton clavier numérique en USB et choisis **MIDI** pour la pratique guidée ou la pratique en rythme. Cette fonction est disponible sur Android et dans les navigateurs compatibles avec Web MIDI. Si la connexion est interrompue, l’exercice se met en pause. Rebranche ton clavier pour reprendre ou choisis une autre entrée dans le menu. Lorsque PianoLes détecte un clavier après une période sans entrée MIDI, l’application sélectionne automatiquement **MIDI**. Tu peux ensuite choisir une autre entrée.
-- Ouvre le **Menu** pour accéder aux réglages de pratique, à la langue et aux informations dans une fenêtre défilante au-dessus de l’exercice.
+- Ouvre le **Menu** pour accéder aux réglages de pratique, à la langue et aux informations dans une fenêtre défilante au-dessus de l’exercice. Touche le point d’interrogation près d’un réglage pour afficher son explication au-dessus du menu.
 - Ouvre **Menu → Commencer avec PianoLes** pour apprendre à choisir un morceau, à régler la pratique et à consulter ta progression.
 
 ## Régler la pratique
@@ -37,6 +38,7 @@ Voici ce que tu peux faire dès maintenant avec PianoLes.
 
 - Après une tentative terminée, obtiens un score et éventuellement une médaille. Consulte tes records personnels dans **Records et médailles**.
 - Utilise l’icône du graphique à côté de **Menu** pour suivre tes scores par variante comparable. Consulte les tentatives précédentes, le temps de pratique actif, la précision rythmique, le taux d’erreurs et les mesures souvent difficiles.
+- En haut des **Données de pratique**, tu vois une estimation du niveau fondée sur ton historique. Les cinq niveaux du catalogue ont chacun les étapes **En cours d’acquisition** et **Maîtrisé**. La carte indique si l’estimation est provisoire.
 - Si PianoLes te propose une transition difficile, ouvre deux mesures avec une mesure d’approche. Choisis ton tempo, puis rejoue le morceau entier au tempo de tes tentatives précédentes pour comparer ta précision rythmique.
 
 ## Ta musique et tes données de pratique

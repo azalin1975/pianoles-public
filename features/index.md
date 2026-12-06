@@ -11,6 +11,7 @@ Dit kun je nu met PianoLes doen.
 
 - Kies uit 71 stukken op vijf niveaus. Zoek op titel of componist en luister naar de uitvoering voordat je begint.
 - Oefen onder **Beginner** de toonladders van C, G en F majeur over één octaaf, omhoog en omlaag, één hand tegelijk. De oefenfrasen tonen de vingerzetting.
+- Oefen vingerzetting in alle 31 items onder **Beginner** en **Makkelijk**. Zet **Vingerzetting oefenen** aan of uit in de frasekiezer. Via **Menu → Vingerzetting oefenen** kies je voor een frase of het hele stuk alle cijfers, alleen sleutelmomenten of uit. De cijfers blijven tijdens een oefenpauze zichtbaar en verdwijnen bij reset en na afloop. PianoLes toont de voorgestelde vingers op het klavier, op vallende noten en in de bladmuziek van de oefenpartij. Een roze vierkant hoort bij je linkerhand en een lila cirkel bij je rechterhand.
 - Speel vanaf bladmuziek of met vallende noten. Tijdens het oefenen helpt een leeslijn of nootmarkering je om je plaats te houden.
 
 {% include feature-screenshots.html items="0|1" captions="Vallende noten|Bladmuziek" %}
@@ -19,7 +20,7 @@ Dit kun je nu met PianoLes doen.
 - Gebruik het schermklavier met meerdere vingers of laat PianoLes via de microfoon luisteren naar je akoestische of digitale piano.
 - Met toetsfocus krijgen de benodigde schermtoetsen meer ruimte. Op brede schermen staan linkerhandtoonladders volledig links en rechterhandtoonladders volledig rechts, ook met toetsfocus.
 - Sluit een digitaal klavier via USB aan en kies **MIDI** voor begeleid oefenen of oefenen op tempo. Dit werkt op Android en in browsers met Web MIDI. Bij een verbroken verbinding pauzeert de oefening. Sluit het klavier opnieuw aan om te hervatten of kies in het menu een andere invoer. Zodra PianoLes een klavier detecteert na een periode zonder MIDI-invoer, selecteert de app **MIDI** automatisch. Je kunt daarna zelf een andere invoer kiezen.
-- Open **Menu** om oefeninstellingen, taal en aanvullende informatie in één scrollbaar venster boven de oefening te bekijken.
+- Open **Menu** om oefeninstellingen, taal en aanvullende informatie in één scrollbaar venster boven de oefening te bekijken. Tik op het vraagteken bij een instelling om de uitleg boven het menu te openen.
 - Bekijk via **Menu → Wegwijs in PianoLes** hoe je een stuk kiest, de oefeninstellingen aanpast en je voortgang terugziet.
 
 ## Oefening instellen
@@ -37,6 +38,7 @@ Dit kun je nu met PianoLes doen.
 
 - Krijg na een afgeronde poging een score en eventueel een medaille. Open **Records en medailles** om je persoonlijke records te bekijken.
 - Gebruik het grafiekicoon naast **Menu** om scores per vergelijkbare oefenvariant te zien. Bekijk eerdere pogingen, je actieve oefentijd, timing, foutpercentages en maten die vaak lastig zijn.
+- Bovenaan **Oefengegevens** zie je één niveau-inschatting op basis van je oefengeschiedenis. Elk van de vijf catalogusniveaus heeft de stappen **In ontwikkeling** en **Beheerst**. De kaart geeft aan hoe voorlopig de inschatting is.
 - Open bij een voorgestelde lastige overgang twee maten met aanloop. Kies een oefentempo en speel daarna het hele stuk opnieuw op het tempo van je eerdere pogingen om je timing te vergelijken.
 
 ## Eigen muziek en oefengegevens

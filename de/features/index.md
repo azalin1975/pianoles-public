@@ -11,6 +11,7 @@ Das kannst du jetzt mit PianoLes tun.
 
 - Wähle aus 71 Stücken in fünf Schwierigkeitsstufen. Suche nach Titel oder Komponist und höre dir die Aufführung vor dem Üben an.
 - Übe unter **Anfänger** die C-Dur-, G-Dur- und F-Dur-Tonleitern über eine Oktave auf- und abwärts, jeweils mit einer Hand. Die Übungsabschnitte zeigen den Fingersatz.
+- Übe den Fingersatz in allen 31 Einträgen unter **Anfänger** und **Leicht**. Schalte **Fingersatz üben** in der Phrasenauswahl ein oder aus. Über **Menü → Fingersatz üben** wählst du für eine Phrase oder das ganze Stück alle Zahlen, die Schlüsselstellen oder Aus. Bei einer Übungspause bleiben die Zahlen sichtbar und verschwinden beim Zurücksetzen und nach dem Ende. PianoLes zeigt die vorgeschlagenen Finger auf der Tastatur, in den fallenden Noten und in der Notenschrift der Übungsstimme. Ein rosa Quadrat steht für die linke Hand, ein fliederfarbener Kreis für die rechte.
 - Spiele nach Noten oder fallenden Notenbalken. Beim Üben hilft dir ein Positionszeiger oder eine Notenmarkierung, die Stelle im Stück zu finden.
 
 {% include feature-screenshots.html items="0|1" captions="Fallende Noten|Notenansicht" %}
@@ -19,7 +20,7 @@ Das kannst du jetzt mit PianoLes tun.
 - Spiele mit mehreren Fingern auf der Bildschirmklaviatur oder nutze das Mikrofon für dein akustisches oder digitales Klavier.
 - Mit dem Tastenfokus bekommen die benötigten Bildschirmtasten mehr Platz. Auf breiten Bildschirmen liegen Tonleitern für die linke Hand vollständig links und für die rechte Hand vollständig rechts, auch mit Tastenfokus.
 - Schließe ein Digitalpiano per USB an und wähle **MIDI** für geführtes Üben oder Spielen im Tempo. Das funktioniert unter Android und in Browsern mit Web MIDI. Bei einer unterbrochenen Verbindung wird die Übung pausiert. Schließe das Keyboard wieder an oder wähle im Menü eine andere Eingabe. Sobald nach einer Zeit ohne MIDI-Eingabe ein Keyboard erkannt wird, wählt PianoLes automatisch **MIDI**. Danach kannst du eine andere Eingabe wählen.
-- Öffne **Menü**, um Übungseinstellungen, Sprache und weitere Informationen in einem scrollbaren Fenster über der Übung aufzurufen.
+- Öffne **Menü**, um Übungseinstellungen, Sprache und weitere Informationen in einem scrollbaren Fenster über der Übung aufzurufen. Tippe auf das Fragezeichen bei einer Einstellung, um die Erklärung über dem Menü zu öffnen.
 - Unter **Menü → Erste Schritte mit PianoLes** erfährst du, wie du Stücke auswählst, Übungseinstellungen anpasst und deinen Fortschritt ansiehst.
 
 ## Übung einstellen
@@ -37,6 +38,7 @@ Das kannst du jetzt mit PianoLes tun.
 
 - Für abgeschlossene Versuche erhältst du Punkte und gegebenenfalls eine Medaille. Deine Bestleistungen findest du unter **Bestleistungen und Medaillen**.
 - Über das Diagrammsymbol neben **Menü** siehst du die Punktzahlen vergleichbarer Übungsvarianten. Sieh frühere Versuche, aktive Übungszeit, Timing, Fehlerquoten und oft schwierige Takte ein.
+- Oben in den **Übungsdaten** siehst du eine Niveaueinschätzung aus deinem gesamten Übungsverlauf. Alle fünf Bibliotheksstufen haben die Schritte **In Entwicklung** und **Beherrscht**. Die Karte kennzeichnet eine vorläufige Einschätzung.
 - Bei einem vorgeschlagenen schwierigen Übergang öffnest du zwei Takte mit Anlauf. Wähle dein Übungstempo und spiele anschließend das ganze Stück im Tempo deiner früheren Versuche, um dein Timing zu vergleichen.
 
 ## Eigene Musik und Übungsdaten

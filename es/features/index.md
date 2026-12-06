@@ -11,6 +11,7 @@ Esto es lo que ya puedes hacer con PianoLes.
 
 - Elige entre 71 piezas repartidas en cinco niveles. Busca por título o compositor y escucha la interpretación antes de tocar.
 - En **Principiante**, practica una octava de las escalas de do mayor, sol mayor y fa mayor, ascendente y descendente, con una mano cada vez. Las frases de práctica muestran la digitación.
+- Practica la digitación de las 31 entradas de los niveles **Principiante** y **Fácil**. Activa o desactiva **Practicar la digitación** en el selector de frases. En **Menú → Practicar la digitación**, elige todos los números, los momentos clave o desactivada para una frase o la pieza completa. Los números siguen visibles durante la pausa y desaparecen al reiniciar y al terminar. PianoLes muestra los dedos sugeridos en el teclado, en las notas que caen y en la partitura de la parte practicada. Un cuadrado rosa indica la mano izquierda y un círculo lila, la derecha.
 - Toca siguiendo la partitura o las notas descendentes. Un cursor o un resaltado te ayuda a seguir el lugar de la pieza durante la práctica.
 
 {% include feature-screenshots.html items="0|1" captions="Notas que caen|Partitura" %}
@@ -19,7 +20,7 @@ Esto es lo que ya puedes hacer con PianoLes.
 - Toca el teclado en pantalla con varios dedos o deja que PianoLes escuche tu piano acústico o digital a través del micrófono.
 - El enfoque del teclado da más espacio a las teclas de práctica en pantalla. En pantallas anchas, las escalas de mano izquierda quedan enteramente a la izquierda y las de mano derecha a la derecha, incluso con el enfoque del teclado.
 - Conecta un teclado digital por USB y elige **MIDI** para la práctica guiada o a tempo. Funciona en Android y en los navegadores compatibles con Web MIDI. Si se pierde la conexión, la práctica se pausa. Vuelve a conectar el teclado para continuar o elige otra entrada en el menú. Cuando PianoLes detecta un teclado tras estar sin entrada MIDI, selecciona **MIDI** automáticamente. Después puedes elegir otra entrada.
-- Abre el **Menú** para consultar los ajustes de práctica, el idioma y la información adicional en una ventana desplazable sobre el ejercicio.
+- Abre el **Menú** para consultar los ajustes de práctica, el idioma y la información adicional en una ventana desplazable sobre el ejercicio. Pulsa el signo de interrogación junto a un ajuste para abrir su explicación sobre el menú.
 - Abre **Menú → Comenzar con PianoLes** para aprender a elegir una pieza, ajustar la práctica y consultar tu progreso.
 
 ## Configurar la práctica
@@ -37,6 +38,7 @@ Esto es lo que ya puedes hacer con PianoLes.
 
 - Obtén una puntuación y, cuando corresponda, una medalla al completar un intento. Consulta tus mejores marcas en **Récords y medallas**.
 - Usa el icono del gráfico junto a **Menú** para consultar las puntuaciones de variantes comparables. Revisa intentos anteriores, tiempo de práctica activo, precisión rítmica, tasas de errores y compases difíciles.
+- En la parte superior de **Datos de práctica** aparece una estimación del nivel basada en todo el historial. Cada uno de los cinco niveles del catálogo tiene las etapas **En desarrollo** y **Dominado**. La tarjeta indica si la estimación es provisional.
 - Cuando PianoLes sugiera una transición difícil, abre dos compases con la preparación. Elige el tempo de práctica y vuelve a tocar la pieza completa al tempo de tus intentos anteriores para comparar tu precisión rítmica.
 
 ## Tu música y tus datos de práctica

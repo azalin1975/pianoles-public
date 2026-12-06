@@ -22,12 +22,13 @@ Voici les projets encore ouverts pour PianoLes. Leur ordre peut évoluer.
 - Récompenser des étapes comme jouer pour la première fois à deux mains ou atteindre le tempo d’origine.
 - Proposer de courtes leçons pour débutants avec un doigté facultatif pour les premiers exercices.
 - Ajouter un métronome sonore et un repère visuel de la pulsation.
+- Évaluer la facilité d’exécution et la valeur pédagogique des doigtés suggérés aux niveaux Débutant et Facile, par partie et par main.
 
 ## Approfondissement
 
-- Proposer des doigtés facultatifs pour davantage de morceaux du catalogue, selon la partie travaillée et la configuration des mains.
+- Proposer des doigtés facultatifs pour les autres niveaux du catalogue, selon la partie travaillée et la configuration des mains.
 - Proposer une évaluation initiale facultative de la précision des notes, du rythme et de la coordination à deux mains.
-- Estimer le niveau et le rang de l’élève au fil des séances.
+- Calibrer l’estimation provisoire du niveau à partir de véritables historiques et de différents modes de saisie.
 - Permettre au tempo d’augmenter automatiquement après plusieurs répétitions réussies, avec la possibilité de revenir au tempo précédent.
 - Reproposer les passages maîtrisés quelques jours plus tard pour vérifier ce qui a été retenu.
 - Travailler ensemble des passages voisins en prêtant attention à la transition.

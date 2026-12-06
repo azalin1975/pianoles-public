@@ -11,6 +11,7 @@ Here’s what you can do with PianoLes today.
 
 - Choose from 71 pieces across five difficulty levels. Search by title or composer and listen to a performance before playing.
 - Under **Beginner**, practise one octave of C major, G major and F major up and down, one hand at a time. The practice sections show the fingering.
+- Practise fingering in all 31 Beginner and Easy items. Turn **Practise fingering** on or off in the phrase picker. Under **Menu → Practise fingering**, choose all numbers, key moments or off for a phrase or the whole piece. Numbers stay visible when practice is paused and clear at reset and completion. PianoLes displays suggested fingers on the keyboard, falling notes and the sheet music for the practice part. A pink square marks the left hand and a lilac circle marks the right.
 - Follow sheet music or falling notes. A playhead or note marker helps you keep your place during practice.
 
 {% include feature-screenshots.html items="0|1" captions="Falling notes|Sheet music" %}
@@ -19,7 +20,7 @@ Here’s what you can do with PianoLes today.
 - Play the on-screen keyboard with several fingers, or let PianoLes listen to your acoustic or digital piano through the microphone.
 - Keyboard focus gives the required on-screen keys more space. On wide screens, left-hand scales stay entirely on the left and right-hand scales stay entirely on the right, including with keyboard focus.
 - Connect a digital keyboard by USB and choose **MIDI** for guided practice or practice at tempo. This works on Android and in browsers that support Web MIDI. If the connection drops, practice pauses. Reconnect the keyboard to resume or choose another input in the menu. When a keyboard becomes available after no MIDI input was detected, PianoLes selects **MIDI** automatically. You can then choose a different input.
-- Open **Menu** to access practice settings, language and additional information in one scrollable window over the lesson.
+- Open **Menu** to access practice settings, language and additional information in one scrollable window over the lesson. Select the question mark next to a setting to open its explanation above the menu.
 - Open **Menu → Getting started with PianoLes** to learn how to choose a piece, adjust practice settings and review your progress.
 
 ## Set up your practice
@@ -37,6 +38,7 @@ Here’s what you can do with PianoLes today.
 
 - Get a score and, where earned, a medal after a completed attempt. Open **Records and medals** to see your personal bests.
 - Use the chart icon next to **Menu** to view scores for comparable exercise variants. Review earlier attempts, active practice time, timing, error rates and frequently difficult bars.
+- At the top of **Practice data**, you see one level estimate based on your practice history. The five catalogue levels each have **Developing** and **Mastered** stages. The card indicates when the estimate is provisional.
 - When PianoLes suggests a difficult transition, open two bars including the lead-in. Choose a practice speed, then replay the full piece at the tempo of your earlier attempts to compare your timing.
 
 ## Your music and practice data
