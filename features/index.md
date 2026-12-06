@@ -39,7 +39,7 @@ Dit kun je nu met PianoLes doen.
 
 - Krijg na een afgeronde poging een score en eventueel een medaille. Open **Records en medailles** om je persoonlijke records te bekijken.
 - Gebruik het grafiekicoon naast **Menu** om scores per vergelijkbare oefenvariant te zien. Bekijk eerdere pogingen, je actieve oefentijd, timing, foutpercentages en maten die vaak lastig zijn.
-- Bovenaan **Oefengegevens** zie je één niveau-inschatting op basis van je oefengeschiedenis. Elk van de vijf catalogusniveaus heeft de stappen **In ontwikkeling** en **Beheerst**. De kaart geeft aan hoe voorlopig de inschatting is.
+- Bovenaan **Oefengegevens** staat **Je speelniveau**, een inschatting van **Beginner** tot **Expert** op basis van je oefengeschiedenis. Je ziet waarop de inschatting steunt en of je ook op een hoger niveau oefent. Voor **Expert** tellen volledige uitvoeringen op het hoogste catalogusniveau.
 - Open bij een voorgestelde lastige overgang twee maten met aanloop. Kies een oefentempo en speel daarna het hele stuk opnieuw op het tempo van je eerdere pogingen om je timing te vergelijken.
 
 ## Eigen muziek en oefengegevens
