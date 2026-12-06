@@ -10,8 +10,9 @@ Esto es lo que ya puedes hacer con PianoLes.
 ## Practicar y escuchar
 
 - Elige entre 71 piezas repartidas en cinco niveles. Busca por título o compositor y escucha la interpretación antes de tocar.
-- En **Principiante**, practica una octava de las escalas de do mayor, sol mayor y fa mayor, ascendente y descendente, con una mano cada vez. Las frases de práctica muestran la digitación.
-- Practica la digitación de las 31 entradas de los niveles **Principiante** y **Fácil**. Activa o desactiva **Practicar la digitación** en el selector de frases. En **Menú → Practicar la digitación**, elige todos los números, los momentos clave o desactivada para una frase o la pieza completa. Los números siguen visibles durante la pausa y desaparecen al reiniciar y al terminar. PianoLes muestra los dedos sugeridos en el teclado, en las notas que caen y en la partitura de la parte practicada. Un cuadrado rosa indica la mano izquierda y un círculo lila, la derecha.
+- En **Principiante**, practica una octava de las escalas de do mayor, sol mayor y fa mayor, ascendente y descendente, con una mano cada vez.
+- Puedes practicar la digitación de las 31 piezas y ejercicios de **Principiante** y **Fácil**. Activa la ayuda al elegir una frase. En **Menú → Practicar la digitación**, elige **Todos los números**, **Momentos clave** o **Desactivada**. Puedes usar la ayuda en una frase o en la pieza completa. Con **Momentos clave** aparecen números al inicio y en algunas transiciones.
+- PianoLes muestra los números en el teclado, en las notas que caen y en la partitura. Un cuadrado rosa indica la mano izquierda y un círculo lila, la derecha. Los números aparecen al empezar, siguen visibles durante la pausa y desaparecen al reiniciar o terminar.
 - Toca siguiendo la partitura o las notas descendentes. Un cursor o un resaltado te ayuda a seguir el lugar de la pieza durante la práctica.
 
 {% include feature-screenshots.html items="0|1" captions="Notas que caen|Partitura" %}

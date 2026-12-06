@@ -42,8 +42,10 @@ Estos son los planes pendientes de PianoLes. El orden puede cambiar.
 
 ## Primera publicación en Google Play
 
+La [política de privacidad](../privacy/) está publicada y enlazada desde la aplicación. Las versiones anteriores del Android App Bundle se han compilado y firmado localmente. Las imágenes de la ficha están preparadas.
+
 - Comprobar los requisitos actuales de Google Play y probar una instalación limpia en Android 16 y en la versión más antigua compatible.
-- Firmar el Android App Bundle definitivo y preparar la transición para quienes ya usan el APK.
-- Revisar y finalizar la política de privacidad y las declaraciones de la ficha de Play Store.
+- Firmar el Android App Bundle definitivo, verificar Play App Signing en Play Console y preparar la transición para quienes ya usan el APK.
+- Añadir o verificar el enlace de la política de privacidad en la ficha de Play Store y finalizar las declaraciones.
 - Comprobar los derechos musicales en los países de distribución y los créditos de la versión publicada.
 - Finalizar la cuenta de desarrollador, la ficha de Play Store y el acceso a producción, y decidir dónde y cómo se distribuirá la aplicación.

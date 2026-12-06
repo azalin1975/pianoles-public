@@ -42,8 +42,10 @@ Diese Vorhaben für PianoLes stehen noch aus. Die Reihenfolge kann sich ändern.
 
 ## Erste Veröffentlichung bei Google Play
 
+Die [Datenschutzerklärung](../privacy/) ist veröffentlicht und in der App verlinkt. Frühere Android App Bundles wurden lokal erstellt und signiert. Die Grafiken für den Store-Eintrag sind vorbereitet.
+
 - Aktuelle Play-Anforderungen prüfen und eine Neuinstallation unter Android 16 sowie unter der ältesten unterstützten Version testen.
-- Das endgültige Android App Bundle signieren und den Umstieg für bestehende APK-Nutzende vorbereiten.
-- Datenschutzerklärung und Angaben im Store prüfen und abschließen.
+- Das endgültige Android App Bundle signieren, Play App Signing in der Play Console prüfen und den Umstieg für bestehende APK-Nutzende vorbereiten.
+- Den Link zur Datenschutzerklärung im Store-Eintrag ergänzen oder prüfen und die Angaben im Store abschließen.
 - Musikrechte für die Vertriebsländer und Quellenangaben in der Veröffentlichung prüfen.
 - Entwicklerkonto, Store-Eintrag und Produktionszugang abschließen und über die Vertriebsform entscheiden.

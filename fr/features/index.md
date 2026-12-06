@@ -10,8 +10,9 @@ Voici ce que tu peux faire dès maintenant avec PianoLes.
 ## Pratiquer et écouter
 
 - Choisis parmi 71 morceaux répartis sur cinq niveaux. Recherche un titre ou un compositeur et écoute l’interprétation avant de jouer.
-- Sous **Débutant**, travaille les gammes de do majeur, de sol majeur et de fa majeur sur une octave, en montant et en descendant, une main à la fois. Les passages d’exercice indiquent le doigté.
-- Travaille le doigté des 31 entrées des niveaux **Débutant** et **Facile**. Active ou désactive **Travailler le doigté** dans le sélecteur de phrases. Dans **Menu → Travailler le doigté**, choisis tous les chiffres, les passages clés ou désactivé pour une phrase ou un morceau entier. Les chiffres restent visibles en pause et disparaissent à la réinitialisation et à la fin. PianoLes montre les doigts suggérés sur le clavier, les notes descendantes et la partition de la partie travaillée. Un carré rose indique la main gauche et un cercle lilas la main droite.
+- Sous **Débutant**, travaille les gammes de do majeur, de sol majeur et de fa majeur sur une octave, en montant et en descendant, une main à la fois.
+- Tu peux travailler le doigté des 31 morceaux et exercices des niveaux **Débutant** et **Facile**. Active l’aide quand tu choisis une phrase. Dans **Menu → Travailler le doigté**, choisis **Tous les chiffres**, **Passages clés** ou **Désactivé**. L’aide fonctionne par phrase ou sur le morceau entier. Avec **Passages clés**, les chiffres s’affichent au début et à certaines transitions.
+- PianoLes affiche les chiffres sur le clavier, les notes descendantes et la partition. Un carré rose indique la main gauche et un cercle lilas la main droite. Les chiffres s’affichent au début de la pratique, restent visibles pendant la pause et disparaissent quand tu recommences ou termines.
 - Joue sur partition ou avec les notes défilantes. Un curseur ou un repère de note t’aide à garder ta place pendant la pratique.
 
 {% include feature-screenshots.html items="0|1" captions="Notes qui défilent|Partition" %}
