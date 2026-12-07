@@ -14,6 +14,7 @@ Dit kun je nu met PianoLes doen.
 - Bij alle 31 stukken en oefeningen onder **Beginner** en **Makkelijk** kun je vingerzetting oefenen. Zet de hulp aan in de frasekiezer. Via **Menu → Vingerzetting oefenen** kies je **Alle cijfers**, **Sleutelmomenten** of **Uit**. De hulp is beschikbaar voor een oefenfrase én voor het hele stuk. Met **Sleutelmomenten** zie je cijfers aan het begin en bij belangrijke overgangen.
 - Bij vallende noten staan de vingercijfers boven de bijbehorende toetsen en blijft de aanslaglijn vrij. In bladmuziek staan de cijfers bij de geschreven noten. Een roze vierkant staat voor links, een lila cirkel voor rechts. De cijfers verschijnen bij de start van het oefenen, blijven staan tijdens een pauze en verdwijnen als je herstart of klaar bent.
 - Speel vanaf bladmuziek of met vallende noten. Tijdens het oefenen helpt een leeslijn of nootmarkering je om je plaats te houden.
+- Bij vallende noten wijst een verlichte kolom de volgende toets aan. Op het speelmoment licht de aanslaglijn in die kolom kort op. Bij Doorspelen op tempo blijft daarna een zachte markering zichtbaar totdat je de toets volgens de notenbalk loslaat.
 
 {% include feature-screenshots.html items="0|1" captions="Vallende noten|Bladmuziek" %}
 

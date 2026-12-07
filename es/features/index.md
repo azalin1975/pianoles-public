@@ -14,6 +14,7 @@ Esto es lo que ya puedes hacer con PianoLes.
 - Puedes practicar la digitación de las 31 piezas y ejercicios de **Principiante** y **Fácil**. Activa la ayuda al elegir una frase. En **Menú → Practicar la digitación**, elige **Todos los números**, **Momentos clave** o **Desactivada**. Puedes usar la ayuda en una frase o en la pieza completa. Con **Momentos clave** aparecen números al inicio y en algunas transiciones.
 - En la vista de notas que caen, los números aparecen encima de las teclas correspondientes y dejan libre la línea de pulsación. En la partitura aparecen junto a las notas escritas. Un cuadrado rosa indica la mano izquierda y un círculo lila, la derecha. Los números aparecen al empezar, siguen visibles durante la pausa y desaparecen al reiniciar o terminar.
 - Toca siguiendo la partitura o las notas descendentes. Un cursor o un resaltado te ayuda a seguir el lugar de la pieza durante la práctica.
+- En la vista de notas descendentes, una columna iluminada indica la siguiente tecla. En el momento de tocar, la línea de pulsación brilla brevemente en esa columna. En el modo Tocar a tempo, queda una marca más suave hasta el momento de soltar la tecla.
 
 {% include feature-screenshots.html items="0|1" captions="Notas que caen|Partitura" %}
 

@@ -14,6 +14,7 @@ Here’s what you can do with PianoLes today.
 - Fingering practice is available for all 31 pieces and exercises in **Beginner** and **Easy**. Turn it on when choosing a phrase. In **Menu → Practise fingering**, choose **All numbers**, **Key moments** or **Off**. You can use the hints in a phrase or the whole piece. **Key moments** shows numbers at the start and at selected transitions.
 - In falling-note view, finger numbers appear above the corresponding keys and leave the hit line clear. In sheet music, they appear next to the written notes. A pink square marks the left hand and a lilac circle marks the right. Numbers appear when practice starts, stay visible while paused and clear when you reset or finish.
 - Follow sheet music or falling notes. A playhead or note marker helps you keep your place during practice.
+- In falling-note view, a lit column shows which key to play next. The hit line briefly glows in that column when it is time to play. In Play at tempo, a softer marker stays visible until the note bar reaches its release point.
 
 {% include feature-screenshots.html items="0|1" captions="Falling notes|Sheet music" %}
 
