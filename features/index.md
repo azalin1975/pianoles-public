@@ -11,9 +11,13 @@ Dit kun je nu met PianoLes doen.
 
 - Kies uit 71 stukken op vijf niveaus. Zoek op titel of componist en luister naar de uitvoering voordat je begint.
 - Oefen onder **Beginner** de toonladders van C, G en F majeur over één octaaf, omhoog en omlaag, één hand tegelijk.
-- Bij alle 31 stukken en oefeningen onder **Beginner** en **Makkelijk** kun je vingerzetting oefenen. Zet de hulp aan in de frasekiezer. Via **Menu → Vingerzetting oefenen** kies je **Alle cijfers**, **Sleutelmomenten** of **Uit**. De hulp is beschikbaar voor een oefenfrase én voor het hele stuk. Met **Sleutelmomenten** zie je cijfers aan het begin en bij belangrijke overgangen.
+- Begin met een bekende melodie of toonladder. De catalogus houdt bij het indelen rekening met het ritme, de sprongen en de handcoördinatie op origineel tempo. In **Alle noten** kan de volledige partij zwaarder zijn.
+- Onder **Makkelijk** staan zes korte, originele PianoLes-stukken voor één hand, elk met twee oefenfrasen en optionele vingerzetting.
+- Bij 37 stukken en oefeningen in **Beginner**, **Makkelijk** en **Moeilijk** kun je vingerzetting oefenen. Zet de hulp aan in de frasekiezer. Via **Menu → Vingerzetting oefenen** kies je **Alle cijfers**, **Sleutelmomenten** of **Uit**. De hulp is beschikbaar voor een oefenfrase én voor het hele stuk. Met **Sleutelmomenten** zie je cijfers aan het begin en bij belangrijke overgangen.
 - Bij vallende noten staan de vingercijfers boven de bijbehorende toetsen en blijft de aanslaglijn vrij. In bladmuziek staan de cijfers bij de geschreven noten. Een roze vierkant staat voor links, een lila cirkel voor rechts. De cijfers verschijnen bij de start van het oefenen, blijven staan tijdens een pauze en verdwijnen als je herstart of klaar bent.
 - Speel vanaf bladmuziek of met vallende noten. Tijdens het oefenen helpt een leeslijn of nootmarkering je om je plaats te houden.
+- Bij vallende noten wijst een verlichte kolom de volgende toets aan. Op het speelmoment licht de aanslaglijn in die kolom kort op. Bij Doorspelen op tempo blijft daarna een zachte markering zichtbaar totdat je de toets volgens de notenbalk loslaat.
+- Zet in het menu het metronoomspoor aan om de tel te horen tijdens oefenen of luisteren naar stukken uit de catalogus. Het spoor staat standaard uit en heeft een eigen volumeregeling. Bij een gedempt spoor is de volumeschuif grijs en blijft de opgeslagen stand behouden.
 
 {% include feature-screenshots.html items="0|1" captions="Vallende noten|Bladmuziek" %}
 

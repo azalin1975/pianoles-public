@@ -11,9 +11,13 @@ Here’s what you can do with PianoLes today.
 
 - Choose from 71 pieces across five difficulty levels. Search by title or composer and listen to a performance before playing.
 - Under **Beginner**, practise one octave of C major, G major and F major up and down, one hand at a time.
-- Fingering practice is available for all 31 pieces and exercises in **Beginner** and **Easy**. Turn it on when choosing a phrase. In **Menu → Practise fingering**, choose **All numbers**, **Key moments** or **Off**. You can use the hints in a phrase or the whole piece. **Key moments** shows numbers at the start and at selected transitions.
+- Start with a familiar melody or scale. Catalog levels reflect rhythm, leaps and hand coordination at the original tempo. The full part in **All notes** may be more demanding.
+- **Easy** includes six short original PianoLes pieces for one hand, each with two practice phrases and optional fingering.
+- Fingering practice is available for 37 pieces and exercises across **Beginner**, **Easy** and **Difficult**. Turn it on when choosing a phrase. In **Menu → Practise fingering**, choose **All numbers**, **Key moments** or **Off**. You can use the hints in a phrase or the whole piece. **Key moments** shows numbers at the start and at selected transitions.
 - In falling-note view, finger numbers appear above the corresponding keys and leave the hit line clear. In sheet music, they appear next to the written notes. A pink square marks the left hand and a lilac circle marks the right. Numbers appear when practice starts, stay visible while paused and clear when you reset or finish.
 - Follow sheet music or falling notes. A playhead or note marker helps you keep your place during practice.
+- In falling-note view, a lit column shows which key to play next. The hit line briefly glows in that column when it is time to play. In Play at tempo, a softer marker stays visible until the note bar reaches its release point.
+- Turn on the metronome in the menu to hear the beat when practising or listening to catalog pieces. It is off by default and has its own volume control. Muting a track greys out its volume slider and keeps its saved level.
 
 {% include feature-screenshots.html items="0|1" captions="Falling notes|Sheet music" %}
 

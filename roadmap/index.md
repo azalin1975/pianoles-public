@@ -21,12 +21,12 @@ Dit zijn de openstaande plannen voor PianoLes. De volgorde kan veranderen.
 - Aantoonbaar minder fouten belonen op basis van vergelijkbare pogingen.
 - Mijlpalen belonen, zoals voor het eerst met beide handen spelen of het oorspronkelijke tempo halen.
 - Korte beginnerslessen aanbieden met optionele vingerzetting bij de eerste oefeningen.
-- Een hoorbare metronoom en een visuele maatpuls toevoegen.
-- De vingerzettingsvoorstellen onder Beginner en Makkelijk per oefenpartij en hand beoordelen op speelbaarheid en leerwaarde.
+- Een visuele maatpuls toevoegen die ook bruikbaar is als de microfoon meeluistert.
+- De bestaande vingerzettingsvoorstellen per oefenpartij en hand beoordelen op speelbaarheid en leerwaarde.
 
 ## Verdieping
 
-- Optionele vingerzetting aanbieden voor de overige catalogusniveaus, afgestemd op oefenpartij en handmodus.
+- Optionele vingerzetting toevoegen aan catalogusstukken die nog geen vingerzetting hebben, afgestemd op de oefenpartij en handmodus.
 - Een optionele nulmeting aanbieden voor nootnauwkeurigheid, ritme en tweehandscoördinatie.
 - Kalibreer de drempels voor de speelniveaukaart met echte oefenhistorieën en verschillende invoermethoden.
 - Het tempo optioneel automatisch verhogen na meerdere geslaagde herhalingen, met de mogelijkheid terug te schakelen.
