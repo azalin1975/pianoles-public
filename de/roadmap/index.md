@@ -21,7 +21,7 @@ Diese Vorhaben für PianoLes stehen noch aus. Die Reihenfolge kann sich ändern.
 - Nachweisbar weniger Fehler in vergleichbaren Versuchen belohnen.
 - Meilensteine belohnen, etwa das erste Spielen mit beiden Händen oder das Erreichen des Originaltempos.
 - Kurze Anfängerlektionen mit optionalem Fingersatz für die ersten Übungen anbieten.
-- Ein hörbares Metronom und eine sichtbare Taktanzeige ergänzen.
+- Eine sichtbare Taktanzeige ergänzen, die auch bei aktivem Mikrofon nutzbar ist.
 - Die vorgeschlagenen Fingersätze für Anfänger und Leicht je Übungsstimme und Hand auf Spielbarkeit und Lernwert prüfen.
 
 ## Vertiefung

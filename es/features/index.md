@@ -15,6 +15,7 @@ Esto es lo que ya puedes hacer con PianoLes.
 - En la vista de notas que caen, los números aparecen encima de las teclas correspondientes y dejan libre la línea de pulsación. En la partitura aparecen junto a las notas escritas. Un cuadrado rosa indica la mano izquierda y un círculo lila, la derecha. Los números aparecen al empezar, siguen visibles durante la pausa y desaparecen al reiniciar o terminar.
 - Toca siguiendo la partitura o las notas descendentes. Un cursor o un resaltado te ayuda a seguir el lugar de la pieza durante la práctica.
 - En la vista de notas descendentes, una columna iluminada indica la siguiente tecla. En el momento de tocar, la línea de pulsación brilla brevemente en esa columna. En el modo Tocar a tempo, queda una marca más suave hasta el momento de soltar la tecla.
+- Activa el metrónomo en el menú para oír el pulso al practicar o escuchar piezas del catálogo. Está desactivado por defecto y tiene su propio control de volumen. Cuando una pista se silencia, su control de volumen queda en gris y conserva el ajuste.
 
 {% include feature-screenshots.html items="0|1" captions="Notas que caen|Partitura" %}
 

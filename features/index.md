@@ -15,6 +15,7 @@ Dit kun je nu met PianoLes doen.
 - Bij vallende noten staan de vingercijfers boven de bijbehorende toetsen en blijft de aanslaglijn vrij. In bladmuziek staan de cijfers bij de geschreven noten. Een roze vierkant staat voor links, een lila cirkel voor rechts. De cijfers verschijnen bij de start van het oefenen, blijven staan tijdens een pauze en verdwijnen als je herstart of klaar bent.
 - Speel vanaf bladmuziek of met vallende noten. Tijdens het oefenen helpt een leeslijn of nootmarkering je om je plaats te houden.
 - Bij vallende noten wijst een verlichte kolom de volgende toets aan. Op het speelmoment licht de aanslaglijn in die kolom kort op. Bij Doorspelen op tempo blijft daarna een zachte markering zichtbaar totdat je de toets volgens de notenbalk loslaat.
+- Zet in het menu het metronoomspoor aan om de tel te horen tijdens oefenen of luisteren naar stukken uit de catalogus. Het spoor staat standaard uit en heeft een eigen volumeregeling. Bij een gedempt spoor is de volumeschuif grijs en blijft de opgeslagen stand behouden.
 
 {% include feature-screenshots.html items="0|1" captions="Vallende noten|Bladmuziek" %}
 

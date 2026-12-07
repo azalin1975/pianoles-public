@@ -15,6 +15,7 @@ Das kannst du jetzt mit PianoLes tun.
 - In der Ansicht mit fallenden Noten stehen die Fingerzahlen über den zugehörigen Tasten und lassen die Anschlaglinie frei. Im Notenbild stehen sie bei den geschriebenen Noten. Ein rosa Quadrat steht für die linke Hand, ein fliederfarbener Kreis für die rechte. Die Zahlen erscheinen beim Übungsstart, bleiben während einer Pause sichtbar und verschwinden beim Zurücksetzen oder am Ende.
 - Spiele nach Noten oder fallenden Notenbalken. Beim Üben hilft dir ein Positionszeiger oder eine Notenmarkierung, die Stelle im Stück zu finden.
 - Bei fallenden Noten zeigt eine beleuchtete Spalte die nächste Taste an. Zum Anschlag leuchtet die Anschlaglinie in dieser Spalte kurz auf. Im Modus „Im Tempo spielen“ bleibt anschließend eine dezente Markierung bis zum Ende des Notenbalkens sichtbar.
+- Schalte das Metronom im Menü ein, um beim Üben oder Anhören von Katalogstücken den Takt zu hören. Es ist standardmäßig aus und hat einen eigenen Lautstärkeregler. Bei einer stummgeschalteten Spur ist der Lautstärkeregler ausgegraut und die Einstellung bleibt gespeichert.
 
 {% include feature-screenshots.html items="0|1" captions="Fallende Noten|Notenansicht" %}
 

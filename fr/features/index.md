@@ -15,6 +15,7 @@ Voici ce que tu peux faire dès maintenant avec PianoLes.
 - Avec les notes descendantes, les chiffres de doigté s’affichent au-dessus des touches correspondantes et la ligne de frappe reste dégagée. Dans la partition, ils apparaissent à côté des notes écrites. Un carré rose indique la main gauche et un cercle lilas la main droite. Les chiffres s’affichent au début de la pratique, restent visibles pendant la pause et disparaissent quand tu recommences ou termines.
 - Joue sur partition ou avec les notes défilantes. Un curseur ou un repère de note t’aide à garder ta place pendant la pratique.
 - Dans la vue des notes descendantes, une colonne éclairée indique la prochaine touche. Au moment de jouer, la ligne de frappe s’illumine brièvement dans cette colonne. En mode Jouer au tempo, un repère plus discret reste visible jusqu’au moment de relâcher la touche.
+- Active le métronome dans le menu pour entendre la pulsation en travaillant ou en écoutant un morceau du catalogue. Il est désactivé par défaut et dispose de son propre réglage de volume. Quand une piste est coupée, son curseur de volume est grisé et son réglage est conservé.
 
 {% include feature-screenshots.html items="0|1" captions="Notes qui défilent|Partition" %}
 
