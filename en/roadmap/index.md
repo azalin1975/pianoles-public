@@ -22,11 +22,11 @@ These are PianoLes’s outstanding plans. Priorities may change.
 - Reward milestones such as playing with both hands for the first time or reaching the original tempo.
 - Offer short beginner lessons with optional fingering for the first exercises.
 - Add a visual bar pulse that works while using the microphone.
-- Review the suggested fingerings in Beginner and Easy for playability and teaching value, by practice part and hand.
+- Review existing fingering suggestions for playability and teaching value, by practice part and hand.
 
 ## Further development
 
-- Offer optional fingering for the remaining catalogue levels, tailored to the practice part and hand mode.
+- Offer optional fingering for catalog pieces that still lack it, tailored to the practice part and hand mode.
 - Offer an optional initial assessment of note accuracy, rhythm and two-hand coordination.
 - Calibrate the provisional level estimate with real practice histories and different input methods.
 - Optionally raise the tempo after several successful repeats, with a way to return to the previous tempo.

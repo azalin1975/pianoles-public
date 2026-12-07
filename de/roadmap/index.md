@@ -22,11 +22,11 @@ Diese Vorhaben für PianoLes stehen noch aus. Die Reihenfolge kann sich ändern.
 - Meilensteine belohnen, etwa das erste Spielen mit beiden Händen oder das Erreichen des Originaltempos.
 - Kurze Anfängerlektionen mit optionalem Fingersatz für die ersten Übungen anbieten.
 - Eine sichtbare Taktanzeige ergänzen, die auch bei aktivem Mikrofon nutzbar ist.
-- Die vorgeschlagenen Fingersätze für Anfänger und Leicht je Übungsstimme und Hand auf Spielbarkeit und Lernwert prüfen.
+- Die vorhandenen Fingersatzvorschläge je Übungsstimme und Hand auf Spielbarkeit und pädagogischen Nutzen prüfen.
 
 ## Vertiefung
 
-- Für die übrigen Schwierigkeitsstufen einen optionalen Fingersatz anbieten, abgestimmt auf Übungsstimme und Handeinstellung.
+- Optionalen Fingersatz für Katalogstücke ohne Fingersatz anbieten, abgestimmt auf Übungsstimme und Handeinstellung.
 - Einen freiwilligen Einstiegstest für Notengenauigkeit, Rhythmus und Koordination beider Hände anbieten.
 - Die vorläufige Niveaueinschätzung mit echten Übungsverläufen und verschiedenen Eingabemethoden kalibrieren.
 - Das Tempo nach mehreren gelungenen Wiederholungen auf Wunsch automatisch erhöhen und das Zurückschalten ermöglichen.

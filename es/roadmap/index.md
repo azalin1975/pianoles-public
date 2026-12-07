@@ -22,11 +22,11 @@ Estos son los planes pendientes de PianoLes. El orden puede cambiar.
 - Recompensar hitos como tocar por primera vez con ambas manos o alcanzar el tempo original.
 - Ofrecer lecciones breves para principiantes con digitación opcional en los primeros ejercicios.
 - Añadir una indicación visual del pulso que pueda usarse con el micrófono.
-- Evaluar la facilidad de ejecución y el valor didáctico de las digitaciones propuestas en Principiante y Fácil, por parte y mano.
+- Evaluar la facilidad de ejecución y el valor didáctico de las digitaciones existentes, por parte y mano.
 
 ## Profundización
 
-- Ofrecer digitación opcional en los demás niveles del catálogo, adaptada a la parte que se practica y a la configuración de manos.
+- Ofrecer digitación opcional para las piezas del catálogo que aún no la tienen, según la parte y la configuración de manos.
 - Ofrecer una evaluación inicial opcional de la precisión de las notas, el ritmo y la coordinación con ambas manos.
 - Calibrar la estimación provisional del nivel con historiales reales y distintos métodos de entrada.
 - Aumentar el tempo de forma automática y opcional tras varias repeticiones logradas, con la posibilidad de volver al anterior.
