@@ -54,7 +54,7 @@ Dit kun je nu met PianoLes doen.
 {% include feature-screenshots.html items="2" captions="Muziekbibliotheek" %}
 
 - Je oefengeschiedenis en voorkeuren blijven lokaal bewaard. PianoLes bewaart geen microfoonopnamen.
-- Exporteer en importeer oefengeschiedenis, scores, timing en persoonlijke records als JSON. Je ziet vóór import wat het bestand bevat, en PianoLes behoudt het hoogste record per variant.
+- Maak via **Oefengegevens** een JSON-back-up van oefengeschiedenis, timing, records, instellingen en rondleidingstatus op web en Android. Neem desgewenst maximaal 16 MiB eigen muziek mee. Bekijk vooraf wat wordt hersteld. Instellingen worden vervangen, bestaande pogingen blijven behouden en per variant blijft het hoogste record staan. Oudere back-ups blijven bruikbaar.
 
 ## Gebruik en toegankelijkheid
 

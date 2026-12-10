@@ -9,7 +9,7 @@ Dit zijn de openstaande plannen voor PianoLes. De volgorde kan veranderen.
 
 ## Gericht oefenen
 
-- Back-up en herstel uitbreiden met instellingen, optioneel eigen muziek en later ook niveau en beloningen. Vóór herstel tonen welke gegevens worden teruggezet.
+- Neem opgeslagen beloningen mee in back-up en herstel zodra PianoLes die afzonderlijk bewaart.
 - Zelf een begin- en eindmaat kiezen met behoud van de handmodus.
 - Een gekozen fragment automatisch laten herhalen.
 - Vóór het oefenen de microfoon of MIDI-verbinding testen en tonen welke noten PianoLes herkent.
@@ -21,7 +21,7 @@ Dit zijn de openstaande plannen voor PianoLes. De volgorde kan veranderen.
 - Aantoonbaar minder fouten belonen op basis van vergelijkbare pogingen.
 - Mijlpalen belonen, zoals voor het eerst met beide handen spelen of het oorspronkelijke tempo halen.
 - Korte beginnerslessen aanbieden met optionele vingerzetting bij de eerste oefeningen.
-- Een visuele maatpuls toevoegen die ook bruikbaar is als de microfoon meeluistert.
+- Een stille visuele maatpuls toevoegen die bruikbaar is als de microfoon meeluistert. De maatpuls staat standaard uit en is via het menu in en uit te schakelen.
 - De bestaande vingerzettingsvoorstellen per oefenpartij en hand beoordelen op speelbaarheid en leerwaarde.
 
 ## Verdieping

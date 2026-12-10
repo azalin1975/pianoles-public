@@ -9,7 +9,7 @@ These are PianoLes’s outstanding plans. Priorities may change.
 
 ## Focused practice
 
-- Extend backup and restore to settings, optionally imported music, and later skill levels and rewards. Preview what will be restored.
+- Include saved rewards in backup and restore once PianoLes stores them separately.
 - Choose the first and last bar to practise while keeping the selected hand mode.
 - Loop a selected passage automatically.
 - Check the microphone or MIDI connection before practice and see which notes PianoLes recognises.
@@ -21,7 +21,7 @@ These are PianoLes’s outstanding plans. Priorities may change.
 - Reward measurable reductions in errors across comparable attempts.
 - Reward milestones such as playing with both hands for the first time or reaching the original tempo.
 - Offer short beginner lessons with optional fingering for the first exercises.
-- Add a visual bar pulse that works while using the microphone.
+- Add a silent visual beat indicator that works while using the microphone. Keep it off by default and let players turn it on or off in the menu.
 - Review existing fingering suggestions for playability and teaching value, by practice part and hand.
 
 ## Further development

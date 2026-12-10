@@ -54,7 +54,7 @@ Here’s what you can do with PianoLes today.
 {% include feature-screenshots.html items="2" captions="Music library" %}
 
 - Practice history and preferences are stored locally. PianoLes does not keep microphone recordings.
-- Export or import practice history, scores, timing and personal bests as JSON. Preview the import and keep the highest record for each variant.
+- In **Practice data**, back up practice history, timing, personal bests, settings and tour status as JSON on web and Android. Optionally include up to 16 MiB of imported music. Preview the restore before confirming. Settings are replaced, existing attempts are kept and the highest record for each variant is preserved. Older backups can still be imported.
 
 ## Using PianoLes
 

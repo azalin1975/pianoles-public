@@ -9,7 +9,7 @@ Estos son los planes pendientes de PianoLes. El orden puede cambiar.
 
 ## Práctica específica
 
-- Ampliar la copia de seguridad y la restauración a los ajustes, la música importada de forma opcional y, más adelante, el nivel y las recompensas. Mostrar qué datos se restaurarán antes de empezar.
+- Incluir las recompensas guardadas en las copias de seguridad y la restauración cuando PianoLes las almacene por separado.
 - Elegir el compás inicial y final sin perder la configuración de manos.
 - Repetir automáticamente un fragmento seleccionado.
 - Comprobar el micrófono o la conexión MIDI antes de practicar y mostrar qué notas reconoce PianoLes.
@@ -21,7 +21,7 @@ Estos son los planes pendientes de PianoLes. El orden puede cambiar.
 - Recompensar la reducción medible de errores entre intentos comparables.
 - Recompensar hitos como tocar por primera vez con ambas manos o alcanzar el tempo original.
 - Ofrecer lecciones breves para principiantes con digitación opcional en los primeros ejercicios.
-- Añadir una indicación visual del pulso que pueda usarse con el micrófono.
+- Añadir una indicación visual y silenciosa del pulso que funcione con el micrófono. Estará desactivada de forma predeterminada y se podrá activar o desactivar en el menú.
 - Evaluar la facilidad de ejecución y el valor didáctico de las digitaciones existentes, por parte y mano.
 
 ## Profundización

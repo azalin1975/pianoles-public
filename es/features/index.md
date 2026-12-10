@@ -54,7 +54,7 @@ Esto es lo que ya puedes hacer con PianoLes.
 {% include feature-screenshots.html items="2" captions="Biblioteca musical" %}
 
 - El historial y los ajustes se conservan en el dispositivo. PianoLes no guarda grabaciones del micrófono.
-- Exporta o importa el historial, las puntuaciones, la precisión rítmica y los récords personales en formato JSON. Antes de importar se muestra el contenido y se conserva la mejor marca de cada variante.
+- En **Datos de práctica**, guarda en JSON el historial, la precisión rítmica, los récords, los ajustes y el estado del recorrido en la web y Android. Puedes incluir hasta 16 MiB de música importada. Revisa el contenido antes de confirmar. Se sustituyen los ajustes y se conservan los intentos existentes y la mejor marca de cada variante. Puedes seguir importando copias antiguas.
 
 ## Usar PianoLes
 
