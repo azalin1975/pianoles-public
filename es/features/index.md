@@ -18,6 +18,7 @@ Esto es lo que ya puedes hacer con PianoLes.
 - Toca siguiendo la partitura o las notas descendentes. Un cursor o un resaltado te ayuda a seguir el lugar de la pieza durante la práctica.
 - En la vista de notas descendentes, una columna iluminada indica la siguiente tecla. En el momento de tocar, la línea de pulsación brilla brevemente en esa columna. En el modo Tocar a tempo, queda una marca más suave hasta el momento de soltar la tecla.
 - Activa el metrónomo en el menú para oír el pulso al practicar o escuchar piezas del catálogo. Está desactivado por defecto y tiene su propio control de volumen. Cuando una pista se silencia, su control de volumen queda en gris y conserva el ajuste.
+- Activa **Menú → Indicador visual del pulso** para ver un anillo dorado y silencioso en las piezas del catálogo. El número blanco indica el tiempo y un rombo más grande marca el primero. El indicador está desactivado de forma predeterminada y funciona con el micrófono. El anillo comienza en el primer tiempo de la cuenta atrás.
 
 {% include feature-screenshots.html items="0|1" captions="Notas que caen|Partitura" %}
 
@@ -31,7 +32,7 @@ Esto es lo que ya puedes hacer con PianoLes.
 ## Configurar la práctica
 
 - En **Práctica guiada**, PianoLes espera a que toques las teclas correctas. En **Tocar a tempo**, la pieza sigue avanzando. Durante la práctica tú tocas tu parte. Pulsa **Escuchar** para oírla.
-- Ajusta el tempo entre un cuarto y dos veces y media la velocidad original. Activa o desactiva la cuenta atrás de tres segundos.
+- Ajusta el tempo entre un cuarto y dos veces y media la velocidad original. Activa o desactiva la cuenta atrás.
 - Muestra los nombres y los indicadores de las notas, y amplía las teclas útiles para la práctica si lo necesitas.
 - Ajusta o silencia por separado tu parte y el acompañamiento.
 

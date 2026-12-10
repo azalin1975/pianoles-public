@@ -21,7 +21,6 @@ Dit zijn de openstaande plannen voor PianoLes. De volgorde kan veranderen.
 - Aantoonbaar minder fouten belonen op basis van vergelijkbare pogingen.
 - Mijlpalen belonen, zoals voor het eerst met beide handen spelen of het oorspronkelijke tempo halen.
 - Korte beginnerslessen aanbieden met optionele vingerzetting bij de eerste oefeningen.
-- Een stille visuele maatpuls toevoegen die bruikbaar is als de microfoon meeluistert. De maatpuls staat standaard uit en is via het menu in en uit te schakelen.
 - De bestaande vingerzettingsvoorstellen per oefenpartij en hand beoordelen op speelbaarheid en leerwaarde.
 
 ## Verdieping

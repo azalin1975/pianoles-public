@@ -18,6 +18,7 @@ Here’s what you can do with PianoLes today.
 - Follow sheet music or falling notes. A playhead or note marker helps you keep your place during practice.
 - In falling-note view, a lit column shows which key to play next. The hit line briefly glows in that column when it is time to play. In Play at tempo, a softer marker stays visible until the note bar reaches its release point.
 - Turn on the metronome in the menu to hear the beat when practising or listening to catalog pieces. It is off by default and has its own volume control. Muting a track greys out its volume slider and keeps its saved level.
+- Turn on **Menu → Visual beat indicator** for a silent gold ring in catalog pieces. A white number shows the beat and a larger diamond marks beat one. The indicator is off by default and works with microphone input. The ring starts on beat one during the count-in.
 
 {% include feature-screenshots.html items="0|1" captions="Falling notes|Sheet music" %}
 
@@ -31,7 +32,7 @@ Here’s what you can do with PianoLes today.
 ## Set up your practice
 
 - Choose **Guided practice** to wait for the right keys, or **Play at tempo** to keep the piece moving. During practice, you play your own part. Use **Listen** to hear it played back.
-- Set the tempo between a quarter and two and a half times the original speed. Turn the three-second count-in on or off.
+- Set the tempo between a quarter and two and a half times the original speed. Turn the count-in on or off.
 - Show note names and markers, and give the relevant practice keys more room when needed.
 - Adjust or mute your part and the backing track independently.
 
