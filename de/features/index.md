@@ -38,6 +38,7 @@ Das kannst du jetzt mit PianoLes tun.
 ## Rückmeldung und Fortschritt
 
 - Sieh beim Pausieren und am Ende, welche Anschläge zu früh, zu spät, fehlend oder zusätzlich waren. Die Mikrofonerkennung liefert Schätzwerte, besonders bei Akkorden.
+- In **Anfänger** und **Leicht** zählt ein Anschlag bis zu 150 ms vor oder nach dem Schlag sowohl für die Punktzahl als auch in der Timinganalyse als rechtzeitig.
 
 {% include feature-screenshots.html items="3" captions="Timinganalyse" %}
 

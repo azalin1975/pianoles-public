@@ -38,6 +38,7 @@ Dit kun je nu met PianoLes doen.
 ## Feedback en voortgang
 
 - Bekijk bij pauze en na afloop welke aanslagen vroeg, laat, gemist of extra waren. Microfoonherkenning is een schatting, vooral bij akkoorden.
+- Bij **Beginner** en **Makkelijk** telt een aanslag tot 150 ms vóór of na de tel als op tijd, zowel voor de score als in het timingoverzicht.
 
 {% include feature-screenshots.html items="3" captions="Timinganalyse" %}
 

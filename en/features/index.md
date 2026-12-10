@@ -38,6 +38,7 @@ Here’s what you can do with PianoLes today.
 ## Feedback and progress
 
 - When you pause or finish, see which notes were early, late, missed or extra. Microphone recognition is an estimate, especially for chords.
+- In **Beginner** and **Easy**, notes played up to 150 ms before or after the beat count as on time in both the score and the timing report.
 
 {% include feature-screenshots.html items="3" captions="Timing analysis" %}
 

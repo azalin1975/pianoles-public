@@ -38,6 +38,7 @@ Esto es lo que ya puedes hacer con PianoLes.
 ## Resultados y progreso
 
 - Al pausar o terminar, consulta qué notas fueron adelantadas, tardías, omitidas o adicionales. El reconocimiento por micrófono es una estimación, especialmente con acordes.
+- En **Principiante** y **Fácil**, una nota tocada hasta 150 ms antes o después del pulso cuenta como puntual tanto en la puntuación como en el informe de ritmo.
 
 {% include feature-screenshots.html items="3" captions="Análisis de la pulsación" %}
 
