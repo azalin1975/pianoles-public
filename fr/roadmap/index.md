@@ -36,6 +36,10 @@ Voici les projets encore ouverts pour PianoLes. Leur ordre peut évoluer.
 - Réduire progressivement les indications dans les passages familiers et permettre de les réactiver.
 - Proposer des exercices de lecture à vue, de rythme, de formation de l’oreille, d’autres gammes et des arpèges.
 
+## Maintenance Android
+
+- Remplacer les appels obsolètes aux API Android pour la navigation arrière, la disposition des fenêtres, l’accessibilité et le MIDI. Vérifier le comportement sur la version minimale prise en charge et sur une version récente d’Android.
+
 ## Nouvelles plateformes
 
 - Créer une version de PianoLes pour iPhone et iPad (iOS et iPadOS).
