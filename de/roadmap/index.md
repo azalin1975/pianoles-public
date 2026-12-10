@@ -36,6 +36,10 @@ Diese Vorhaben für PianoLes stehen noch aus. Die Reihenfolge kann sich ändern.
 - Hinweise in vertrauten Passagen schrittweise reduzieren und jederzeit wieder einschaltbar machen.
 - Eigenständige Übungen für Blattspiel, Rhythmus, Gehörbildung, weitere Tonleitern und Arpeggien anbieten.
 
+## Android-Wartung
+
+- Veraltete Android-API-Aufrufe für die Zurück-Navigation, das Fensterlayout, die Barrierefreiheit und MIDI ersetzen. Das Verhalten auf der ältesten unterstützten und einer aktuellen Android-Version prüfen.
+
 ## Weitere Plattformen
 
 - Eine Version von PianoLes für iPhone und iPad (iOS und iPadOS) entwickeln.

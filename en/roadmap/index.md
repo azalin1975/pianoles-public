@@ -36,6 +36,10 @@ These are PianoLes’s outstanding plans. Priorities may change.
 - Gradually reduce cues in familiar passages and let learners turn them back on.
 - Offer separate exercises for sight-reading, rhythm, ear training, more scales and arpeggios.
 
+## Android maintenance
+
+- Replace deprecated Android API calls for back navigation, window layout, accessibility and MIDI. Check behaviour on the oldest supported Android version and on a recent version.
+
 ## Platform expansion
 
 - Create a version of PianoLes for iPhone and iPad (iOS and iPadOS).
