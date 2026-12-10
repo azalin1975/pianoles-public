@@ -9,7 +9,7 @@ Voici les projets encore ouverts pour PianoLes. Leur ordre peut évoluer.
 
 ## Pratique ciblée
 
-- Étendre la sauvegarde et la restauration aux réglages, à la musique importée en option, puis au niveau et aux récompenses. Afficher les données qui seront restaurées avant de lancer l’opération.
+- Inclure les récompenses enregistrées dans la sauvegarde et la restauration dès que PianoLes les stocke séparément.
 - Choisir la première et la dernière mesure à travailler tout en conservant la configuration des mains.
 - Répéter automatiquement un passage sélectionné.
 - Vérifier le microphone ou la connexion MIDI avant la pratique et afficher les notes reconnues par PianoLes.
@@ -21,7 +21,7 @@ Voici les projets encore ouverts pour PianoLes. Leur ordre peut évoluer.
 - Récompenser une baisse mesurable des erreurs sur des tentatives comparables.
 - Récompenser des étapes comme jouer pour la première fois à deux mains ou atteindre le tempo d’origine.
 - Proposer de courtes leçons pour débutants avec un doigté facultatif pour les premiers exercices.
-- Ajouter un repère visuel de la pulsation utilisable avec le microphone.
+- Ajouter un repère visuel et silencieux de la pulsation utilisable avec le microphone. Il sera désactivé par défaut et pourra être activé ou désactivé dans le menu.
 - Évaluer la facilité d’exécution et la valeur pédagogique des doigtés existants, par partie et par main.
 
 ## Approfondissement

@@ -54,7 +54,7 @@ Das kannst du jetzt mit PianoLes tun.
 {% include feature-screenshots.html items="2" captions="Musikbibliothek" %}
 
 - Übungsverlauf und Einstellungen bleiben lokal gespeichert. PianoLes speichert keine Mikrofonaufnahmen.
-- Exportiere und importiere Übungsverlauf, Punkte, Timing und Bestleistungen als JSON. Vor dem Import siehst du den Inhalt, und der höchste Rekord pro Variante bleibt erhalten.
+- Sichere unter **Übungsdaten** Übungsverlauf, Timing, Bestleistungen, Einstellungen und den Status der Einführung als JSON im Web und unter Android. Eigene Musik bis 16 MiB kann optional enthalten sein. Vor dem Wiederherstellen siehst du den Inhalt. Einstellungen werden ersetzt, vorhandene Versuche und die höchste Bestleistung je Variante bleiben erhalten. Ältere Sicherungen lassen sich weiterhin importieren.
 
 ## PianoLes verwenden
 
