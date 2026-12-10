@@ -38,6 +38,7 @@ Voici ce que tu peux faire dès maintenant avec PianoLes.
 ## Retours et progression
 
 - Pendant une pause ou à la fin, repère les notes jouées trop tôt, trop tard, manquées ou ajoutées. La reconnaissance par microphone reste une estimation, surtout pour les accords.
+- En **Débutant** et **Facile**, une note jouée jusqu’à 150 ms avant ou après le temps compte comme jouée à temps pour le score et dans le bilan rythmique.
 
 {% include feature-screenshots.html items="3" captions="Analyse du timing" %}
 
