@@ -18,6 +18,7 @@ Dit kun je nu met PianoLes doen.
 - Speel vanaf bladmuziek of met vallende noten. Tijdens het oefenen helpt een leeslijn of nootmarkering je om je plaats te houden.
 - Bij vallende noten wijst een verlichte kolom de volgende toets aan. Op het speelmoment licht de aanslaglijn in die kolom kort op. Bij Doorspelen op tempo blijft daarna een zachte markering zichtbaar totdat je de toets volgens de notenbalk loslaat.
 - Zet in het menu het metronoomspoor aan om de tel te horen tijdens oefenen of luisteren naar stukken uit de catalogus. Het spoor staat standaard uit en heeft een eigen volumeregeling. Bij een gedempt spoor is de volumeschuif grijs en blijft de opgeslagen stand behouden.
+- Zet **Menu → Visuele maatpuls** aan voor een stille gouden maatring bij catalogusstukken. Het witte cijfer toont de tel en een grotere diamant markeert tel één. De ring staat standaard uit en werkt ook terwijl de microfoon meeluistert. De ring begint op tel één tijdens het aftellen.
 
 {% include feature-screenshots.html items="0|1" captions="Vallende noten|Bladmuziek" %}
 
@@ -31,7 +32,7 @@ Dit kun je nu met PianoLes doen.
 ## Oefening instellen
 
 - Kies **Gewoon oefenen** om op de juiste toetsen te wachten, of **Doorspelen op tempo** om het stuk te laten doorlopen. Bij het oefenen speel je zelf de eigen partij. Met **Luisteren** hoor je die partij weer.
-- Stel het tempo in van een kwart tot tweeënhalf keer de originele snelheid. Zet de aftel van drie seconden desgewenst aan of uit.
+- Stel het tempo in van een kwart tot tweeënhalf keer de originele snelheid. Zet het aftellen desgewenst aan of uit.
 - Toon nootnamen en markeringen en geef de relevante oefentoetsen zo nodig meer ruimte.
 - Regel het volume van je eigen partij en de begeleiding afzonderlijk, of demp ze.
 

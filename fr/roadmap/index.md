@@ -21,7 +21,6 @@ Voici les projets encore ouverts pour PianoLes. Leur ordre peut évoluer.
 - Récompenser une baisse mesurable des erreurs sur des tentatives comparables.
 - Récompenser des étapes comme jouer pour la première fois à deux mains ou atteindre le tempo d’origine.
 - Proposer de courtes leçons pour débutants avec un doigté facultatif pour les premiers exercices.
-- Ajouter un repère visuel et silencieux de la pulsation utilisable avec le microphone. Il sera désactivé par défaut et pourra être activé ou désactivé dans le menu.
 - Évaluer la facilité d’exécution et la valeur pédagogique des doigtés existants, par partie et par main.
 
 ## Approfondissement

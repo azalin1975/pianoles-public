@@ -21,7 +21,6 @@ Estos son los planes pendientes de PianoLes. El orden puede cambiar.
 - Recompensar la reducción medible de errores entre intentos comparables.
 - Recompensar hitos como tocar por primera vez con ambas manos o alcanzar el tempo original.
 - Ofrecer lecciones breves para principiantes con digitación opcional en los primeros ejercicios.
-- Añadir una indicación visual y silenciosa del pulso que funcione con el micrófono. Estará desactivada de forma predeterminada y se podrá activar o desactivar en el menú.
 - Evaluar la facilidad de ejecución y el valor didáctico de las digitaciones existentes, por parte y mano.
 
 ## Profundización

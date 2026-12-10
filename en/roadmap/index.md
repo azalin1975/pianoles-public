@@ -21,7 +21,6 @@ These are PianoLes’s outstanding plans. Priorities may change.
 - Reward measurable reductions in errors across comparable attempts.
 - Reward milestones such as playing with both hands for the first time or reaching the original tempo.
 - Offer short beginner lessons with optional fingering for the first exercises.
-- Add a silent visual beat indicator that works while using the microphone. Keep it off by default and let players turn it on or off in the menu.
 - Review existing fingering suggestions for playability and teaching value, by practice part and hand.
 
 ## Further development

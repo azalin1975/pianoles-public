@@ -18,6 +18,7 @@ Das kannst du jetzt mit PianoLes tun.
 - Spiele nach Noten oder fallenden Notenbalken. Beim Üben hilft dir ein Positionszeiger oder eine Notenmarkierung, die Stelle im Stück zu finden.
 - Bei fallenden Noten zeigt eine beleuchtete Spalte die nächste Taste an. Zum Anschlag leuchtet die Anschlaglinie in dieser Spalte kurz auf. Im Modus „Im Tempo spielen“ bleibt anschließend eine dezente Markierung bis zum Ende des Notenbalkens sichtbar.
 - Schalte das Metronom im Menü ein, um beim Üben oder Anhören von Katalogstücken den Takt zu hören. Es ist standardmäßig aus und hat einen eigenen Lautstärkeregler. Bei einer stummgeschalteten Spur ist der Lautstärkeregler ausgegraut und die Einstellung bleibt gespeichert.
+- Schalte **Menü → Visuelle Taktanzeige** ein, um bei Katalogstücken einen lautlosen goldenen Taktring zu sehen. Die weiße Zahl zeigt den Schlag und eine größere Raute markiert den ersten Schlag. Die Anzeige ist standardmäßig aus und funktioniert auch mit dem Mikrofon. Der Ring beginnt beim Einzählen auf dem ersten Schlag.
 
 {% include feature-screenshots.html items="0|1" captions="Fallende Noten|Notenansicht" %}
 
