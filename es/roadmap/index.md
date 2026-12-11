@@ -5,14 +5,6 @@ lang: es
 
 {% include page-heading.html title="Hoja de ruta" section="roadmap" %}
 
-## Cambios recientes
-
-- **0.25.0** · El indicador visual en forma de rombo y el metrónomo empiezan juntos en el primer tiempo, incluso sin cuenta atrás. Las ayudas visuales se pueden activar o desactivar por separado o en conjunto. Para Elisa suena más despacio y empieza con la anacrusa correcta.
-- Las copias de seguridad y la restauración ya incluyen los ajustes, el progreso de la visita guiada y, de forma opcional, la música importada. El botón para cerrar la visita está junto a los botones de navegación.
-- **0.24.1** · En Principiante y Fácil, las notas tocadas hasta 150 ms antes o después del pulso cuentan como puntuales en la puntuación y en el resumen de ritmo.
-
-Consulta las [funciones disponibles](../features/).
-
 ## Planes pendientes
 
 El orden puede cambiar.
@@ -64,3 +56,63 @@ La [política de privacidad](../privacy/) está publicada y enlazada desde la ap
 - Añadir o verificar el enlace de la política de privacidad en la ficha de Play Store y finalizar las declaraciones.
 - Comprobar los derechos musicales en los países de distribución y los créditos de la versión publicada.
 - Finalizar la cuenta de desarrollador, la ficha de Play Store y el acceso a producción, y decidir dónde y cómo se distribuirá la aplicación.
+
+## Historial de versiones
+
+Todas las versiones documentadas en el historial del proyecto, incluidas las versiones de prueba y de preparación. Consulta las [funciones disponibles](../features/).
+
+| Versión | Cambios completados |
+| --- | --- |
+| 0.25.0 | El indicador en rombo y el metrónomo empiezan juntos en el primer tiempo, incluso sin cuenta atrás. Las ayudas visuales se activan por separado o en conjunto. Para Elisa suena más despacio y con la anacrusa correcta. Las copias incluyen ajustes, progreso de la visita y, opcionalmente, música importada. Se actualizaron la visita y las API de Android. |
+| 0.24.1 | En Principiante y Fácil, el margen de ±150 ms se aplica a la puntuación y al resumen de ritmo. |
+| 0.24.0 | Dificultad reajustada, seis piezas fáciles originales, metrónomo opcional e indicaciones para tocar, mantener y soltar las notas. |
+| 0.23.2 | Informes de nivel más claros en los datos de práctica. |
+| 0.23.1 | Digitación más clara y mejoras al practicar a tempo con el micrófono. |
+| 0.23.0 | Estimación del nivel en los datos de práctica y digitación opcional en partes seleccionadas. |
+| 0.22.1 | Teclas enfocadas más anchas, escalas en el lado correspondiente de teclados anchos y botón de práctica más grande en horizontal. |
+| 0.22.0 | Práctica USB-MIDI en directo en web y Android, ajustes renovados y visita ampliada. |
+| 0.21.1 | Escalas para principiantes en do, sol y fa mayor con frases de práctica y digitación. |
+| 0.21.0 | Ejercicios adaptativos para transiciones difíciles recurrentes, con reintento y tempo ajustable. |
+| 0.20.0 | Los datos de práctica incorporaron gráficos de progreso para puntuaciones, actividad y ritmo. |
+| 0.19.4 | Se eliminó la activación sin conexión de ambas versiones Android y se enlazó la política de privacidad desde la app. |
+| 0.19.3 | Versión preparatoria para Google Play con la API 36 de Android, una compilación Play separada y herramientas de firma y privacidad. |
+| 0.19.2 | Los intentos completados al tocar a tempo cuentan para los récords personales. |
+| 0.19.1 | Teclas de práctica estables y un rango mínimo del teclado que se adapta al ancho de pantalla. |
+| 0.19.0 | Cinco idiomas de interfaz, frases de práctica traducidas y mejoras de menú. Se retiró el proyecto inicial de iOS. |
+| 0.18.3 | Diálogos con el estilo de PianoLes en la app nativa de Android. |
+| 0.18.2 | Se incluyeron los récords personales de práctica en las copias y la restauración. |
+| 0.18.1 | Se unificaron los diálogos de datos de práctica en web y Android. |
+| 0.18.0 | Historial local de práctica en web y Android, con importación y exportación. |
+| 0.17.2 | Indicaciones doradas que se desvanecen para las próximas notas en web y Android. |
+| 0.17.1 | La visita de Android adoptó el estilo de la versión web. |
+| 0.17.0 | Visita interactiva en el primer inicio en web y Android. |
+| 0.16.0 | Partituras para todo el catálogo. |
+| 0.15.0 | Partituras para las piezas de principiantes. |
+| 0.14.1 | Selección de piezas mejorada y nombres de notas más claros. |
+| 0.14.0 | Las notas largas suenan hasta el final escrito. Se mejoraron las notas descendentes y la biblioteca, incluida la eliminación de música importada. |
+| 0.13.0 | Biblioteca musical local persistente con importación MIDI y orden alfabético por dificultad. |
+| 0.12.0 | Selección de piezas y frases en la pantalla de práctica, catálogo ampliado y comentarios más claros. |
+| 0.11.0 | Cuenta atrás, modo de tocar a tempo y comentarios sobre el ritmo. |
+| 0.10.3 | Corrección de los iconos de reproducción y micrófono en Android. |
+| 0.10.2 | Iconos de control Font Awesome con las medallas originales. |
+| 0.10.1 | Controles de reproducción y volumen mejorados en Android. |
+| 0.10.0 | Lecciones nativas de Android, con puntuaciones, récords personales y medallas en web y Android. |
+| 0.10.0-alpha.4 | Respuesta del teclado nativo y rotación mejoradas, con conservación del modo de práctica seleccionado. |
+| 0.10.0-alpha.3 | Se adaptó el diseño de las lecciones nativas de Android a la interfaz web. |
+| 0.10.0-alpha.2 | Migración nativa de Android con catálogo compartido, modos de dos manos y partitura completa y frases de práctica. |
+| 0.10.0-alpha | Primer prototipo nativo de Android para las lecciones de piano. |
+| 0.9.23 | Código de lección y audio reorganizado, inicio del micrófono más fiable y pruebas de integración automatizadas. |
+| 0.9.22 | Códigos de activación más cortos, datos de registro copiables y acceso separado a la activación en Android. |
+| 0.9.21 | El código web se dividió en módulos y se automatizó la creación de paquetes móviles minificados. |
+| 0.9.20 | Activación sin conexión persistente para Android. |
+| 0.9.19 | Tocar varias teclas en pantalla a la vez. |
+| 0.9.18 | Controles de reproducción centrados en la cabecera horizontal. |
+| 0.9.17 | Práctica con teclas en pantalla y controles táctiles mejorados. |
+| 0.9.16 | Reproducción de audio y detección de acordes mejoradas. |
+| 0.9.15 | Tempo ajustable, frases de práctica para nueve piezas de principiantes y teclas más anchas con el enfoque del teclado. |
+| 0.9.14 | Archivos de partitura separados y espacio para la barra de estado de Android. Se quitó el destello azul de las teclas. |
+| 0.9.13 | Teclado en pantalla con ratón o toque e icono de inicio de PianoLes en Android. |
+| 0.9.12 | Controles de volumen, botones de silencio y ajustes guardados. |
+| 0.9.8 | Aspecto y distribución de pantalla renovados. |
+| 0.9.7 | Se añadieron 31 piezas clásicas, el modo Todas las notas, acompañamiento mejorado y nombres de notas opcionales. |
+| 0.7 | Primera versión documentada con 30 piezas, práctica con micrófono, escucha e importación WAV o MP3. Las primeras apps de Android e iOS compartían la interfaz web. |
