@@ -96,6 +96,18 @@ a:focus-visible { outline: 3px solid #8761c8; outline-offset: 3px; border-radius
 }
 .markdown-body table { width: 100%; margin-bottom: 1rem; font-size: .9rem; }
 
+/* Leave room for full release labels, including alpha builds. */
+.roadmap-page > table { table-layout: fixed; }
+.roadmap-page > table thead th:first-child { width: 8rem; }
+.roadmap-page > table tbody td:first-child {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (min-width: 576px) {
+  .roadmap-page > table thead th:first-child { width: 9rem; }
+}
+
 /* Give data labels room without changing tables on the rest of the site. */
 .privacy-page table { table-layout: fixed; }
 .privacy-page thead th:first-child { width: 30%; }
