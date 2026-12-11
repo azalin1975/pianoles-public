@@ -22,7 +22,7 @@ El orden puede cambiar.
 - Ofrecer una sesión diaria de cinco minutos con un objetivo y un breve repaso.
 - Recompensar la reducción medible de errores entre intentos comparables.
 - Recompensar hitos como tocar por primera vez con ambas manos o alcanzar el tempo original.
-- Ofrecer lecciones breves para principiantes con digitación opcional en los primeros ejercicios.
+- Ampliar las lecciones de piano con lectura de notas, más ejercicios a una mano y coordinación sencilla de ambas manos.
 - Evaluar la facilidad de ejecución y el valor didáctico de las digitaciones existentes, por parte y mano.
 
 ### Profundización

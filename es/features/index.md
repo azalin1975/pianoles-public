@@ -9,6 +9,7 @@ Esto es lo que ya puedes hacer con PianoLes.
 
 ## Practicar y escuchar
 
+- Abre **Menú → Lecciones de piano** para acceder a tres lecciones introductorias en la web y Android. Revisa tu postura con fotos, encuentra el do y toca en cuatro tiempos, y practica tu primera melodía con digitación opcional. PianoLes guarda tu progreso en el dispositivo.
 - Elige entre 71 piezas repartidas en cinco niveles. Busca por título o compositor y escucha la interpretación antes de tocar.
 - En **Principiante**, practica una octava de las escalas de do mayor, sol mayor y fa mayor, ascendente y descendente, con una mano cada vez.
 - Empieza por una melodía conocida o una escala. Los niveles tienen en cuenta el ritmo, los saltos y la coordinación de las manos al tempo original. La parte completa en **Todas las notas** puede ser más exigente.

@@ -22,7 +22,7 @@ Die Reihenfolge kann sich ändern.
 - Eine tägliche Fünf-Minuten-Übung mit einem Ziel und einem kurzen Rückblick anbieten.
 - Nachweisbar weniger Fehler in vergleichbaren Versuchen belohnen.
 - Meilensteine belohnen, etwa das erste Spielen mit beiden Händen oder das Erreichen des Originaltempos.
-- Kurze Anfängerlektionen mit optionalem Fingersatz für die ersten Übungen anbieten.
+- Klavierlektionen um Notenlesen, weitere einhändige Übungen und einfache Koordination beider Hände erweitern.
 - Die vorhandenen Fingersatzvorschläge je Übungsstimme und Hand auf Spielbarkeit und pädagogischen Nutzen prüfen.
 
 ### Vertiefung

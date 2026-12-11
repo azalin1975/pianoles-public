@@ -9,6 +9,7 @@ Das kannst du jetzt mit PianoLes tun.
 
 ## Üben und anhören
 
+- Öffne **Menü → Klavierlektionen** für drei Einstiegslektionen im Web und auf Android. Prüfe deine Haltung anhand von Fotos, finde C und spiele auf vier Schläge, und übe deine erste Melodie mit optionalem Fingersatz. PianoLes speichert deinen Lernfortschritt lokal.
 - Wähle aus 71 Stücken in fünf Schwierigkeitsstufen. Suche nach Titel oder Komponist und höre dir die Aufführung vor dem Üben an.
 - Übe unter **Anfänger** die C-Dur-, G-Dur- und F-Dur-Tonleitern über eine Oktave auf- und abwärts, jeweils mit einer Hand.
 - Beginne mit einer vertrauten Melodie oder Tonleiter. Für die Einstufung zählen Rhythmus, Sprünge und Handkoordination im Originaltempo. Unter **Alle Noten** kann der vollständige Satz anspruchsvoller sein.

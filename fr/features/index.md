@@ -9,6 +9,7 @@ Voici ce que tu peux faire dès maintenant avec PianoLes.
 
 ## Pratiquer et écouter
 
+- Ouvre **Menu → Leçons de piano** pour trois leçons d’introduction sur le web et Android. Vérifie ta posture avec des photos, trouve le do et joue sur quatre temps, puis travaille ta première mélodie avec un doigté facultatif. PianoLes enregistre ta progression localement.
 - Choisis parmi 71 morceaux répartis sur cinq niveaux. Recherche un titre ou un compositeur et écoute l’interprétation avant de jouer.
 - Sous **Débutant**, travaille les gammes de do majeur, de sol majeur et de fa majeur sur une octave, en montant et en descendant, une main à la fois.
 - Commence par une mélodie connue ou une gamme. Le classement tient compte du rythme, des sauts et de la coordination des mains au tempo d’origine. La partie complète dans **Toutes les notes** peut être plus exigeante.
