@@ -28,8 +28,8 @@ Here’s what you can do with PianoLes today.
 - **Finger numbers on screen.** Numbers appear above the keys in falling-note view and beside the notes in sheet music. Pink squares mark the left hand and lilac circles the right.
 - **Note display.** Follow sheet music or falling notes. A playhead or note marker helps you keep your place during practice.
 - **Key cues.** In falling-note view, the next key lights up. Play when the strike line flashes, then follow the hold marker in timed practice.
-- **Metronome.** Hear the beat during the count-in, practice and playback of catalog pieces. Adjust or mute the metronome independently.
-- **Visual beat.** Follow the beat on a silent golden diamond, including during the count-in and while using the microphone.
+- **Metronome.** Hear the beat during the countdown, practice and playback of catalog pieces. Adjust or mute the metronome independently.
+- **Visual beat.** Follow the beat on a silent golden diamond, including during the countdown and while using the microphone.
 - **Practice aids.** In **Visual aids**, toggle note names, keyboard focus, strike markers and the visual beat individually or together.
 
 {% include feature-screenshots.html items="0|1" captions="Falling notes|Sheet music" %}
@@ -46,7 +46,7 @@ Here’s what you can do with PianoLes today.
 ## Set up your practice
 
 - **Practice mode.** In **Guided practice**, PianoLes waits for the correct keys. In **Play at tempo**, the piece keeps going.
-- **Tempo and count-in.** Play at 0.25× to 2.5× the original speed, with or without a count-in.
+- **Tempo and countdown.** Play at 0.25× to 2.5× the original speed, with or without a countdown.
 - **Volume controls.** Adjust or mute your part and the backing track independently.
 
 ## Feedback and progress
