@@ -9,6 +9,8 @@ Dit kun je nu met PianoLes doen.
 
 ## Pianolessen
 
+{% include feature-screenshots.html items="4|5" captions="Lesoverzicht|Vingerzetting bij de eerste melodie" %}
+
 - **Beginnerscursus.** Open **Menu → Pianolessen** voor tien lessen op web en Android, van houding en je eerste melodie tot ritme, noten lezen en spelen met twee handen.
 - **Houding met foto’s.** Controleer hoe je zit en je voeten en hand plaatst. Open tijdens het oefenen **Bekijk houding** om de foto’s terug te zien.
 - **Vind de C.** Zoek eerst twee zwarte toetsen en tik op de witte toets direct links daarvan. Start de speeloefening met **Ik ben klaar**.
@@ -52,7 +54,7 @@ Dit kun je nu met PianoLes doen.
 - **Timinganalyse.** Bekijk tijdens een pauze en na afloop welke aanslagen vroeg, laat, gemist of extra waren.
 - **Timingmarge.** Bij **Beginner** en **Makkelijk** telt een aanslag tot 150 ms vóór of na de tel als op tijd, zowel voor de score als in het timingoverzicht.
 
-{% include feature-screenshots.html items="3" captions="Timinganalyse" %}
+{% include feature-screenshots.html items="3|6" captions="Timinganalyse|Badgeverzameling" %}
 
 - **Scores en medailles.** Krijg een score en eventueel een medaille na een afgeronde poging. Bekijk je beste resultaten onder **Records en medailles**.
 - **Lesbadges.** Rond lessen 1–3 af voor **Eerste pianolessen**, lessen 1–8 en de leesproef voor **Van blad**, en lessen 1–10 en de tweehandsproef voor **Twee handen**.

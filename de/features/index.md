@@ -9,6 +9,8 @@ Das kannst du jetzt mit PianoLes tun.
 
 ## Klavierlektionen
 
+{% include feature-screenshots.html items="4|5" captions="Lektionsübersicht|Fingersatz der ersten Melodie" %}
+
 - **Anfängerkurs.** Öffne **Menü → Klavierlektionen** für zehn Lektionen im Web und auf Android, von Haltung und erster Melodie bis zu Rhythmus, Notenlesen und dem Spiel mit beiden Händen.
 - **Haltung mit Fotos.** Prüfe Sitzhaltung sowie Fuß- und Handstellung. Über **Haltung ansehen** kannst du die Fotos beim Üben erneut öffnen.
 - **Finde das C.** Suche zwei schwarze Tasten und tippe dann auf die weiße Taste direkt links davon. Starte die Spielübung mit **Ich bin bereit**.
@@ -52,7 +54,7 @@ Das kannst du jetzt mit PianoLes tun.
 - **Timinganalyse.** Sieh in der Pause und am Ende, welche Anschläge zu früh, zu spät, verpasst oder zusätzlich waren.
 - **Timingtoleranz.** In **Anfänger** und **Leicht** zählt ein Anschlag bis zu 150 ms vor oder nach dem Schlag sowohl für die Punktzahl als auch in der Timinganalyse als rechtzeitig.
 
-{% include feature-screenshots.html items="3" captions="Timinganalyse" %}
+{% include feature-screenshots.html items="3|6" captions="Timinganalyse|Abzeichensammlung" %}
 
 - **Punkte und Medaillen.** Erhalte nach einem abgeschlossenen Versuch Punkte und gegebenenfalls eine Medaille. Deine besten Ergebnisse stehen unter **Rekorde und Medaillen**.
 - **Lektionsabzeichen.** Verdiene **Erste Klavierlektionen** für Lektionen 1–3, **Vom Blatt** für Lektionen 1–8 und die Blattspielübung sowie **Zwei Hände** für Lektionen 1–10 und die Übung für beide Hände.

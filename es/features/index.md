@@ -9,6 +9,8 @@ Esto es lo que ya puedes hacer con PianoLes.
 
 ## Lecciones de piano
 
+{% include feature-screenshots.html items="4|5" captions="Lista de lecciones|Digitación de la primera melodía" %}
+
 - **Curso para principiantes.** Abre **Menú → Lecciones de piano** para acceder a diez lecciones en web y Android, desde la postura y tu primera melodía hasta el ritmo, la lectura y la práctica a dos manos.
 - **Postura con fotos.** Comprueba cómo sentarte y colocar los pies y la mano. Usa **Revisar la postura** durante la práctica para volver a ver las fotos.
 - **Encuentra el do.** Localiza dos teclas negras y toca la tecla blanca justo a su izquierda. Pulsa **Ya puedo empezar** para iniciar el ejercicio.
@@ -52,7 +54,7 @@ Esto es lo que ya puedes hacer con PianoLes.
 - **Análisis del ritmo.** Al pausar o terminar, consulta qué notas fueron tempranas, tardías, omitidas o adicionales.
 - **Margen de tiempo.** En **Principiante** y **Fácil**, una nota tocada hasta 150 ms antes o después del pulso cuenta como puntual tanto en la puntuación como en el informe de ritmo.
 
-{% include feature-screenshots.html items="3" captions="Análisis de la pulsación" %}
+{% include feature-screenshots.html items="3|6" captions="Análisis de la pulsación|Colección de insignias" %}
 
 - **Puntuaciones y medallas.** Obtén una puntuación y, cuando corresponda, una medalla al completar un intento. Consulta tus mejores resultados en **Récords y medallas**.
 - **Insignias de lecciones.** Consigue **Primeras lecciones** con las lecciones 1 a 3, **Lectura a vista** con las lecciones 1 a 8 y la prueba de lectura, y **Dos manos** con las lecciones 1 a 10 y la prueba a dos manos.

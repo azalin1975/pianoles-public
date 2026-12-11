@@ -9,6 +9,8 @@ Voici ce que tu peux faire dès maintenant avec PianoLes.
 
 ## Leçons de piano
 
+{% include feature-screenshots.html items="4|5" captions="Liste des leçons|Doigté de la première mélodie" %}
+
 - **Cours débutant.** Ouvre **Menu → Leçons de piano** pour dix leçons sur le web et Android, de la posture et des premières mélodies au rythme, à la lecture et au jeu à deux mains.
 - **Posture en photos.** Vérifie ta position assise et le placement de tes pieds et de ta main. Retrouve les photos pendant la pratique avec **Revoir la posture**.
 - **Trouve le do.** Repère deux touches noires, puis touche la touche blanche juste à gauche. Choisis **Je suis prêt** pour lancer l’exercice.
@@ -52,7 +54,7 @@ Voici ce que tu peux faire dès maintenant avec PianoLes.
 - **Analyse du rythme.** En pause ou en fin d’exercice, vois les notes jouées en avance, en retard, manquées ou ajoutées.
 - **Marge rythmique.** En **Débutant** et **Facile**, une note jouée jusqu’à 150 ms avant ou après le temps compte comme jouée à temps pour le score et dans le bilan rythmique.
 
-{% include feature-screenshots.html items="3" captions="Analyse du timing" %}
+{% include feature-screenshots.html items="3|6" captions="Analyse du timing|Collection de badges" %}
 
 - **Scores et médailles.** Obtiens un score et, selon ton résultat, une médaille après un essai terminé. Retrouve tes meilleurs résultats dans **Records et médailles**.
 - **Badges des leçons.** Obtiens **Premiers pas** avec les leçons 1 à 3, **Lecture à vue** avec les leçons 1 à 8 et l’épreuve de lecture, puis **Deux mains** avec les leçons 1 à 10 et l’épreuve à deux mains.
