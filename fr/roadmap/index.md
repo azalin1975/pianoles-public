@@ -7,7 +7,7 @@ lang: fr
 
 ## Disponible dès maintenant
 
-La version **0.26.0** propose dix leçons pour débutants sur le web et Android, de la posture et des premières mélodies au jeu à deux mains. Tu peux gagner trois badges et les sauvegarder avec ta progression. Découvre les [fonctions disponibles](../features/).
+La version **0.26.1** propose dix leçons pour débutants sur le web et Android, de la posture et des premières mélodies au jeu à deux mains. Tu peux gagner trois badges et les sauvegarder avec ta progression. Après un exercice, consulte ton score et ton récapitulatif. Obtiens au moins le bronze (50 %) pour valider la leçon. Découvre les [fonctions disponibles](../features/).
 
 ## Projets en cours
 
@@ -65,6 +65,7 @@ Toutes les versions documentées dans l’historique du projet, y compris les ve
 
 | Version | Modifications réalisées |
 | --- | --- |
+| 0.26.1 | Les exercices affichent le score et le récapitulatif avant le retour aux leçons de piano. En jeu accompagné comme en autonomie, il faut au moins le bronze (50 %) pour valider la leçon. Les leçons 8 et 10 exigent aussi de réussir leur épreuve. |
 | 0.26.0 | Dix leçons pour débutants avec exercices au clavier, exemples audio et épreuves de lecture à vue et de jeu à deux mains. Les trois badges se débloquent dans l’ordre. Les leçons affichent le meilleur badge et les données de pratique montrent toute la collection. Les sauvegardes incluent badges, leçons terminées et étapes enregistrées. |
 | 0.25.0 | Le repère en losange et le métronome démarrent ensemble sur le premier temps, même sans décompte. Les aides visuelles se règlent séparément ou ensemble. La Lettre à Élise joue plus lentement avec la bonne anacrouse. Les sauvegardes incluent les réglages, la progression de la visite et, en option, la musique importée. La visite et les API Android ont été mises à jour. |
 | 0.24.1 | En Débutant et Facile, la marge de ±150 ms s’applique au score et au bilan de timing. |

@@ -7,7 +7,7 @@ lang: de
 
 ## Jetzt verfügbar
 
-Version **0.26.0** enthält zehn Anfängerlektionen im Web und auf Android, von Haltung und erster Melodie bis zum Spiel mit beiden Händen. Verdiene drei Lektionsabzeichen und sichere sie zusammen mit deinem Lernfortschritt. Sieh dir die [verfügbaren Funktionen](../features/) an.
+Version **0.26.1** enthält zehn Anfängerlektionen im Web und auf Android, von Haltung und erster Melodie bis zum Spiel mit beiden Händen. Verdiene drei Lektionsabzeichen und sichere sie zusammen mit deinem Lernfortschritt. Nach einer Spielübung siehst du deine Punktzahl und Zusammenfassung. Für den Abschluss brauchst du mindestens Bronze (50 %). Sieh dir die [verfügbaren Funktionen](../features/) an.
 
 ## Offene Vorhaben
 
@@ -65,6 +65,7 @@ Alle in der Projektgeschichte dokumentierten Versionen, einschließlich Test- un
 
 | Version | Abgeschlossene Änderungen |
 | --- | --- |
+| 0.26.1 | Spielübungen zeigen zuerst die Punktzahl und Zusammenfassung. Nach dem Schließen kehrst du zu den Klavierlektionen zurück. Für den Abschluss brauchst du sowohl bei Spiel mit als auch bei Spiel selbst mindestens Bronze (50 %). In Lektion 8 und 10 musst du außerdem die jeweilige Prüfung bestehen. |
 | 0.26.0 | Zehn Anfängerlektionen mit Klavierübungen, Hörbeispielen und Übungen zum Blattspiel und zum Spiel mit beiden Händen. Die drei Abzeichen werden nacheinander freigeschaltet. Die Klavierlektionen zeigen das höchste Abzeichen, die Übungsdaten die ganze Sammlung. Sicherungen enthalten Abzeichen, abgeschlossene Lektionen und gespeicherte Schritte. |
 | 0.25.0 | Rautenförmige Taktanzeige und Klickspur beginnen auch ohne Einzählen gemeinsam auf Zählzeit eins. Visuelle Hilfen lassen sich einzeln oder gemeinsam schalten. Für Elise erklingt langsamer und mit richtigem Auftakt. Sicherungen enthalten Einstellungen, Einführungsfortschritt und optional importierte Musik. Einführung und Android-APIs wurden aktualisiert. |
 | 0.24.1 | Bei Anfänger und Leicht gilt für Wertung und Timingauswertung eine Toleranz von ±150 ms. |

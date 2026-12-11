@@ -7,7 +7,7 @@ lang: nl
 
 ## Nu beschikbaar
 
-Versie **0.26.0** bevat tien beginnerslessen op web en Android, van houding en je eerste melodie tot spelen met twee handen. Je kunt drie lesbadges verdienen en je lesvoortgang en badges meenemen in een back-up. Bekijk de [beschikbare functies](../features/).
+Versie **0.26.1** bevat tien beginnerslessen op web en Android, van houding en je eerste melodie tot spelen met twee handen. Je kunt drie lesbadges verdienen en je lesvoortgang en badges meenemen in een back-up. Na een speeloefening zie je eerst je score en samenvatting. Voor afronding heb je minimaal brons (50%) nodig. Bekijk de [beschikbare functies](../features/).
 
 ## Openstaande plannen
 
@@ -65,6 +65,7 @@ Overzicht van alle versies die in de projectgeschiedenis zijn vastgelegd, inclus
 
 | Versie | Afgeronde wijzigingen |
 | --- | --- |
+| 0.26.1 | Speeloefeningen tonen eerst de score en samenvatting. Na het sluiten keer je terug naar Pianolessen. Voor een lesvinkje heb je bij zowel Speel mee als Speel zelf minimaal brons (50%) nodig. Bij les 8 en 10 geldt ook de vaardigheidsproef. |
 | 0.26.0 | Tien beginnerslessen met klavieroefeningen, luistervoorbeelden en proeven voor van blad spelen en samenspel. Drie badges bouwen op elkaar voort. De hoogste badge staat in Pianolessen en de hele verzameling in Oefengegevens. Back-ups bewaren badges, afgeronde lessen en opgeslagen lesstappen. |
 | 0.25.0 | Ruitvormige maatpuls en kliktrack starten samen op tel één, ook zonder aftellen. Visuele hulpmiddelen zijn afzonderlijk en tegelijk schakelbaar. Für Elise speelt rustiger en begint met de juiste opmaat. Back-ups bevatten ook instellingen, rondleidingstatus en optioneel eigen muziek. De rondleiding en Android-API’s zijn bijgewerkt. |
 | 0.24.1 | Bij Beginner en Makkelijk geldt ±150 ms als op tijd voor score én timingoverzicht. |
