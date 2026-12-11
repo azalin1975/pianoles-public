@@ -17,8 +17,9 @@ Here’s what you can do with PianoLes today.
 - In falling-note view, finger numbers appear above the corresponding keys and leave the hit line clear. In sheet music, they appear next to the written notes. A pink square marks the left hand and a lilac circle marks the right. Numbers appear when practice starts, stay visible while paused and clear when you reset or finish.
 - Follow sheet music or falling notes. A playhead or note marker helps you keep your place during practice.
 - In falling-note view, a lit column shows which key to play next. The hit line briefly glows in that column when it is time to play. In Play at tempo, a softer marker stays visible until the note bar reaches its release point.
-- Turn on the metronome in the menu to hear the beat when practising or listening to catalog pieces. It is off by default and has its own volume control. Muting a track greys out its volume slider and keeps its saved level.
-- Turn on **Menu → Visual beat indicator** for a silent gold ring in catalog pieces. A white number shows the beat and a larger diamond marks beat one. The indicator is off by default and works with microphone input. The ring starts on beat one during the count-in.
+- Turn on the metronome in the menu to hear the beat when practising or listening to catalog pieces. It is off by default and has its own volume control. Muting a track greys out its volume slider and keeps its saved level. The click track follows the same beat as the visual pulse during the count-in and the lead-in to the first note, even when the indicator is off. With the count-in off, the lead-in starts on beat one.
+- Turn on **Menu → Visual beat indicator** for a silent gold diamond in catalog pieces. A white number shows the beat and a larger diamond marks beat one. The indicator is off by default and works with microphone input. The indicator starts on beat one during the count-in.
+- Under **Menu → Visual aids**, you can switch the count-in, note names, the upcoming note glow, strike and sustain highlights, practice note focus, the visual pulse and fingering on or off individually or together.
 
 {% include feature-screenshots.html items="0|1" captions="Falling notes|Sheet music" %}
 
