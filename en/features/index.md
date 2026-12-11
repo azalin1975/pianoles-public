@@ -9,7 +9,7 @@ Here’s what you can do with PianoLes today.
 
 ## Practise and listen
 
-- Open **Menu → Piano lessons** for three introductory lessons on web and Android. Check your posture with photographs, find C and play on four beats, and practice your first melody with optional fingering help. PianoLes saves your lesson progress locally.
+- Open **Menu → Piano lessons** for three introductory lessons on web and Android. Check your posture with photographs, find C and play on four beats, and practice your first melody with optional fingering help. PianoLes saves your lesson progress locally. PianoLes asks once whether you want to start the lessons, including if you have opened the app before. You can also open the piano lessons directly from the tour.
 - Choose from 71 pieces across five difficulty levels. Search by title or composer and listen to a performance before playing.
 - Under **Beginner**, practise one octave of C major, G major and F major up and down, one hand at a time.
 - Start with a familiar melody or scale. Catalog levels reflect rhythm, leaps and hand coordination at the original tempo. The full part in **All notes** may be more demanding.
