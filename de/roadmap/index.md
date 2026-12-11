@@ -5,6 +5,10 @@ lang: de
 
 {% include page-heading.html title="Roadmap" section="roadmap" %}
 
+## Jetzt verfügbar
+
+Version **0.26.0** enthält zehn Anfängerlektionen im Web und auf Android, von Haltung und erster Melodie bis zum Spiel mit beiden Händen. Verdiene drei Lektionsabzeichen und sichere sie zusammen mit deinem Lernfortschritt. Sieh dir die [verfügbaren Funktionen](../features/) an.
+
 ## Offene Vorhaben
 
 Die Reihenfolge kann sich ändern.
@@ -20,7 +24,7 @@ Die Reihenfolge kann sich ändern.
 - Adaptive Vorschläge auf weitere Fehlermuster, Übungsphrasen und Handeinstellungen ausweiten.
 - Eine tägliche Fünf-Minuten-Übung mit einem Ziel und einem kurzen Rückblick anbieten.
 - Nachweisbar weniger Fehler in vergleichbaren Versuchen belohnen.
-- Meilensteine belohnen, etwa das erste Spielen mit beiden Händen oder das Erreichen des Originaltempos.
+- Weitere Übungsmeilensteine belohnen, etwa zum ersten Mal ein Katalogstück mit beiden Händen oder im Originaltempo zu spielen.
 - Die vorhandenen Fingersatzvorschläge je Übungsstimme und Hand auf Spielbarkeit und pädagogischen Nutzen prüfen.
 
 ### Vertiefung
@@ -61,6 +65,7 @@ Alle in der Projektgeschichte dokumentierten Versionen, einschließlich Test- un
 
 | Version | Abgeschlossene Änderungen |
 | --- | --- |
+| 0.26.0 | Zehn Anfängerlektionen mit Klavierübungen, Hörbeispielen und Übungen zum Blattspiel und zum Spiel mit beiden Händen. Die drei Abzeichen werden nacheinander freigeschaltet. Die Klavierlektionen zeigen das höchste Abzeichen, die Übungsdaten die ganze Sammlung. Sicherungen enthalten Abzeichen, abgeschlossene Lektionen und gespeicherte Schritte. |
 | 0.25.0 | Rautenförmige Taktanzeige und Klickspur beginnen auch ohne Einzählen gemeinsam auf Zählzeit eins. Visuelle Hilfen lassen sich einzeln oder gemeinsam schalten. Für Elise erklingt langsamer und mit richtigem Auftakt. Sicherungen enthalten Einstellungen, Einführungsfortschritt und optional importierte Musik. Einführung und Android-APIs wurden aktualisiert. |
 | 0.24.1 | Bei Anfänger und Leicht gilt für Wertung und Timingauswertung eine Toleranz von ±150 ms. |
 | 0.24.0 | Neu eingestufte Stücke, sechs eigene leichte Stücke, optionales Metronom und Hinweise für Anschlag, Halten und Loslassen. |

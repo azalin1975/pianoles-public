@@ -5,6 +5,10 @@ lang: en
 
 {% include page-heading.html title="Roadmap" section="roadmap" %}
 
+## Available now
+
+Version **0.26.0** includes ten beginner lessons on web and Android, from posture and your first melody to playing with both hands. Earn three lesson badges and include them and your lesson progress in backups. See the [available features](../features/).
+
 ## Outstanding plans
 
 Priorities may change.
@@ -20,7 +24,7 @@ Priorities may change.
 - Extend adaptive suggestions to more error patterns, practice phrases and hand modes.
 - Offer a daily five-minute practice session with one goal and a short review.
 - Reward measurable reductions in errors across comparable attempts.
-- Reward milestones such as playing with both hands for the first time or reaching the original tempo.
+- Reward other practice milestones, such as playing a catalog piece with both hands for the first time or reaching its original tempo.
 - Review existing fingering suggestions for playability and teaching value, by practice part and hand.
 
 ### Further development
@@ -61,6 +65,7 @@ All versions recorded in the project history, including test and preparation bui
 
 | Version | Completed changes |
 | --- | --- |
+| 0.26.0 | Ten beginner lessons with keyboard exercises, listening examples and checks for sight-reading and playing with both hands. The three badges unlock in sequence. Piano lessons shows the highest badge and Practice data shows the whole collection. Backups include badges, completed lessons and saved lesson steps. |
 | 0.25.0 | The diamond-shaped beat indicator and click track start together on beat one, even without a count-in. Visual aids can be toggled individually or together. Für Elise plays more slowly with the correct pickup. Backups include settings, tour progress and optionally imported music. The tour and Android APIs were updated. |
 | 0.24.1 | Beginner and Easy use a ±150 ms on-time window for scoring and timing feedback. |
 | 0.24.0 | Rebalanced difficulty, six original easy pieces, an optional metronome and cues to strike, hold and release notes. |

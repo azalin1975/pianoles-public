@@ -5,6 +5,10 @@ lang: es
 
 {% include page-heading.html title="Hoja de ruta" section="roadmap" %}
 
+## Disponible ahora
+
+La versión **0.26.0** ofrece diez lecciones para principiantes en web y Android, desde la postura y tu primera melodía hasta la práctica a dos manos. Puedes ganar tres insignias y guardarlas junto con tu progreso en las copias de seguridad. Consulta las [funciones disponibles](../features/).
+
 ## Planes pendientes
 
 El orden puede cambiar.
@@ -20,7 +24,7 @@ El orden puede cambiar.
 - Ampliar las sugerencias adaptativas a otros patrones de error, frases musicales y configuraciones de manos.
 - Ofrecer una sesión diaria de cinco minutos con un objetivo y un breve repaso.
 - Recompensar la reducción medible de errores entre intentos comparables.
-- Recompensar hitos como tocar por primera vez con ambas manos o alcanzar el tempo original.
+- Recompensar otros hitos, como tocar por primera vez una pieza del catálogo con ambas manos o alcanzar su tempo original.
 - Evaluar la facilidad de ejecución y el valor didáctico de las digitaciones existentes, por parte y mano.
 
 ### Profundización
@@ -61,6 +65,7 @@ Todas las versiones documentadas en el historial del proyecto, incluidas las ver
 
 | Versión | Cambios completados |
 | --- | --- |
+| 0.26.0 | Diez lecciones para principiantes con ejercicios de teclado, ejemplos de audio y pruebas de lectura a vista y práctica a dos manos. Las tres insignias se desbloquean en orden. Las lecciones muestran la mejor insignia y los datos de práctica, toda la colección. Las copias guardan las insignias, las lecciones terminadas y los pasos guardados. |
 | 0.25.0 | El indicador en rombo y el metrónomo empiezan juntos en el primer tiempo, incluso sin cuenta atrás. Las ayudas visuales se activan por separado o en conjunto. Para Elisa suena más despacio y con la anacrusa correcta. Las copias incluyen ajustes, progreso de la visita y, opcionalmente, música importada. Se actualizaron la visita y las API de Android. |
 | 0.24.1 | En Principiante y Fácil, el margen de ±150 ms se aplica a la puntuación y al resumen de ritmo. |
 | 0.24.0 | Dificultad reajustada, seis piezas fáciles originales, metrónomo opcional e indicaciones para tocar, mantener y soltar las notas. |

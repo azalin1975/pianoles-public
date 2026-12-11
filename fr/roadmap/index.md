@@ -5,6 +5,10 @@ lang: fr
 
 {% include page-heading.html title="Feuille de route" section="roadmap" %}
 
+## Disponible dès maintenant
+
+La version **0.26.0** propose dix leçons pour débutants sur le web et Android, de la posture et des premières mélodies au jeu à deux mains. Tu peux gagner trois badges et les sauvegarder avec ta progression. Découvre les [fonctions disponibles](../features/).
+
 ## Projets en cours
 
 L’ordre des priorités peut évoluer.
@@ -20,7 +24,7 @@ L’ordre des priorités peut évoluer.
 - Étendre les suggestions adaptatives à d’autres erreurs récurrentes, phrases musicales et configurations des mains.
 - Proposer une séance quotidienne de cinq minutes avec un objectif et un court bilan.
 - Récompenser une baisse mesurable des erreurs sur des tentatives comparables.
-- Récompenser des étapes comme jouer pour la première fois à deux mains ou atteindre le tempo d’origine.
+- Récompenser d’autres étapes, comme jouer pour la première fois un morceau du catalogue à deux mains ou atteindre son tempo d’origine.
 - Évaluer la facilité d’exécution et la valeur pédagogique des doigtés existants, par partie et par main.
 
 ### Approfondissement
@@ -61,6 +65,7 @@ Toutes les versions documentées dans l’historique du projet, y compris les ve
 
 | Version | Modifications réalisées |
 | --- | --- |
+| 0.26.0 | Dix leçons pour débutants avec exercices au clavier, exemples audio et épreuves de lecture à vue et de jeu à deux mains. Les trois badges se débloquent dans l’ordre. Les leçons affichent le meilleur badge et les données de pratique montrent toute la collection. Les sauvegardes incluent badges, leçons terminées et étapes enregistrées. |
 | 0.25.0 | Le repère en losange et le métronome démarrent ensemble sur le premier temps, même sans décompte. Les aides visuelles se règlent séparément ou ensemble. La Lettre à Élise joue plus lentement avec la bonne anacrouse. Les sauvegardes incluent les réglages, la progression de la visite et, en option, la musique importée. La visite et les API Android ont été mises à jour. |
 | 0.24.1 | En Débutant et Facile, la marge de ±150 ms s’applique au score et au bilan de timing. |
 | 0.24.0 | Difficulté réévaluée, six pièces faciles originales, métronome facultatif et repères pour jouer, tenir et relâcher les notes. |

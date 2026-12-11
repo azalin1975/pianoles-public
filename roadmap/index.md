@@ -5,6 +5,10 @@ lang: nl
 
 {% include page-heading.html title="Roadmap" section="roadmap" %}
 
+## Nu beschikbaar
+
+Versie **0.26.0** bevat tien beginnerslessen op web en Android, van houding en je eerste melodie tot spelen met twee handen. Je kunt drie lesbadges verdienen en je lesvoortgang en badges meenemen in een back-up. Bekijk de [beschikbare functies](../features/).
+
 ## Openstaande plannen
 
 De volgorde kan veranderen.
@@ -20,7 +24,7 @@ De volgorde kan veranderen.
 - Adaptieve oefeningen voorstellen voor meer foutpatronen, oefenfrasen en handmodi.
 - Een dagelijks oefenblokje van vijf minuten aanbieden met één doel en een korte terugblik.
 - Aantoonbaar minder fouten belonen op basis van vergelijkbare pogingen.
-- Mijlpalen belonen, zoals voor het eerst met beide handen spelen of het oorspronkelijke tempo halen.
+- Andere oefenmijlpalen belonen, zoals voor het eerst met beide handen in een catalogusstuk spelen of het oorspronkelijke tempo halen.
 - De bestaande vingerzettingsvoorstellen per oefenpartij en hand beoordelen op speelbaarheid en leerwaarde.
 
 ### Verdieping
@@ -61,6 +65,7 @@ Overzicht van alle versies die in de projectgeschiedenis zijn vastgelegd, inclus
 
 | Versie | Afgeronde wijzigingen |
 | --- | --- |
+| 0.26.0 | Tien beginnerslessen met klavieroefeningen, luistervoorbeelden en proeven voor van blad spelen en samenspel. Drie badges bouwen op elkaar voort. De hoogste badge staat in Pianolessen en de hele verzameling in Oefengegevens. Back-ups bewaren badges, afgeronde lessen en opgeslagen lesstappen. |
 | 0.25.0 | Ruitvormige maatpuls en kliktrack starten samen op tel één, ook zonder aftellen. Visuele hulpmiddelen zijn afzonderlijk en tegelijk schakelbaar. Für Elise speelt rustiger en begint met de juiste opmaat. Back-ups bevatten ook instellingen, rondleidingstatus en optioneel eigen muziek. De rondleiding en Android-API’s zijn bijgewerkt. |
 | 0.24.1 | Bij Beginner en Makkelijk geldt ±150 ms als op tijd voor score én timingoverzicht. |
 | 0.24.0 | Herijkte moeilijkheid, zes originele makkelijke stukken, optionele metronoom en markeringen voor aanslaan, aanhouden en loslaten. |
