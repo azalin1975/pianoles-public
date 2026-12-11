@@ -57,7 +57,7 @@ Voici ce que tu peux faire dès maintenant avec PianoLes.
 {% include feature-screenshots.html items="3|6" captions="Analyse du timing|Collection de badges" %}
 
 - **Scores et médailles.** Obtiens un score et, selon ton résultat, une médaille après un essai terminé. Retrouve tes meilleurs résultats dans **Records et médailles**.
-- **Badges des leçons.** Obtiens **Premiers pas** avec les leçons 1 à 3, **Lecture à vue** avec les leçons 1 à 8 et l’épreuve de lecture, puis **Deux mains** avec les leçons 1 à 10 et l’épreuve à deux mains.
+- **Badges des leçons.** Obtiens **Premiers pas** avec les leçons 1 à 3, **Lecture à vue** avec les leçons 1 à 8 et l’épreuve de lecture, puis **Deux mains** avec les leçons 1 à 10 et l’épreuve à deux mains. L’épreuve à deux mains demande au moins le bronze (50 %) et un départ commun réussi.
 - **Collection de badges.** Ton meilleur badge apparaît comme autocollant dans **Leçons de piano**. Retrouve toute la collection et les places pour les prochains dans **Données de pratique → Badges**.
 - **Historique de pratique.** Utilise l’icône du graphique à côté de **Menu** pour suivre tes scores par variante comparable. Consulte les tentatives précédentes, le temps de pratique actif, la précision rythmique, le taux d’erreurs et les mesures souvent difficiles.
 - **Niveau de jeu.** Dans **Données de pratique**, vois ton niveau de **Débutant** à **Expert** et la base de l’estimation. Pour **Expert**, les interprétations complètes au plus haut niveau du catalogue comptent.

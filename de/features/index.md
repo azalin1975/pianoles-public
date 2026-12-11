@@ -57,7 +57,7 @@ Das kannst du jetzt mit PianoLes tun.
 {% include feature-screenshots.html items="3|6" captions="Timinganalyse|Abzeichensammlung" %}
 
 - **Punkte und Medaillen.** Erhalte nach einem abgeschlossenen Versuch Punkte und gegebenenfalls eine Medaille. Deine besten Ergebnisse stehen unter **Rekorde und Medaillen**.
-- **Lektionsabzeichen.** Verdiene **Erste Klavierlektionen** für Lektionen 1–3, **Vom Blatt** für Lektionen 1–8 und die Blattspielübung sowie **Zwei Hände** für Lektionen 1–10 und die Übung für beide Hände.
+- **Lektionsabzeichen.** Verdiene **Erste Klavierlektionen** für Lektionen 1–3, **Vom Blatt** für Lektionen 1–8 und die Blattspielübung sowie **Zwei Hände** für Lektionen 1–10 und die Übung für beide Hände. Für die Zweihandprüfung brauchst du mindestens Bronze (50 %) und einen gelungenen gemeinsamen Einsatz.
 - **Abzeichenübersicht.** Dein höchstes Abzeichen erscheint als Sticker in den **Klavierlektionen**. Unter **Übungsdaten → Abzeichen** findest du die Sammlung und Plätze für weitere Abzeichen.
 - **Übungsverlauf.** Über das Diagrammsymbol neben **Menü** siehst du die Punktzahlen vergleichbarer Übungsvarianten. Sieh frühere Versuche, aktive Übungszeit, Timing, Fehlerquoten und oft schwierige Takte ein.
 - **Spielniveau.** Unter **Übungsdaten** siehst du dein Niveau von **Anfänger** bis **Experte** und wie es ermittelt wird. Für **Experte** zählen vollständige Aufführungen auf der höchsten Katalogstufe.
