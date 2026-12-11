@@ -11,7 +11,6 @@ Priorities may change.
 
 ### Focused practice
 
-- Include saved rewards in backup and restore once PianoLes stores them separately.
 - Choose the first and last bar to practise while keeping the selected hand mode.
 - Loop a selected passage automatically.
 - Check the microphone or MIDI connection before practice and see which notes PianoLes recognises.
@@ -22,7 +21,6 @@ Priorities may change.
 - Offer a daily five-minute practice session with one goal and a short review.
 - Reward measurable reductions in errors across comparable attempts.
 - Reward milestones such as playing with both hands for the first time or reaching the original tempo.
-- Expand piano lessons to cover reading music, more one-hand exercises, and simple two-hand coordination.
 - Review existing fingering suggestions for playability and teaching value, by practice part and hand.
 
 ### Further development

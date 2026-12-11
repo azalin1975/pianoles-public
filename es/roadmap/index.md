@@ -11,7 +11,6 @@ El orden puede cambiar.
 
 ### Práctica específica
 
-- Incluir las recompensas guardadas en las copias de seguridad y la restauración cuando PianoLes las almacene por separado.
 - Elegir el compás inicial y final sin perder la configuración de manos.
 - Repetir automáticamente un fragmento seleccionado.
 - Comprobar el micrófono o la conexión MIDI antes de practicar y mostrar qué notas reconoce PianoLes.
@@ -22,7 +21,6 @@ El orden puede cambiar.
 - Ofrecer una sesión diaria de cinco minutos con un objetivo y un breve repaso.
 - Recompensar la reducción medible de errores entre intentos comparables.
 - Recompensar hitos como tocar por primera vez con ambas manos o alcanzar el tempo original.
-- Ampliar las lecciones de piano con lectura de notas, más ejercicios a una mano y coordinación sencilla de ambas manos.
 - Evaluar la facilidad de ejecución y el valor didáctico de las digitaciones existentes, por parte y mano.
 
 ### Profundización
