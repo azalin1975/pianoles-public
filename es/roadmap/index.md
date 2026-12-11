@@ -7,7 +7,7 @@ lang: es
 
 ## Disponible ahora
 
-La versión **0.26.0** ofrece diez lecciones para principiantes en web y Android, desde la postura y tu primera melodía hasta la práctica a dos manos. Puedes ganar tres insignias y guardarlas junto con tu progreso en las copias de seguridad. Consulta las [funciones disponibles](../features/).
+La versión **0.26.1** ofrece diez lecciones para principiantes en web y Android, desde la postura y tu primera melodía hasta la práctica a dos manos. Puedes ganar tres insignias y guardarlas junto con tu progreso en las copias de seguridad. Después del ejercicio, consulta tu puntuación y el resumen. Consigue al menos bronce (50 %) para completar la lección. Consulta las [funciones disponibles](../features/).
 
 ## Planes pendientes
 
@@ -65,6 +65,7 @@ Todas las versiones documentadas en el historial del proyecto, incluidas las ver
 
 | Versión | Cambios completados |
 | --- | --- |
+| 0.26.1 | Los ejercicios muestran la puntuación y el resumen antes de volver a las lecciones de piano. Para completar la lección se necesita al menos bronce (50 %), tanto al tocar con la app como por tu cuenta. En las lecciones 8 y 10 también hay que superar su prueba. |
 | 0.26.0 | Diez lecciones para principiantes con ejercicios de teclado, ejemplos de audio y pruebas de lectura a vista y práctica a dos manos. Las tres insignias se desbloquean en orden. Las lecciones muestran la mejor insignia y los datos de práctica, toda la colección. Las copias guardan las insignias, las lecciones terminadas y los pasos guardados. |
 | 0.25.0 | El indicador en rombo y el metrónomo empiezan juntos en el primer tiempo, incluso sin cuenta atrás. Las ayudas visuales se activan por separado o en conjunto. Para Elisa suena más despacio y con la anacrusa correcta. Las copias incluyen ajustes, progreso de la visita y, opcionalmente, música importada. Se actualizaron la visita y las API de Android. |
 | 0.24.1 | En Principiante y Fácil, el margen de ±150 ms se aplica a la puntuación y al resumen de ritmo. |

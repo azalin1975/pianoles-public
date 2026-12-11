@@ -7,7 +7,7 @@ lang: en
 
 ## Available now
 
-Version **0.26.0** includes ten beginner lessons on web and Android, from posture and your first melody to playing with both hands. Earn three lesson badges and include them and your lesson progress in backups. See the [available features](../features/).
+Version **0.26.1** includes ten beginner lessons on web and Android, from posture and your first melody to playing with both hands. Earn three lesson badges and include them and your lesson progress in backups. Review your score and summary after a playing exercise. Earn at least bronze (50%) to complete it. See the [available features](../features/).
 
 ## Outstanding plans
 
@@ -65,6 +65,7 @@ All versions recorded in the project history, including test and preparation bui
 
 | Version | Completed changes |
 | --- | --- |
+| 0.26.1 | Playing exercises show your score and summary before you return to Piano lessons. Lesson completion requires at least bronze (50%) in both Play along and Play on your own. Lessons 8 and 10 also require their skill checks. |
 | 0.26.0 | Ten beginner lessons with keyboard exercises, listening examples and checks for sight-reading and playing with both hands. The three badges unlock in sequence. Piano lessons shows the highest badge and Practice data shows the whole collection. Backups include badges, completed lessons and saved lesson steps. |
 | 0.25.0 | The diamond-shaped beat indicator and click track start together on beat one, even without a count-in. Visual aids can be toggled individually or together. Für Elise plays more slowly with the correct pickup. Backups include settings, tour progress and optionally imported music. The tour and Android APIs were updated. |
 | 0.24.1 | Beginner and Easy use a ±150 ms on-time window for scoring and timing feedback. |
