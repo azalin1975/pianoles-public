@@ -9,6 +9,8 @@ Here’s what you can do with PianoLes today.
 
 ## Piano lessons
 
+{% include feature-screenshots.html items="4|5" captions="Lesson overview|Fingering for the first melody" %}
+
 - **Beginner course.** Open **Menu → Piano lessons** for ten lessons on web and Android, from posture and your first melody to rhythm, reading music and playing with both hands.
 - **Posture photos.** Check how to sit and position your feet and hand. Open **Review posture** during practice to see the photos again.
 - **Find C.** Find two black keys, then tap the white key immediately to their left. Choose **I’m ready** to start playing.
@@ -52,7 +54,7 @@ Here’s what you can do with PianoLes today.
 - **Timing analysis.** When you pause or finish, see which notes were early, late, missed or extra.
 - **Timing tolerance.** In **Beginner** and **Easy**, notes played up to 150 ms before or after the beat count as on time in both the score and the timing report.
 
-{% include feature-screenshots.html items="3" captions="Timing analysis" %}
+{% include feature-screenshots.html items="3|6" captions="Timing analysis|Badge collection" %}
 
 - **Scores and medals.** Get a score and, when earned, a medal after finishing an attempt. See your best results in **Records and medals**.
 - **Lesson badges.** Earn **First piano lessons** for lessons 1–3, **Sight-reading** for lessons 1–8 and the reading check, and **Two hands** for lessons 1–10 and the two-hand check.
