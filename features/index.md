@@ -57,7 +57,7 @@ Dit kun je nu met PianoLes doen.
 {% include feature-screenshots.html items="3|6" captions="Timinganalyse|Badgeverzameling" %}
 
 - **Scores en medailles.** Krijg een score en eventueel een medaille na een afgeronde poging. Bekijk je beste resultaten onder **Records en medailles**.
-- **Lesbadges.** Rond lessen 1–3 af voor **Eerste pianolessen**, lessen 1–8 en de leesproef voor **Van blad**, en lessen 1–10 en de tweehandsproef voor **Twee handen**.
+- **Lesbadges.** Rond lessen 1–3 af voor **Eerste pianolessen**, lessen 1–8 en de leesproef voor **Van blad**, en lessen 1–10 en de tweehandsproef voor **Twee handen**. Voor de tweehandsproef heb je minimaal brons (50%) en één geslaagde gezamenlijke inzet nodig.
 - **Badgeoverzicht.** Je hoogste badge staat als sticker in **Pianolessen**. Onder **Oefengegevens → Badges** zie je de hele verzameling en plekken voor volgende badges.
 - **Oefengeschiedenis.** Gebruik het grafiekicoon naast **Menu** om scores per vergelijkbare oefenvariant te zien. Bekijk eerdere pogingen, je actieve oefentijd, timing, foutpercentages en maten die vaak lastig zijn.
 - **Speelniveau.** Bekijk onder **Oefengegevens** je niveau van **Beginner** tot **Expert** en waarop de inschatting is gebaseerd. Voor **Expert** tellen volledige uitvoeringen op het hoogste catalogusniveau.

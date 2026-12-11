@@ -57,7 +57,7 @@ Here’s what you can do with PianoLes today.
 {% include feature-screenshots.html items="3|6" captions="Timing analysis|Badge collection" %}
 
 - **Scores and medals.** Get a score and, when earned, a medal after finishing an attempt. See your best results in **Records and medals**.
-- **Lesson badges.** Earn **First piano lessons** for lessons 1–3, **Sight-reading** for lessons 1–8 and the reading check, and **Two hands** for lessons 1–10 and the two-hand check.
+- **Lesson badges.** Earn **First piano lessons** for lessons 1–3, **Sight-reading** for lessons 1–8 and the reading check, and **Two hands** for lessons 1–10 and the two-hand check. The two-hand check requires at least bronze (50%) and one successful joint entry.
 - **Badge collection.** Your highest badge appears as a sticker in **Piano lessons**. View the whole collection and spaces for future badges under **Practice data → Badges**.
 - **Practice history.** Use the chart icon next to **Menu** to view scores for comparable exercise variants. Review earlier attempts, active practice time, timing, error rates and frequently difficult bars.
 - **Playing level.** In **Practice data**, see your level from **Beginner** to **Expert** and how it is estimated. **Expert** requires complete performances at the highest catalog level.

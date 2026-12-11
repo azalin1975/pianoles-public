@@ -57,7 +57,7 @@ Esto es lo que ya puedes hacer con PianoLes.
 {% include feature-screenshots.html items="3|6" captions="Análisis de la pulsación|Colección de insignias" %}
 
 - **Puntuaciones y medallas.** Obtén una puntuación y, cuando corresponda, una medalla al completar un intento. Consulta tus mejores resultados en **Récords y medallas**.
-- **Insignias de lecciones.** Consigue **Primeras lecciones** con las lecciones 1 a 3, **Lectura a vista** con las lecciones 1 a 8 y la prueba de lectura, y **Dos manos** con las lecciones 1 a 10 y la prueba a dos manos.
+- **Insignias de lecciones.** Consigue **Primeras lecciones** con las lecciones 1 a 3, **Lectura a vista** con las lecciones 1 a 8 y la prueba de lectura, y **Dos manos** con las lecciones 1 a 10 y la prueba a dos manos. La prueba a dos manos exige al menos bronce (50 %) y una entrada conjunta lograda.
 - **Colección de insignias.** Tu mejor insignia aparece como pegatina en **Lecciones de piano**. En **Datos de práctica → Insignias** ves la colección y los espacios para las próximas.
 - **Historial de práctica.** Usa el icono del gráfico junto a **Menú** para consultar las puntuaciones de variantes comparables. Revisa intentos anteriores, tiempo de práctica activo, precisión rítmica, tasas de errores y compases difíciles.
 - **Nivel de interpretación.** En **Datos de práctica**, consulta tu nivel de **Principiante** a **Experto** y cómo se estima. Para **Experto** cuentan interpretaciones completas del nivel más alto del catálogo.
