@@ -22,7 +22,7 @@ De volgorde kan veranderen.
 - Een dagelijks oefenblokje van vijf minuten aanbieden met één doel en een korte terugblik.
 - Aantoonbaar minder fouten belonen op basis van vergelijkbare pogingen.
 - Mijlpalen belonen, zoals voor het eerst met beide handen spelen of het oorspronkelijke tempo halen.
-- Korte beginnerslessen aanbieden met optionele vingerzetting bij de eerste oefeningen.
+- Pianolessen uitbreiden met noten lezen, meer eenhandige oefeningen en eenvoudige tweehandscoördinatie.
 - De bestaande vingerzettingsvoorstellen per oefenpartij en hand beoordelen op speelbaarheid en leerwaarde.
 
 ### Verdieping

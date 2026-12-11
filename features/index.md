@@ -9,6 +9,7 @@ Dit kun je nu met PianoLes doen.
 
 ## Oefenen en luisteren
 
+- Open **Menu → Pianolessen** voor drie introductielessen op web en Android. Controleer je houding met foto’s, zoek de C en speel op vier tellen, en oefen je eerste melodie met optionele vingerzetting. PianoLes bewaart je lesvoortgang lokaal. PianoLes vraagt één keer of je met de lessen wilt beginnen, ook als je de app al eerder hebt geopend. Je kunt de pianolessen ook rechtstreeks vanuit de rondleiding openen.
 - Kies uit 71 stukken op vijf niveaus. Zoek op titel of componist en luister naar de uitvoering voordat je begint.
 - Oefen onder **Beginner** de toonladders van C, G en F majeur over één octaaf, omhoog en omlaag, één hand tegelijk.
 - Begin met een bekende melodie of toonladder. De catalogus houdt bij het indelen rekening met het ritme, de sprongen en de handcoördinatie op origineel tempo. In **Alle noten** kan de volledige partij zwaarder zijn.

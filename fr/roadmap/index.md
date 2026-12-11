@@ -22,7 +22,7 @@ L’ordre des priorités peut évoluer.
 - Proposer une séance quotidienne de cinq minutes avec un objectif et un court bilan.
 - Récompenser une baisse mesurable des erreurs sur des tentatives comparables.
 - Récompenser des étapes comme jouer pour la première fois à deux mains ou atteindre le tempo d’origine.
-- Proposer de courtes leçons pour débutants avec un doigté facultatif pour les premiers exercices.
+- Développer les leçons de piano avec la lecture des notes, davantage d’exercices à une main et une coordination simple des deux mains.
 - Évaluer la facilité d’exécution et la valeur pédagogique des doigtés existants, par partie et par main.
 
 ### Approfondissement

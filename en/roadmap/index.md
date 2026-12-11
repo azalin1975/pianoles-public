@@ -22,7 +22,7 @@ Priorities may change.
 - Offer a daily five-minute practice session with one goal and a short review.
 - Reward measurable reductions in errors across comparable attempts.
 - Reward milestones such as playing with both hands for the first time or reaching the original tempo.
-- Offer short beginner lessons with optional fingering for the first exercises.
+- Expand piano lessons to cover reading music, more one-hand exercises, and simple two-hand coordination.
 - Review existing fingering suggestions for playability and teaching value, by practice part and hand.
 
 ### Further development
