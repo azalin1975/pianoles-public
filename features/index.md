@@ -13,7 +13,8 @@ Dit kun je nu met PianoLes doen.
 - **Houding met foto’s.** Controleer hoe je zit en je voeten en hand plaatst. Open tijdens het oefenen **Bekijk houding** om de foto’s terug te zien.
 - **Vind de C.** Zoek eerst twee zwarte toetsen en tik op de witte toets direct links daarvan. Start de speeloefening met **Ik ben klaar**.
 - **Je eerste melodie.** Gebruik de klavierillustratie met C, D, E en vingercijfers. Open die tijdens het spelen opnieuw via **Bekijk vingerzetting**.
-- **Lesvoortgang.** PianoLes onthoudt lokaal welke lessen en stappen je hebt afgerond. Na een speeloefening keer je terug naar het lesoverzicht.
+- **Lesvoortgang.** PianoLes onthoudt lokaal welke lessen en stappen je hebt afgerond.
+- **Lesresultaat.** Bekijk na een speeloefening je score en samenvatting. Sluit het resultaat om terug te gaan naar Pianolessen. Behaal minimaal brons (50%) voor een lesvinkje.
 
 ## Oefenen en luisteren
 
