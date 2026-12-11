@@ -13,7 +13,8 @@ Here’s what you can do with PianoLes today.
 - **Posture photos.** Check how to sit and position your feet and hand. Open **Review posture** during practice to see the photos again.
 - **Find C.** Find two black keys, then tap the white key immediately to their left. Choose **I’m ready** to start playing.
 - **Your first melody.** Use the keyboard diagram with C, D, E and finger numbers. Open it again while playing with **View fingering**.
-- **Lesson progress.** PianoLes remembers your completed lessons and steps locally. After a playing exercise, you return to the lesson list.
+- **Lesson progress.** PianoLes remembers your completed lessons and steps locally.
+- **Lesson result.** Review your score and summary after a playing exercise. Close the result to return to Piano lessons. Earn at least bronze (50%) to complete the lesson.
 
 ## Practise and listen
 

@@ -13,7 +13,8 @@ Das kannst du jetzt mit PianoLes tun.
 - **Haltung mit Fotos.** Prüfe Sitzhaltung sowie Fuß- und Handstellung. Über **Haltung ansehen** kannst du die Fotos beim Üben erneut öffnen.
 - **Finde das C.** Suche zwei schwarze Tasten und tippe dann auf die weiße Taste direkt links davon. Starte die Spielübung mit **Ich bin bereit**.
 - **Deine erste Melodie.** Nutze die Klaviaturgrafik mit C, D, E und Fingersatz. Öffne sie beim Spielen erneut über **Fingersatz ansehen**.
-- **Lernfortschritt.** PianoLes speichert abgeschlossene Lektionen und Schritte lokal. Nach einer Spielübung kehrst du zur Lektionsübersicht zurück.
+- **Lernfortschritt.** PianoLes speichert abgeschlossene Lektionen und Schritte lokal.
+- **Lektionsergebnis.** Sieh nach einer Spielübung deine Punktzahl und Zusammenfassung. Schließe das Ergebnis, um zu den Klavierlektionen zurückzukehren. Für den Abschluss ist mindestens Bronze (50 %) nötig.
 
 ## Üben und anhören
 

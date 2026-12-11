@@ -13,7 +13,8 @@ Esto es lo que ya puedes hacer con PianoLes.
 - **Postura con fotos.** Comprueba cómo sentarte y colocar los pies y la mano. Usa **Revisar la postura** durante la práctica para volver a ver las fotos.
 - **Encuentra el do.** Localiza dos teclas negras y toca la tecla blanca justo a su izquierda. Pulsa **Ya puedo empezar** para iniciar el ejercicio.
 - **Tu primera melodía.** Usa la ilustración del teclado con do, re, mi y los números de los dedos. Ábrela de nuevo mientras tocas con **Ver la digitación**.
-- **Progreso de las lecciones.** PianoLes guarda en el dispositivo las lecciones y pasos completados. Al terminar un ejercicio vuelves a la lista de lecciones.
+- **Progreso de las lecciones.** PianoLes guarda en el dispositivo las lecciones y pasos completados.
+- **Resultado de la lección.** Consulta tu puntuación y el resumen después del ejercicio. Cierra el resultado para volver a las lecciones de piano. Consigue al menos bronce (50 %) para completar la lección.
 
 ## Practicar y escuchar
 

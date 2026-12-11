@@ -13,7 +13,8 @@ Voici ce que tu peux faire dès maintenant avec PianoLes.
 - **Posture en photos.** Vérifie ta position assise et le placement de tes pieds et de ta main. Retrouve les photos pendant la pratique avec **Revoir la posture**.
 - **Trouve le do.** Repère deux touches noires, puis touche la touche blanche juste à gauche. Choisis **Je suis prêt** pour lancer l’exercice.
 - **Ta première mélodie.** Appuie-toi sur le dessin du clavier avec do, ré, mi et les numéros de doigts. Retrouve-le en jouant avec **Voir le doigté**.
-- **Progression.** PianoLes conserve localement tes leçons et étapes terminées. Après un exercice de jeu, tu reviens à la liste des leçons.
+- **Progression.** PianoLes conserve localement tes leçons et étapes terminées.
+- **Résultat de la leçon.** Consulte ton score et ton récapitulatif après un exercice. Ferme le résultat pour revenir aux leçons de piano. Obtiens au moins le bronze (50 %) pour valider la leçon.
 
 ## Pratiquer et écouter
 
