@@ -11,7 +11,6 @@ L’ordre des priorités peut évoluer.
 
 ### Pratique ciblée
 
-- Inclure les récompenses enregistrées dans la sauvegarde et la restauration dès que PianoLes les stocke séparément.
 - Choisir la première et la dernière mesure à travailler tout en conservant la configuration des mains.
 - Répéter automatiquement un passage sélectionné.
 - Vérifier le microphone ou la connexion MIDI avant la pratique et afficher les notes reconnues par PianoLes.
@@ -22,7 +21,6 @@ L’ordre des priorités peut évoluer.
 - Proposer une séance quotidienne de cinq minutes avec un objectif et un court bilan.
 - Récompenser une baisse mesurable des erreurs sur des tentatives comparables.
 - Récompenser des étapes comme jouer pour la première fois à deux mains ou atteindre le tempo d’origine.
-- Développer les leçons de piano avec la lecture des notes, davantage d’exercices à une main et une coordination simple des deux mains.
 - Évaluer la facilité d’exécution et la valeur pédagogique des doigtés existants, par partie et par main.
 
 ### Approfondissement

@@ -11,7 +11,6 @@ Die Reihenfolge kann sich ändern.
 
 ### Gezieltes Üben
 
-- Gespeicherte Belohnungen in Sicherung und Wiederherstellung aufnehmen, sobald PianoLes sie separat speichert.
 - Den ersten und letzten Übungstakt selbst wählen und dabei die Handeinstellung beibehalten.
 - Einen ausgewählten Abschnitt automatisch wiederholen.
 - Vor dem Üben Mikrofon oder MIDI-Verbindung prüfen und anzeigen, welche Noten PianoLes erkennt.
@@ -22,7 +21,6 @@ Die Reihenfolge kann sich ändern.
 - Eine tägliche Fünf-Minuten-Übung mit einem Ziel und einem kurzen Rückblick anbieten.
 - Nachweisbar weniger Fehler in vergleichbaren Versuchen belohnen.
 - Meilensteine belohnen, etwa das erste Spielen mit beiden Händen oder das Erreichen des Originaltempos.
-- Klavierlektionen um Notenlesen, weitere einhändige Übungen und einfache Koordination beider Hände erweitern.
 - Die vorhandenen Fingersatzvorschläge je Übungsstimme und Hand auf Spielbarkeit und pädagogischen Nutzen prüfen.
 
 ### Vertiefung

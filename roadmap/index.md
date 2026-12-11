@@ -11,7 +11,6 @@ De volgorde kan veranderen.
 
 ### Gericht oefenen
 
-- Neem opgeslagen beloningen mee in back-up en herstel zodra PianoLes die afzonderlijk bewaart.
 - Zelf een begin- en eindmaat kiezen met behoud van de handmodus.
 - Een gekozen fragment automatisch laten herhalen.
 - Vóór het oefenen de microfoon of MIDI-verbinding testen en tonen welke noten PianoLes herkent.
@@ -22,7 +21,6 @@ De volgorde kan veranderen.
 - Een dagelijks oefenblokje van vijf minuten aanbieden met één doel en een korte terugblik.
 - Aantoonbaar minder fouten belonen op basis van vergelijkbare pogingen.
 - Mijlpalen belonen, zoals voor het eerst met beide handen spelen of het oorspronkelijke tempo halen.
-- Pianolessen uitbreiden met noten lezen, meer eenhandige oefeningen en eenvoudige tweehandscoördinatie.
 - De bestaande vingerzettingsvoorstellen per oefenpartij en hand beoordelen op speelbaarheid en leerwaarde.
 
 ### Verdieping
