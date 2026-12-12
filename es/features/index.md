@@ -17,6 +17,9 @@ Esto es lo que ya puedes hacer con PianoLes.
 - **Tu primera melodía.** Usa la ilustración del teclado con do, re, mi y los números de los dedos. Ábrela de nuevo mientras tocas con **Ver la digitación**.
 - **Progreso de las lecciones.** PianoLes guarda en el dispositivo las lecciones y pasos completados.
 - **Resultado de la lección.** Consulta tu puntuación y el resumen después del ejercicio. Cierra el resultado para volver a las lecciones de piano. Consigue al menos bronce (50 %) para completar la lección.
+- **Aprende a leer música.** Empieza con notas descendentes. En la lección 5, relaciona do, re y mi escritos con sus teclas y lee a tu ritmo la melodía conocida de la lección 3. Practica fa, sol y un silencio escrito en la lección 8 antes de leer a primera vista una melodía corta y nueva.
+- **Ayuda en las pruebas.** Tras tres intentos terminados sin superar la misma prueba, aparece un consejo concreto. Abre el paso recomendado de la lección o vuelve a intentarlo.
+- El botón de la lección muestra la mejor medalla de cada ejercicio a la izquierda del espacio de la marca. La colección revela cada insignia y su título al conseguirla. Hasta entonces, muestra un espacio vacío. **Récords y medallas** muestra solo puntuaciones del 50 % o superiores.
 
 ## Practicar y escuchar
 

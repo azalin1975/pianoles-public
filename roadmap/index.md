@@ -9,6 +9,12 @@ lang: nl
 
 Versie **0.26.1** bevat tien beginnerslessen op web en Android, van houding en je eerste melodie tot spelen met twee handen. Je kunt drie lesbadges verdienen en je lesvoortgang en badges meenemen in een back-up. Na een speeloefening zie je eerst je score en samenvatting. Voor afronding heb je minimaal brons (50%) nodig. Bekijk de [beschikbare functies](../features/).
 
+## Voorbereid voor een volgende versie
+
+- **Noten leren lezen.** Begin met vallende noten. Leer in les 5 C, D en E op de notenbalk herkennen en lees de bekende melodie uit les 3 op eigen tempo. Oefen F en G en een geschreven rust in les 8 voordat je een korte nieuwe melodie van blad speelt.
+- **Hulp bij eindproeven.** Na drie mislukte afgeronde pogingen voor dezelfde proef verschijnt een gerichte hint. Ga direct naar de aanbevolen lesstap of probeer opnieuw.
+- Op de lesknop staat per oefening de hoogste medaille links van de plek voor het vinkje. Het badgeoverzicht onthult een badge met titel zodra je die verdient. Tot die tijd zie je een lege plek. **Records en medailles** toont alleen scores vanaf 50%.
+
 ## Openstaande plannen
 
 De volgorde kan veranderen.

@@ -17,6 +17,9 @@ Voici ce que tu peux faire dès maintenant avec PianoLes.
 - **Ta première mélodie.** Appuie-toi sur le dessin du clavier avec do, ré, mi et les numéros de doigts. Retrouve-le en jouant avec **Voir le doigté**.
 - **Progression.** PianoLes conserve localement tes leçons et étapes terminées.
 - **Résultat de la leçon.** Consulte ton score et ton récapitulatif après un exercice. Ferme le résultat pour revenir aux leçons de piano. Obtiens au moins le bronze (50 %) pour valider la leçon.
+- **Apprendre à lire la musique.** Commence par les notes descendantes. À la leçon 5, retrouve les touches de do, ré et mi et lis à ton rythme la mélodie connue de la leçon 3. Travaille fa, sol et un silence écrit à la leçon 8 avant de lire à vue une courte mélodie nouvelle.
+- **Aide aux épreuves.** Après trois tentatives terminées sans réussir la même épreuve, un conseil ciblé apparaît. Ouvre l’étape recommandée ou réessaie.
+- Le bouton de la leçon affiche la meilleure médaille de chaque exercice à gauche de l’emplacement de la coche. La collection dévoile chaque badge et son titre une fois obtenu. Avant cela, elle affiche un emplacement vide. **Records et médailles** affiche uniquement les scores d’au moins 50 %.
 
 ## Pratiquer et écouter
 

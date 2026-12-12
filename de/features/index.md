@@ -17,6 +17,9 @@ Das kannst du jetzt mit PianoLes tun.
 - **Deine erste Melodie.** Nutze die Klaviaturgrafik mit C, D, E und Fingersatz. Öffne sie beim Spielen erneut über **Fingersatz ansehen**.
 - **Lernfortschritt.** PianoLes speichert abgeschlossene Lektionen und Schritte lokal.
 - **Lektionsergebnis.** Sieh nach einer Spielübung deine Punktzahl und Zusammenfassung. Schließe das Ergebnis, um zu den Klavierlektionen zurückzukehren. Für den Abschluss ist mindestens Bronze (50 %) nötig.
+- **Noten lesen lernen.** Beginne mit fallenden Noten. Ordne in Lektion 5 die Noten C, D und E den Tasten zu und lies die bekannte Melodie aus Lektion 3 in deinem Tempo. Übe in Lektion 8 F und G und eine geschriebene Pause, bevor du eine kurze neue Melodie vom Blatt spielst.
+- **Hilfe bei Lektionsprüfungen.** Nach drei erfolglosen abgeschlossenen Versuchen bei derselben Prüfung erhältst du einen gezielten Tipp. Öffne den empfohlenen Lektionsschritt oder versuche es erneut.
+- Auf der Lektionsschaltfläche steht die beste Medaille je Übung links neben dem Platz für das Häkchen. Die Sammlung zeigt ein Abzeichen mit Titel erst nach dem Freischalten. Bis dahin bleibt der Platz leer. **Rekorde und Medaillen** zeigt nur Ergebnisse ab 50 %.
 
 ## Üben und anhören
 
