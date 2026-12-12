@@ -19,8 +19,6 @@ El orden puede cambiar.
 
 - Ampliar las sugerencias adaptativas a otros patrones de error, frases musicales y configuraciones de manos.
 - Ofrecer una sesión diaria de cinco minutos con un objetivo y un breve repaso.
-- Recompensar la reducción medible de errores entre intentos comparables.
-- Recompensar otros hitos, como tocar por primera vez una pieza del catálogo con ambas manos o alcanzar su tempo original.
 - Evaluar la facilidad de ejecución y el valor didáctico de las digitaciones existentes, por parte y mano.
 
 ### Profundización
