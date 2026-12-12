@@ -5,23 +5,23 @@
 {%- endunless -%}
 {%- case locale -%}
   {%- when "en" -%}
-    {%- assign links = "Home|Features|Roadmap|Music sources|Privacy" -%}
+    {%- assign links = "Home|Features|Roadmap|Version history|Music sources|Privacy" -%}
     {%- assign nav_label = "Main navigation" -%}
   {%- when "de" -%}
-    {%- assign links = "Startseite|Funktionen|Roadmap|Musikquellen|Datenschutz" -%}
+    {%- assign links = "Startseite|Funktionen|Roadmap|Versionsgeschichte|Musikquellen|Datenschutz" -%}
     {%- assign nav_label = "Hauptnavigation" -%}
   {%- when "fr" -%}
-    {%- assign links = "Accueil|Fonctionnalités|Feuille de route|Sources musicales|Confidentialité" -%}
+    {%- assign links = "Accueil|Fonctionnalités|Feuille de route|Historique des versions|Sources musicales|Confidentialité" -%}
     {%- assign nav_label = "Navigation principale" -%}
   {%- when "es" -%}
-    {%- assign links = "Inicio|Funciones|Hoja de ruta|Fuentes musicales|Privacidad" -%}
+    {%- assign links = "Inicio|Funciones|Hoja de ruta|Historial de versiones|Fuentes musicales|Privacidad" -%}
     {%- assign nav_label = "Navegación principal" -%}
   {%- else -%}
-    {%- assign links = "Home|Functies|Roadmap|Muziekbronnen|Privacy" -%}
+    {%- assign links = "Home|Functies|Roadmap|Versie geschiedenis|Muziekbronnen|Privacy" -%}
     {%- assign nav_label = "Hoofdnavigatie" -%}
 {%- endcase -%}
 {%- assign names = links | split: "|" -%}
-{%- assign sections = "home,features/,roadmap/,music-sources/,privacy/" | split: "," -%}
+{%- assign sections = "home,features/,roadmap/,version-history/,music-sources/,privacy/" | split: "," -%}
 {%- assign current_url = page.url | replace: "index.html", "" -%}
 <header class="site-header navbar navbar-dark">
   <div class="container flex-column flex-lg-row align-items-start align-items-lg-center gap-2 gap-lg-4">
