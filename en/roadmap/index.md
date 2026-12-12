@@ -19,8 +19,6 @@ Priorities may change.
 
 - Extend adaptive suggestions to more error patterns, practice phrases and hand modes.
 - Offer a daily five-minute practice session with one goal and a short review.
-- Reward measurable reductions in errors across comparable attempts.
-- Reward other practice milestones, such as playing a catalog piece with both hands for the first time or reaching its original tempo.
 - Review existing fingering suggestions for playability and teaching value, by practice part and hand.
 
 ### Further development

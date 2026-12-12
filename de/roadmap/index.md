@@ -19,8 +19,6 @@ Die Reihenfolge kann sich ändern.
 
 - Adaptive Vorschläge auf weitere Fehlermuster, Übungsphrasen und Handeinstellungen ausweiten.
 - Eine tägliche Fünf-Minuten-Übung mit einem Ziel und einem kurzen Rückblick anbieten.
-- Nachweisbar weniger Fehler in vergleichbaren Versuchen belohnen.
-- Weitere Übungsmeilensteine belohnen, etwa zum ersten Mal ein Katalogstück mit beiden Händen oder im Originaltempo zu spielen.
 - Die vorhandenen Fingersatzvorschläge je Übungsstimme und Hand auf Spielbarkeit und pädagogischen Nutzen prüfen.
 
 ### Vertiefung

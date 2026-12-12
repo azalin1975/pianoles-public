@@ -19,8 +19,6 @@ De volgorde kan veranderen.
 
 - Adaptieve oefeningen voorstellen voor meer foutpatronen, oefenfrasen en handmodi.
 - Een dagelijks oefenblokje van vijf minuten aanbieden met één doel en een korte terugblik.
-- Aantoonbaar minder fouten belonen op basis van vergelijkbare pogingen.
-- Andere oefenmijlpalen belonen, zoals voor het eerst met beide handen in een catalogusstuk spelen of het oorspronkelijke tempo halen.
 - De bestaande vingerzettingsvoorstellen per oefenpartij en hand beoordelen op speelbaarheid en leerwaarde.
 
 ### Verdieping

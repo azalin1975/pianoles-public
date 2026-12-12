@@ -19,8 +19,6 @@ L’ordre des priorités peut évoluer.
 
 - Étendre les suggestions adaptatives à d’autres erreurs récurrentes, phrases musicales et configurations des mains.
 - Proposer une séance quotidienne de cinq minutes avec un objectif et un court bilan.
-- Récompenser une baisse mesurable des erreurs sur des tentatives comparables.
-- Récompenser d’autres étapes, comme jouer pour la première fois un morceau du catalogue à deux mains ou atteindre son tempo d’origine.
 - Évaluer la facilité d’exécution et la valeur pédagogique des doigtés existants, par partie et par main.
 
 ### Approfondissement
