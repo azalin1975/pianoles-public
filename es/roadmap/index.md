@@ -9,6 +9,12 @@ lang: es
 
 La versión **0.26.1** ofrece diez lecciones para principiantes en web y Android, desde la postura y tu primera melodía hasta la práctica a dos manos. Puedes ganar tres insignias y guardarlas junto con tu progreso en las copias de seguridad. Después del ejercicio, consulta tu puntuación y el resumen. Consigue al menos bronce (50 %) para completar la lección. Consulta las [funciones disponibles](../features/).
 
+## Preparado para una próxima versión
+
+- **Aprende a leer música.** Empieza con notas descendentes. En la lección 5, relaciona do, re y mi escritos con sus teclas y lee a tu ritmo la melodía conocida de la lección 3. Practica fa, sol y un silencio escrito en la lección 8 antes de leer a primera vista una melodía corta y nueva.
+- **Ayuda en las pruebas.** Tras tres intentos terminados sin superar la misma prueba, aparece un consejo concreto. Abre el paso recomendado de la lección o vuelve a intentarlo.
+- El botón de la lección muestra la mejor medalla de cada ejercicio a la izquierda del espacio de la marca. La colección revela cada insignia y su título al conseguirla. Hasta entonces, muestra un espacio vacío. **Récords y medallas** muestra solo puntuaciones del 50 % o superiores.
+
 ## Planes pendientes
 
 El orden puede cambiar.

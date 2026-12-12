@@ -17,6 +17,9 @@ Here’s what you can do with PianoLes today.
 - **Your first melody.** Use the keyboard diagram with C, D, E and finger numbers. Open it again while playing with **View fingering**.
 - **Lesson progress.** PianoLes remembers your completed lessons and steps locally.
 - **Lesson result.** Review your score and summary after a playing exercise. Close the result to return to Piano lessons. Earn at least bronze (50%) to complete the lesson.
+- **Learning to read music.** Start with falling notes. In lesson 5, match written C, D and E to their keys and read the familiar melody from lesson 3 at your own pace. Practice F and G and a written rest in lesson 8 before sight-reading a short new melody.
+- **Help with lesson checks.** After three unsuccessful completed attempts at the same check, get a specific hint. Open the recommended lesson step or try again.
+- Lesson buttons show each exercise’s highest medal to the left of the checkmark position. The badge collection reveals each badge and its title when earned. Until then, it shows an empty slot. **Records and medals** shows only scores of 50% or higher.
 
 ## Practise and listen
 

@@ -9,6 +9,12 @@ lang: en
 
 Version **0.26.1** includes ten beginner lessons on web and Android, from posture and your first melody to playing with both hands. Earn three lesson badges and include them and your lesson progress in backups. Review your score and summary after a playing exercise. Earn at least bronze (50%) to complete it. See the [available features](../features/).
 
+## Prepared for a future release
+
+- **Learning to read music.** Start with falling notes. In lesson 5, match written C, D and E to their keys and read the familiar melody from lesson 3 at your own pace. Practice F and G and a written rest in lesson 8 before sight-reading a short new melody.
+- **Help with lesson checks.** After three unsuccessful completed attempts at the same check, get a specific hint. Open the recommended lesson step or try again.
+- Lesson buttons show each exercise’s highest medal to the left of the checkmark position. The badge collection reveals each badge and its title when earned. Until then, it shows an empty slot. **Records and medals** shows only scores of 50% or higher.
+
 ## Outstanding plans
 
 Priorities may change.
