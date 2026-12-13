@@ -7,6 +7,8 @@ lang: es
 
 Esto es lo que ya puedes hacer con PianoLes.
 
+{% include feature-banner.html theme="lessons" title="Aprende piano a tu ritmo" description="Desde tu primera melodía hasta tocar con ambas manos y leer música." %}
+
 ## Lecciones de piano
 
 {% include feature-screenshots.html items="4|5" captions="Lista de lecciones|Digitación de la primera melodía" %}
@@ -24,6 +26,8 @@ Esto es lo que ya puedes hacer con PianoLes.
 - **Signos musicales.** Abre la referencia sin conexión encima de **Acerca de** o usa el icono de nota musical junto al botón de explicación durante un ejercicio. El recorrido y la primera lección de lectura muestran dónde está la referencia. Al volver a la aplicación verás un único aviso de las lecciones adicionales.
 - **Detalles de insignias.** Pulsa una insignia conseguida para ver sus requisitos y la pieza si los datos de práctica permiten identificarla.
 - Cierra un paso de la lección con la cruz de arriba a la derecha y retómalo más tarde.
+
+{% include feature-banner.html theme="practice" title="Practica a tu manera" description="Toca con notas que caen o con la partitura. Repite una frase o toca la pieza entera." %}
 
 ## Practicar y escuchar
 
@@ -56,6 +60,8 @@ Esto es lo que ya puedes hacer con PianoLes.
 - **Tempo y cuenta atrás.** Toca entre 0,25× y 2,5× la velocidad original, con o sin cuenta atrás.
 - **Controles de volumen.** Ajusta o silencia por separado tu parte y el acompañamiento.
 
+{% include feature-banner.html theme="progress" title="Mira cómo avanzas" description="Revisa tu ritmo, mejora la puntuación y gana insignias por tus logros." %}
+
 ## Resultados y progreso
 
 - **Análisis del ritmo.** Al pausar o terminar, consulta qué notas fueron tempranas, tardías, omitidas o adicionales.
@@ -70,6 +76,8 @@ Esto es lo que ya puedes hacer con PianoLes.
 - **Nivel de interpretación.** En **Datos de práctica**, consulta tu nivel de **Principiante** a **Experto** y cómo se estima. Para **Experto** cuentan interpretaciones completas del nivel más alto del catálogo.
 - **Transiciones difíciles.** Cuando PianoLes sugiera una transición difícil, abre dos compases con la preparación. Elige el tempo de práctica y vuelve a tocar la pieza completa al tempo de tus intentos anteriores para comparar tu precisión rítmica.
 - En los datos de práctica y en los récords, los ejercicios de las lecciones muestran el número antes del título.
+
+{% include feature-banner.html theme="library" title="Elige música que te apetezca tocar" description="Descubre piezas de tu nivel o practica con tu propia música." %}
 
 ## Tu música y tus datos de práctica
 

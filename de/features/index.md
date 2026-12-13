@@ -7,6 +7,8 @@ lang: de
 
 Das kannst du jetzt mit PianoLes tun.
 
+{% include feature-banner.html theme="lessons" title="Lerne Klavier in deinem Tempo" description="Von der ersten Melodie bis zum beidhändigen Spielen und Notenlesen." %}
+
 ## Klavierlektionen
 
 {% include feature-screenshots.html items="4|5" captions="Lektionsübersicht|Fingersatz der ersten Melodie" %}
@@ -24,6 +26,8 @@ Das kannst du jetzt mit PianoLes tun.
 - **Musikzeichen.** Öffne die Offline-Übersicht oberhalb von **Über PianoLes** oder während einer Übung über das Notensymbol neben der Lektionserklärung. Die Einführung und die erste Leselektion weisen auf die Übersicht hin. Wer wiederkommt, erhält einmalig einen Hinweis auf die weiteren Lektionen.
 - **Abzeichendetails.** Wähle ein verdientes Abzeichen für seine Voraussetzungen und das Stück, wenn es sich eindeutig ermitteln lässt.
 - Schließe einen Lektionsschritt mit dem Kreuz oben rechts und setze ihn später fort.
+
+{% include feature-banner.html theme="practice" title="Übe so, wie es zu dir passt" description="Spiele mit fallenden Noten oder vom Blatt, eine Phrase oder das ganze Stück." %}
 
 ## Üben und anhören
 
@@ -56,6 +60,8 @@ Das kannst du jetzt mit PianoLes tun.
 - **Tempo und Einzählen.** Spiele mit 0,25- bis 2,5-facher Originalgeschwindigkeit, mit oder ohne Einzählen.
 - **Lautstärke.** Regle die Lautstärke deiner Stimme und der Begleitung getrennt oder schalte sie stumm.
 
+{% include feature-banner.html theme="progress" title="Verfolge deinen Fortschritt" description="Prüfe dein Timing, verbessere deine Punktzahl und verdiene Abzeichen." %}
+
 ## Rückmeldung und Fortschritt
 
 - **Timinganalyse.** Sieh in der Pause und am Ende, welche Anschläge zu früh, zu spät, verpasst oder zusätzlich waren.
@@ -70,6 +76,8 @@ Das kannst du jetzt mit PianoLes tun.
 - **Spielniveau.** Unter **Übungsdaten** siehst du dein Niveau von **Anfänger** bis **Experte** und wie es ermittelt wird. Für **Experte** zählen vollständige Aufführungen auf der höchsten Katalogstufe.
 - **Schwierige Übergänge.** Bei einem vorgeschlagenen schwierigen Übergang öffnest du zwei Takte mit Anlauf. Wähle dein Übungstempo und spiele anschließend das ganze Stück im Tempo deiner früheren Versuche, um dein Timing zu vergleichen.
 - In den Übungsdaten und Rekorden steht die Lektionsnummer vor dem Titel einer Klavierübung aus einer Lektion.
+
+{% include feature-banner.html theme="library" title="Spiele Musik, die dir gefällt" description="Entdecke Stücke für dein Niveau oder übe mit deiner eigenen Musik." %}
 
 ## Eigene Musik und Übungsdaten
 

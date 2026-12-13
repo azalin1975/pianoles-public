@@ -19,10 +19,10 @@
     {% assign height = 960 %}
   {% endif %}
   <li>
-    <a href="{{ image_url }}">
+    <button type="button" class="feature-screenshot-trigger" aria-haspopup="dialog" aria-controls="feature-screenshot-dialog">
       <img src="{{ image_url }}" alt="" width="{{ width }}" height="{{ height }}" loading="lazy" decoding="async">
       <span>{{ captions[forloop.index0] | escape }}</span>
-    </a>
+    </button>
   </li>
 {% endfor %}
 </ul>

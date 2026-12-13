@@ -7,6 +7,8 @@ lang: fr
 
 Voici ce que tu peux faire dès maintenant avec PianoLes.
 
+{% include feature-banner.html theme="lessons" title="Apprends le piano à ton rythme" description="De ta première mélodie au jeu à deux mains et à la lecture musicale." %}
+
 ## Leçons de piano
 
 {% include feature-screenshots.html items="4|5" captions="Liste des leçons|Doigté de la première mélodie" %}
@@ -24,6 +26,8 @@ Voici ce que tu peux faire dès maintenant avec PianoLes.
 - **Notation musicale.** Ouvre le mémo hors ligne au-dessus d’**À propos** ou utilise l’icône de note de musique à côté du bouton d’explication pendant un exercice. La visite guidée et la première leçon de lecture signalent le mémo. De retour dans l’application, tu verras une seule annonce des nouvelles leçons.
 - **Détails des badges.** Sélectionne un badge obtenu pour voir ses critères et le morceau si les données permettent de l’identifier.
 - Ferme une étape avec la croix en haut à droite et reprends-la plus tard.
+
+{% include feature-banner.html theme="practice" title="Entraîne-toi à ta façon" description="Joue avec les notes défilantes ou la partition, par phrase ou sur le morceau entier." %}
 
 ## Pratiquer et écouter
 
@@ -56,6 +60,8 @@ Voici ce que tu peux faire dès maintenant avec PianoLes.
 - **Tempo et décompte.** Joue de 0,25× à 2,5× la vitesse originale, avec ou sans décompte.
 - **Réglage du volume.** Règle séparément le volume de ta partie et de l’accompagnement, ou coupe-les.
 
+{% include feature-banner.html theme="progress" title="Vois tes progrès" description="Observe ton rythme, améliore ton score et gagne des badges." %}
+
 ## Retours et progression
 
 - **Analyse du rythme.** En pause ou en fin d’exercice, vois les notes jouées en avance, en retard, manquées ou ajoutées.
@@ -70,6 +76,8 @@ Voici ce que tu peux faire dès maintenant avec PianoLes.
 - **Niveau de jeu.** Dans **Données de pratique**, vois ton niveau de **Débutant** à **Expert** et la base de l’estimation. Pour **Expert**, les interprétations complètes au plus haut niveau du catalogue comptent.
 - **Transitions difficiles.** Si PianoLes te propose une transition difficile, ouvre deux mesures avec une mesure d’approche. Choisis ton tempo, puis rejoue le morceau entier au tempo de tes tentatives précédentes pour comparer ta précision rythmique.
 - Dans les données de pratique et les records, le numéro de leçon précède le titre des exercices de piano.
+
+{% include feature-banner.html theme="library" title="Choisis la musique qui te plaît" description="Découvre des morceaux à ton niveau ou joue ta propre musique." %}
 
 ## Ta musique et tes données de pratique
 

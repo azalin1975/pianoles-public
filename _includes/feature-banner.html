@@ -1,0 +1,20 @@
+{% assign banner_image = '/assets/feature-banners/' | append: include.theme | append: '.webp' %}
+{% if include.theme == 'practice' %}
+  {% if page.lang == 'nl' %}
+    {% assign app_image = '/assets/feature-screenshots/01-vallende-noten.png' %}
+  {% else %}
+    {% assign app_image = '/assets/feature-screenshots/' | append: page.lang | append: '/01-vallende-noten.webp' %}
+  {% endif %}
+{% endif %}
+<aside class="feature-banner feature-banner--{{ include.theme }}">
+  <div class="feature-banner-copy">
+    <p class="feature-banner-title">{{ include.title | escape }}</p>
+    <p>{{ include.description | escape }}</p>
+  </div>
+  <div class="feature-banner-media">
+    <img class="feature-banner-photo" src="{{ banner_image | relative_url }}" alt="" loading="lazy" decoding="async">
+    {% if include.theme == 'practice' %}
+    <img class="feature-banner-app" src="{{ app_image | relative_url }}" alt="" width="1080" height="1920" loading="lazy" decoding="async">
+    {% endif %}
+  </div>
+</aside>
