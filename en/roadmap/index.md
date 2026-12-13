@@ -50,3 +50,9 @@ Priorities may change.
 - Add or verify the privacy policy link in the store listing and finalise the store disclosures.
 - Check music rights in the distribution countries and audit the release credits.
 - Finalise the developer account, store listing and production access, and decide where and how to distribute the app.
+
+## Completed
+
+- Ten further music-reading lessons, an offline notation reference and details for earned badges.
+- Notation reference guidance in the tour and first note-reading lesson, with a one-time notice about the follow-up lessons.
+- The notation reference is available during lesson exercises from the menu and the music note icon beside lesson help.

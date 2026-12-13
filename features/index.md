@@ -20,6 +20,10 @@ Dit kun je nu met PianoLes doen.
 - **Noten leren lezen.** Begin met vallende noten. Leer in les 5 C, D en E op de notenbalk herkennen en lees de bekende melodie uit les 3 op eigen tempo. Oefen F en G en een geschreven rust in les 8 voordat je een korte nieuwe melodie van blad speelt.
 - **Hulp bij eindproeven.** Na drie mislukte afgeronde pogingen voor dezelfde proef verschijnt een gerichte hint. Ga direct naar de aanbevolen lesstap of probeer opnieuw.
 - Op de lesknop staat per oefening de hoogste medaille links van de plek voor het vinkje. Het badgeoverzicht onthult een badge met titel zodra je die verdient. Tot die tijd zie je een lege plek. **Records en medailles** toont alleen scores vanaf 50%.
+- **Muziek lezen.** Volg tien vervolglessen op web en Android over notenbalken, ritme, voortekens, herhalingen en speelaanwijzingen. Verdien badges bij drie leesmijlpalen. Het lesoverzicht groepeert de twintig lessen in twee blokken en zes secties.
+- **Muziektekens.** Open de offline naslagkaart boven **Over** of tijdens een lesoefening via het muzieknooticoon naast de lesuitleg. De rondleiding en de eerste notenleesles wijzen je op de kaart. Terugkerende gebruikers krijgen één keer bericht over de vervolglessen.
+- **Badge-uitleg.** Tik op een behaalde badge voor de voorwaarden en het nummer als de oefengegevens dat eenduidig aantonen.
+- Sluit een lesstap met het kruisje rechtsboven en ga later verder waar je was.
 
 ## Oefenen en luisteren
 
@@ -65,6 +69,7 @@ Dit kun je nu met PianoLes doen.
 - **Oefengeschiedenis.** Gebruik het grafiekicoon naast **Menu** om scores per vergelijkbare oefenvariant te zien. Bekijk eerdere pogingen, je actieve oefentijd, timing, foutpercentages en maten die vaak lastig zijn.
 - **Speelniveau.** Bekijk onder **Oefengegevens** je niveau van **Beginner** tot **Expert** en waarop de inschatting is gebaseerd. Voor **Expert** tellen volledige uitvoeringen op het hoogste catalogusniveau.
 - **Lastige overgangen.** Open bij een voorgestelde lastige overgang twee maten met aanloop. Kies een oefentempo en speel daarna het hele stuk opnieuw op het tempo van je eerdere pogingen om je timing te vergelijken.
+- In Oefengegevens en Records en medailles herken je oefeningen uit Pianolessen aan het lesnummer voor de titel.
 
 ## Eigen muziek en oefengegevens
 

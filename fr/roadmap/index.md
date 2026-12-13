@@ -50,3 +50,9 @@ L’ordre des priorités peut évoluer.
 - Ajouter ou vérifier le lien vers la politique de confidentialité dans la fiche Play Store et finaliser les déclarations.
 - Vérifier les droits musicaux dans les pays de distribution et les crédits de la version publiée.
 - Finaliser le compte développeur, la fiche Play Store et l’accès à la production, puis choisir où et comment diffuser l’application.
+
+## Réalisé
+
+- Dix leçons supplémentaires de lecture, un mémo hors ligne et des détails pour les badges obtenus.
+- Présentation du mémo dans la visite guidée et la première leçon de lecture, avec une annonce unique des nouvelles leçons.
+- Le mémo de notation est disponible pendant les exercices depuis le menu et l’icône de note de musique à côté des explications.

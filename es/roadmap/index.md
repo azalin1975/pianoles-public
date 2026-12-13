@@ -50,3 +50,9 @@ El orden puede cambiar.
 - Añadir o verificar el enlace de la política de privacidad en la ficha de Play Store y finalizar las declaraciones.
 - Comprobar los derechos musicales en los países de distribución y los créditos de la versión publicada.
 - Finalizar la cuenta de desarrollador, la ficha de Play Store y el acceso a producción, y decidir dónde y cómo se distribuirá la aplicación.
+
+## Realizado
+
+- Diez lecciones más de lectura musical, una referencia sin conexión y detalles de las insignias conseguidas.
+- Presentación de la referencia en el recorrido y la primera lección de lectura, con un aviso único sobre las lecciones adicionales.
+- La referencia de signos musicales está disponible durante los ejercicios desde el menú y el icono de nota musical junto a la explicación.

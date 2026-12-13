@@ -20,6 +20,10 @@ Voici ce que tu peux faire dès maintenant avec PianoLes.
 - **Apprendre à lire la musique.** Commence par les notes descendantes. À la leçon 5, retrouve les touches de do, ré et mi et lis à ton rythme la mélodie connue de la leçon 3. Travaille fa, sol et un silence écrit à la leçon 8 avant de lire à vue une courte mélodie nouvelle.
 - **Aide aux épreuves.** Après trois tentatives terminées sans réussir la même épreuve, un conseil ciblé apparaît. Ouvre l’étape recommandée ou réessaie.
 - Le bouton de la leçon affiche la meilleure médaille de chaque exercice à gauche de l’emplacement de la coche. La collection dévoile chaque badge et son titre une fois obtenu. Avant cela, elle affiche un emplacement vide. **Records et médailles** affiche uniquement les scores d’au moins 50 %.
+- **Lire la musique.** Dix leçons supplémentaires sur le web et Android expliquent les portées, le rythme, les altérations, les reprises et les indications de jeu. Trois étapes donnent droit à un badge. L’aperçu regroupe les vingt leçons en deux blocs et six sections.
+- **Notation musicale.** Ouvre le mémo hors ligne au-dessus d’**À propos** ou utilise l’icône de note de musique à côté du bouton d’explication pendant un exercice. La visite guidée et la première leçon de lecture signalent le mémo. De retour dans l’application, tu verras une seule annonce des nouvelles leçons.
+- **Détails des badges.** Sélectionne un badge obtenu pour voir ses critères et le morceau si les données permettent de l’identifier.
+- Ferme une étape avec la croix en haut à droite et reprends-la plus tard.
 
 ## Pratiquer et écouter
 
@@ -65,6 +69,7 @@ Voici ce que tu peux faire dès maintenant avec PianoLes.
 - **Historique de pratique.** Utilise l’icône du graphique à côté de **Menu** pour suivre tes scores par variante comparable. Consulte les tentatives précédentes, le temps de pratique actif, la précision rythmique, le taux d’erreurs et les mesures souvent difficiles.
 - **Niveau de jeu.** Dans **Données de pratique**, vois ton niveau de **Débutant** à **Expert** et la base de l’estimation. Pour **Expert**, les interprétations complètes au plus haut niveau du catalogue comptent.
 - **Transitions difficiles.** Si PianoLes te propose une transition difficile, ouvre deux mesures avec une mesure d’approche. Choisis ton tempo, puis rejoue le morceau entier au tempo de tes tentatives précédentes pour comparer ta précision rythmique.
+- Dans les données de pratique et les records, le numéro de leçon précède le titre des exercices de piano.
 
 ## Ta musique et tes données de pratique
 

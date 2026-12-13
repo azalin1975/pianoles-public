@@ -9,6 +9,7 @@ All versions recorded in the project history, including test and preparation bui
 
 | Version | Completed changes |
 | --- | --- |
+| 0.27.0 | Ten follow-up music-reading lessons and three new badges. The lesson overview has two blocks and six sections. Open the **Music notation** reference from the menu or via the music note during a lesson. Close a lesson step and resume it later. Practice data shows lesson numbers, and badge details explain the criteria and identify the piece where possible. |
 | 0.26.4 | Beginner lessons progress from falling notes to reading notes and rests. Three unsuccessful completed checks trigger a targeted hint with a retry or lesson step. Lesson buttons show the best medal per exercise. Badges appear when earned. Records and medals lists scores of 50% or higher. |
 | 0.26.3 | The checks in lessons 8 and 10 explain more clearly how to play and what counts as passing. Notes light up and piano key names are visible during sight-reading. |
 | 0.26.2 | Bronze is enough for the lesson 8 sight-reading check without key hints. Lesson 10 requires bronze and at least one successful joint entry. The summary shows which entries succeeded. The English menu now uses **Countdown**. |
