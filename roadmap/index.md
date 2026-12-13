@@ -48,3 +48,9 @@ De volgorde kan veranderen.
 - De link naar het privacybeleid in de winkelvermelding invullen of controleren en de winkelverklaringen afronden.
 - De muziekrechten voor de distributielanden en de credits in de release controleren.
 - Het ontwikkelaarsaccount, de winkelvermelding en de productietoegang afronden en kiezen waar en hoe de app wordt aangeboden.
+
+## Gerealiseerd
+
+- Tien vervolglessen Muziek lezen, een offline naslagkaart en details bij behaalde badges.
+- Uitleg over Muziektekens in de rondleiding en tijdens de eerste notenleesles, met een eenmalige melding over de vervolglessen.
+- De naslagkaart Muziektekens is tijdens lesoefeningen beschikbaar via het menu en het muzieknooticoon naast de lesuitleg.

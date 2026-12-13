@@ -48,3 +48,9 @@ Die Reihenfolge kann sich ändern.
 - Den Link zur Datenschutzerklärung im Store-Eintrag ergänzen oder prüfen und die Angaben im Store abschließen.
 - Musikrechte für die Vertriebsländer und Quellenangaben in der Veröffentlichung prüfen.
 - Entwicklerkonto, Store-Eintrag und Produktionszugang abschließen und über die Vertriebsform entscheiden.
+
+## Umgesetzt
+
+- Zehn weitere Lektionen zum Notenlesen, eine Offline-Übersicht und Details zu verdienten Abzeichen.
+- Hinweise auf Musikzeichen in der Einführung und ersten Leselektion sowie eine einmalige Meldung über die weiteren Lektionen.
+- Die Übersicht Musikzeichen ist während Übungen über das Menü und das Notensymbol neben der Lektionserklärung verfügbar.

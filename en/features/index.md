@@ -20,6 +20,10 @@ Here’s what you can do with PianoLes today.
 - **Learning to read music.** Start with falling notes. In lesson 5, match written C, D and E to their keys and read the familiar melody from lesson 3 at your own pace. Practice F and G and a written rest in lesson 8 before sight-reading a short new melody.
 - **Help with lesson checks.** After three unsuccessful completed attempts at the same check, get a specific hint. Open the recommended lesson step or try again.
 - Lesson buttons show each exercise’s highest medal to the left of the checkmark position. The badge collection reveals each badge and its title when earned. Until then, it shows an empty slot. **Records and medals** shows only scores of 50% or higher.
+- **Reading music.** Follow ten further lessons on the web and Android covering staves, rhythm, accidentals, repeats and performance markings. Earn badges at three reading milestones. The course overview groups all twenty lessons into two blocks and six sections.
+- **Music notation.** Open the offline reference above **About** or use the music note icon next to the lesson help button during a lesson exercise. The tour and the first note-reading lesson point to the reference. Returning users see a one-time notice about the follow-up lessons.
+- **Badge details.** Select an earned badge to see what it recognizes and the piece when practice evidence identifies it.
+- Close a lesson step using the cross at the top right and continue from that step later.
 
 ## Practise and listen
 
@@ -65,6 +69,7 @@ Here’s what you can do with PianoLes today.
 - **Practice history.** Use the chart icon next to **Menu** to view scores for comparable exercise variants. Review earlier attempts, active practice time, timing, error rates and frequently difficult bars.
 - **Playing level.** In **Practice data**, see your level from **Beginner** to **Expert** and how it is estimated. **Expert** requires complete performances at the highest catalog level.
 - **Difficult transitions.** When PianoLes suggests a difficult transition, open two bars including the lead-in. Choose a practice speed, then replay the full piece at the tempo of your earlier attempts to compare your timing.
+- In practice data and personal records, piano lesson exercises show the lesson number before the title.
 
 ## Your music and practice data
 
