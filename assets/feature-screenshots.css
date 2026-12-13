@@ -140,14 +140,15 @@ body:has(.feature-screenshot-dialog[open]) { overflow: hidden; }
   letter-spacing: -.025em;
 }
 
-.feature-banner-media { position: relative; }
+.feature-banner-media {
+  position: relative;
+  align-self: center;
+}
 
 .feature-banner-photo {
-  position: absolute;
+  display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 63% center;
+  height: auto;
 }
 
 .feature-banner-app {
@@ -164,5 +165,4 @@ body:has(.feature-screenshot-dialog[open]) { overflow: hidden; }
 
 @media (max-width: 640px) {
   .feature-banner { grid-template-columns: minmax(0, 1fr); }
-  .feature-banner-media { height: 11rem; }
 }
