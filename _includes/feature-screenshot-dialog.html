@@ -1,0 +1,16 @@
+{% case page.lang %}
+  {% when "en" %}{% assign close_screenshot = "Close" %}
+  {% when "de" %}{% assign close_screenshot = "Schließen" %}
+  {% when "fr" %}{% assign close_screenshot = "Fermer" %}
+  {% when "es" %}{% assign close_screenshot = "Cerrar" %}
+  {% else %}{% assign close_screenshot = "Sluiten" %}
+{% endcase %}
+<dialog id="feature-screenshot-dialog" class="feature-screenshot-dialog" aria-labelledby="feature-screenshot-caption">
+  <form method="dialog">
+    <button type="submit" class="feature-screenshot-close" autofocus>{{ close_screenshot | escape }}</button>
+  </form>
+  <figure>
+    <img alt="">
+    <figcaption id="feature-screenshot-caption"></figcaption>
+  </figure>
+</dialog>

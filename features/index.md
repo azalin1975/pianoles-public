@@ -7,6 +7,8 @@ lang: nl
 
 Dit kun je nu met PianoLes doen.
 
+{% include feature-banner.html theme="lessons" title="Leer pianospelen op je eigen tempo" description="Van je eerste melodie tot spelen met twee handen en muziek lezen." %}
+
 ## Pianolessen
 
 {% include feature-screenshots.html items="4|5" captions="Lesoverzicht|Vingerzetting bij de eerste melodie" %}
@@ -24,6 +26,8 @@ Dit kun je nu met PianoLes doen.
 - **Muziektekens.** Open de offline naslagkaart boven **Over** of tijdens een lesoefening via het muzieknooticoon naast de lesuitleg. De rondleiding en de eerste notenleesles wijzen je op de kaart. Terugkerende gebruikers krijgen één keer bericht over de vervolglessen.
 - **Badge-uitleg.** Tik op een behaalde badge voor de voorwaarden en het nummer als de oefengegevens dat eenduidig aantonen.
 - Sluit een lesstap met het kruisje rechtsboven en ga later verder waar je was.
+
+{% include feature-banner.html theme="practice" title="Oefen zoals het bij jou past" description="Speel met vallende noten of bladmuziek. Herhaal een frase of speel het hele stuk." %}
 
 ## Oefenen en luisteren
 
@@ -56,6 +60,8 @@ Dit kun je nu met PianoLes doen.
 - **Tempo en aftellen.** Speel op 0,25× tot 2,5× de oorspronkelijke snelheid, met of zonder aftellen.
 - **Volumeregeling.** Regel het volume van je eigen partij en de begeleiding afzonderlijk, of demp ze.
 
+{% include feature-banner.html theme="progress" title="Zie wat je vooruithelpt" description="Bekijk je timing, verbeter je score en verdien badges voor mijlpalen." %}
+
 ## Feedback en voortgang
 
 - **Timinganalyse.** Bekijk tijdens een pauze en na afloop welke aanslagen vroeg, laat, gemist of extra waren.
@@ -70,6 +76,8 @@ Dit kun je nu met PianoLes doen.
 - **Speelniveau.** Bekijk onder **Oefengegevens** je niveau van **Beginner** tot **Expert** en waarop de inschatting is gebaseerd. Voor **Expert** tellen volledige uitvoeringen op het hoogste catalogusniveau.
 - **Lastige overgangen.** Open bij een voorgestelde lastige overgang twee maten met aanloop. Kies een oefentempo en speel daarna het hele stuk opnieuw op het tempo van je eerdere pogingen om je timing te vergelijken.
 - In Oefengegevens en Records en medailles herken je oefeningen uit Pianolessen aan het lesnummer voor de titel.
+
+{% include feature-banner.html theme="library" title="Kies muziek die je wilt spelen" description="Ontdek stukken op jouw niveau of oefen met je eigen muziek." %}
 
 ## Eigen muziek en oefengegevens
 

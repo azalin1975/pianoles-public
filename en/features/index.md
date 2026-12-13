@@ -7,6 +7,8 @@ lang: en
 
 Here’s what you can do with PianoLes today.
 
+{% include feature-banner.html theme="lessons" title="Learn piano at your own pace" description="Go from your first melody to playing with both hands and reading music." %}
+
 ## Piano lessons
 
 {% include feature-screenshots.html items="4|5" captions="Lesson overview|Fingering for the first melody" %}
@@ -24,6 +26,8 @@ Here’s what you can do with PianoLes today.
 - **Music notation.** Open the offline reference above **About** or use the music note icon next to the lesson help button during a lesson exercise. The tour and the first note-reading lesson point to the reference. Returning users see a one-time notice about the follow-up lessons.
 - **Badge details.** Select an earned badge to see what it recognizes and the piece when practice evidence identifies it.
 - Close a lesson step using the cross at the top right and continue from that step later.
+
+{% include feature-banner.html theme="practice" title="Practise the way that suits you" description="Play with falling notes or sheet music. Repeat a phrase or play the whole piece." %}
 
 ## Practise and listen
 
@@ -56,6 +60,8 @@ Here’s what you can do with PianoLes today.
 - **Tempo and countdown.** Play at 0.25× to 2.5× the original speed, with or without a countdown.
 - **Volume controls.** Adjust or mute your part and the backing track independently.
 
+{% include feature-banner.html theme="progress" title="See how your playing improves" description="Review your timing, improve your score and earn milestone badges." %}
+
 ## Feedback and progress
 
 - **Timing analysis.** When you pause or finish, see which notes were early, late, missed or extra.
@@ -70,6 +76,8 @@ Here’s what you can do with PianoLes today.
 - **Playing level.** In **Practice data**, see your level from **Beginner** to **Expert** and how it is estimated. **Expert** requires complete performances at the highest catalog level.
 - **Difficult transitions.** When PianoLes suggests a difficult transition, open two bars including the lead-in. Choose a practice speed, then replay the full piece at the tempo of your earlier attempts to compare your timing.
 - In practice data and personal records, piano lesson exercises show the lesson number before the title.
+
+{% include feature-banner.html theme="library" title="Choose music you want to play" description="Find pieces at your level or practise with your own music." %}
 
 ## Your music and practice data
 

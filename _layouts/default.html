@@ -17,5 +17,9 @@
         {{ content }}
       </article>
     </main>
+    {% if page.url contains '/features/' %}
+    {% include feature-screenshot-dialog.html %}
+    <script src="{{ '/assets/feature-screenshots.js' | relative_url }}" defer></script>
+    {% endif %}
   </body>
 </html>
