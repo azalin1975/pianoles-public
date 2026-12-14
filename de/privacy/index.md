@@ -25,6 +25,8 @@ Unter **Übungsdaten** im Menü kannst du Verlauf und Bestleistungen als JSON-Da
 
 Google verarbeitet Daten für Play-Funktionen wie Downloads und Updates. GitHub Pages hostet diese Seite. GitHub protokolliert die IP-Adressen von Besuchern aus Sicherheitsgründen. Für externe Seiten gelten deren eigene Datenschutzerklärungen. [Google-Datenschutzerklärung](https://policies.google.com/privacy?hl=de) · [Datenerhebung bei GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) · [GitHub-Datenschutzerklärung](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
+Diese Website verwendet Simple Analytics, um Seitenaufrufe zu zählen. Dabei werden keine Cookies verwendet und keine IP-Adressen gespeichert. Die Einstellung „Do Not Track“ wird respektiert. Das gilt nur für die öffentliche Website; die Android-App verwendet keine Webanalyse. [So erhebt Simple Analytics Daten](https://docs.simpleanalytics.com/data-collection)
+
 ## Kontakt per E-Mail
 
 Wenn du dem Herausgeber schreibst, verwendet er deine E-Mail-Adresse, Nachricht und etwaige Anhänge zur Beantwortung und erforderlichen Nachbearbeitung. Rechtsgrundlage ist das berechtigte Interesse an der Bearbeitung von Anfragen und Unterstützung oder, sofern einschlägig, eine gesetzliche Verpflichtung. Du kannst Fragen stellen, ohne Audiodateien oder Übungsdaten zu senden.

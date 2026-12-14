@@ -25,6 +25,8 @@ Under **Practice data** in the menu, you can export and reimport a JSON file wit
 
 Google processes data to provide Play features such as downloads and updates. GitHub Pages hosts this site and GitHub logs visitors’ IP addresses for security. External sites apply their own privacy policies. [Google Privacy Policy](https://policies.google.com/privacy) · [GitHub Pages data collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) · [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
+This website uses Simple Analytics to count which pages are viewed. It does not use cookies or store IP addresses, and it respects the Do Not Track setting. This applies only to the public website; the Android app does not use analytics. [How Simple Analytics collects data](https://docs.simpleanalytics.com/data-collection)
+
 ## Email contact
 
 If you email the publisher, he uses your address, message and any attachments to respond and follow up as needed. The legal basis is the legitimate interest in handling enquiries and providing support, or compliance with a legal obligation where applicable. You can ask a question without sending a practice file or audio.
