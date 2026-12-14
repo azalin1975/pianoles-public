@@ -21,5 +21,18 @@
     {% include feature-screenshot-dialog.html %}
     <script src="{{ '/assets/feature-screenshots.js' | relative_url }}" defer></script>
     {% endif %}
+    {% if jekyll.environment == 'production' %}
+    <footer class="container pb-4 text-center">
+      <a href="https://www.simpleanalytics.com?utm_source=azalin1975.github.io&amp;utm_content=badge"
+         referrerpolicy="origin">
+        <img src="https://simpleanalyticsbadges.com/azalin1975.github.io?background=edf3f4&amp;text=677779&amp;logo=ff4f64&amp;radius=3&amp;counter=false"
+             width="210" height="50" alt="Simple Analytics" loading="lazy"
+             referrerpolicy="no-referrer" crossorigin="anonymous">
+      </a>
+    </footer>
+    <script async
+            data-ignore-metrics="referrer,utm,country,session,timeonpage,scrolled,useragent,screensize,viewportsize,language,querykeys"
+            src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+    {% endif %}
   </body>
 </html>

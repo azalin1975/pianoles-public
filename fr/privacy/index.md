@@ -25,6 +25,8 @@ La rubrique **Données d’entraînement** du menu permet d’exporter et de ré
 
 Google traite des données pour les fonctions de Play, comme les téléchargements et les mises à jour. GitHub Pages héberge cette page et GitHub journalise l’adresse IP des visiteurs à des fins de sécurité. Les sites externes appliquent leur propre politique de confidentialité. [Politique de Google](https://policies.google.com/privacy?hl=fr) · [Collecte de données de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) · [Déclaration de confidentialité de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
+Ce site utilise Simple Analytics pour compter les consultations de ses pages. Cette mesure n’utilise pas de cookies, ne conserve pas les adresses IP et respecte le réglage « Ne pas me pister » (Do Not Track). Elle concerne uniquement le site public ; l’application Android n’utilise pas d’outil d’analyse d’audience. [Comment Simple Analytics collecte les données](https://docs.simpleanalytics.com/data-collection)
+
 ## Contact par e-mail
 
 Si tu écris à l’éditeur, il utilise ton adresse, ton message et les éventuelles pièces jointes pour répondre et assurer le suivi nécessaire. La base juridique est l’intérêt légitime à traiter les demandes et à fournir de l’assistance, ou une obligation légale lorsqu’elle s’applique. Tu peux poser une question sans envoyer de fichier de pratique ni d’audio.
