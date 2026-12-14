@@ -27,6 +27,23 @@ Esto es lo que ya puedes hacer con PianoLes.
 - **Detalles de insignias.** Pulsa una insignia conseguida para ver sus requisitos y la pieza si los datos de práctica permiten identificarla.
 - Cierra un paso de la lección con la cruz de arriba a la derecha y retómalo más tarde.
 
+### Cómo se organizan las lecciones
+
+PianoLes tiene su propia secuencia de lecciones, que puedes seguir a tu ritmo. Las diez primeras empiezan por la postura, la localización del do y una melodía corta con números de digitación. Después practicas un pulso regular, lees tus primeras notas en el pentagrama y avanzas hacia tocar con las dos manos. Las diez lecciones siguientes de **lectura musical** incluyen las claves de sol y de fa, las figuras y los silencios, los tipos de compás, las alteraciones, las ligaduras de prolongación, las repeticiones y las indicaciones expresivas.
+
+En la primera lección de lectura vuelves a tocar una melodía que ya conoces, esta vez a partir del pentagrama. Así puedes centrarte en leer. Tú mismo relacionas las primeras notas escritas con las teclas y luego las tocas en una melodía. En algunas pruebas, tras varios intentos, PianoLes te remite a un paso de la lección que te puede ayudar. En otros ejercicios puedes escuchar primero, practicar con una mano o con una frase corta y ajustar el tempo. En **Práctica guiada**, PianoLes espera a que pulses las teclas correctas. En **Tocar a tempo**, la música sigue y al final ves qué notas tocaste antes o después del momento indicado, cuáles omitiste y cuáles añadiste. Durante una lección puedes consultar los símbolos musicales en la guía sin conexión.
+
+### Estudios sobre la práctica
+
+- [Duke, Simmons y Cash (2009)](https://journals.sagepub.com/doi/10.1177/0022429408328851) observaron a estudiantes avanzados de piano. La precisión al practicar y la manera de corregir errores se relacionaron con la interpretación del día siguiente.
+- [Caramiaux et al. (2018)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0193580) estudiaron cómo unos principiantes aprendían una secuencia corta de piano a distintos tempos. La forma de variar el tempo influyó en el aprendizaje de los movimientos; el efecto sobre la precisión rítmica fue pequeño en este experimento.
+
+Estos estudios dan contexto a la decisión de practicar por separado qué notas tocar y cuándo hacerlo. No evaluaron PianoLes ni el orden de sus lecciones.
+
+### Teoría y lecturas complementarias
+
+Las lecciones abordan la notación musical occidental habitual. No quedó registrada una lista de los sitios web, libros o métodos externos de piano que se utilizaron para las primeras versiones. [Open Music Theory: Fundamentals](https://viva.pressbooks.pub/openmusictheory/part/fundamentals/) es una lectura complementaria en inglés sobre altura, ritmo, métrica e indicaciones expresivas. No es una fuente documentada de las lecciones. Para saber quién creó una pieza, qué edición se usó, cuál es su licencia o cómo se adaptó, consulta [Fuentes musicales](../music-sources/).
+
 {% include feature-banner.html theme="practice" title="Practica a tu manera" description="Toca con notas que caen o con la partitura. Repite una frase o toca la pieza entera." %}
 
 ## Practicar y escuchar

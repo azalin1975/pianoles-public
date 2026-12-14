@@ -27,6 +27,23 @@ Dit kun je nu met PianoLes doen.
 - **Badge-uitleg.** Tik op een behaalde badge voor de voorwaarden en het nummer als de oefengegevens dat eenduidig aantonen.
 - Sluit een lesstap met het kruisje rechtsboven en ga later verder waar je was.
 
+### Hoe de lessen zijn opgebouwd
+
+PianoLes heeft een eigen lesvolgorde die je op je tempo kunt doorlopen. In de eerste tien lessen begin je met je houding, het vinden van de C en een korte melodie met vingercijfers. Daarna oefen je een gelijkmatige tel, lees je je eerste noten op de notenbalk en werk je toe naar spelen met twee handen. In de tien vervolglessen **Muziek lezen** oefen je onder meer met de viool- en bassleutel, noot- en rustwaarden, maatsoorten, voortekens, overbindingen, herhalingen en speelaanwijzingen.
+
+Bij de eerste notenleesles speel je een melodie die je al kent opnieuw, dit keer vanaf de notenbalk. Zo kun je je aandacht richten op het lezen. Je koppelt de eerste geschreven noten aan de toetsen door ze zelf aan te wijzen en speelt ze daarna in een melodie. Bij sommige eindproeven geeft PianoLes na herhaalde pogingen een hint die verwijst naar een eerdere lesstap. Bij andere oefeningen kun je eerst luisteren, één hand of een korte frase oefenen en het tempo aanpassen. In **Gewoon oefenen** wacht de app op de juiste toetsen. In **Doorspelen op tempo** loopt de muziek door en krijg je achteraf feedback over timing en gemiste of extra noten. Tijdens een les kun je muziektekens opzoeken in de offline naslagkaart.
+
+### Onderzoek achter de oefenkeuzes
+
+- [Duke, Simmons en Cash (2009)](https://journals.sagepub.com/doi/10.1177/0022429408328851) observeerden gevorderde pianostudenten. Hoe nauwkeurig zij tijdens het oefenen speelden en met fouten omgingen, hing samen met hun uitvoering de volgende dag.
+- [Caramiaux e.a. (2018)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0193580) onderzochten hoe beginners een korte pianoreeks op verschillende tempi leerden. De manier waarop het tempo werd gevarieerd had invloed op het aanleren van bewegingen; het effect op timing was in dit experiment klein.
+
+Deze studies geven achtergrond bij het apart oefenen van de juiste aanslagen en hun timing. Ze hebben PianoLes en de lesvolgorde niet getest.
+
+### Theorie en verder lezen
+
+De lessen behandelen gangbare westerse muzieknotatie. Voor de oorspronkelijke lesversies is geen lijst van gebruikte websites, lesboeken of externe pianomethodes vastgelegd. [Open Music Theory: Fundamentals](https://viva.pressbooks.pub/openmusictheory/part/fundamentals/) is een Engelstalige aanrader om meer te lezen over toonhoogte, ritme, maat en speelaanwijzingen. Het is geen gedocumenteerde bron van de lessen. Zoek je de maker, broneditie, licentie of bewerking van een muziekstuk? Die staan bij [Muziekbronnen](../music-sources/).
+
 {% include feature-banner.html theme="practice" title="Oefen zoals het bij jou past" description="Speel met vallende noten of bladmuziek. Herhaal een frase of speel het hele stuk." %}
 
 ## Oefenen en luisteren

@@ -27,6 +27,23 @@ Here’s what you can do with PianoLes today.
 - **Badge details.** Select an earned badge to see what it recognizes and the piece when practice evidence identifies it.
 - Close a lesson step using the cross at the top right and continue from that step later.
 
+### How the lessons are structured
+
+PianoLes has its own lesson sequence, which you can follow at your own pace. The first ten lessons start with posture, finding C, and playing a short melody with finger numbers. Then you practise keeping a steady beat, read your first notes on the staff, and work towards playing with both hands. The ten follow-up **Music reading** lessons cover treble and bass clefs, note and rest values, time signatures, accidentals, ties, repeats, and expression markings.
+
+In the first note-reading lesson, you play a melody you already know, this time from the staff. That leaves you free to concentrate on reading. You match your first written notes to the keys yourself, then play them in a melody. In some assessments, PianoLes points you back to a useful lesson step after repeated attempts. In other exercises, you can listen first, practise one hand or a short phrase, and adjust the tempo. In **Guided practice**, PianoLes waits for the correct keys. In **Play at tempo**, the music keeps going and you get feedback afterwards on timing and on missed or extra notes. You can look up musical symbols in the offline reference during a lesson.
+
+### Research behind the practice design
+
+- [Duke, Simmons and Cash (2009)](https://journals.sagepub.com/doi/10.1177/0022429408328851) observed advanced piano students. How accurately they played and how they dealt with errors during practice were associated with their performance the next day.
+- [Caramiaux et al. (2018)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0193580) investigated how beginners learnt a short piano sequence at different tempos. How the tempo varied affected movement learning; the effect on timing was small in this experiment.
+
+These studies give context for practising correct notes and timing separately. They did not test PianoLes or its lesson sequence.
+
+### Theory and further reading
+
+The lessons cover standard Western music notation. No list of websites, textbooks, or external piano methods was recorded for the original lessons. The English-language [Open Music Theory: Fundamentals](https://viva.pressbooks.pub/openmusictheory/part/fundamentals/) is recommended further reading on pitch, rhythm, metre, and expression markings. It is not a documented source for the lessons. For each piece’s creator, source edition, licence, and adaptations, see [Music sources](../music-sources/).
+
 {% include feature-banner.html theme="practice" title="Practise the way that suits you" description="Play with falling notes or sheet music. Repeat a phrase or play the whole piece." %}
 
 ## Practise and listen

@@ -27,6 +27,23 @@ Das kannst du jetzt mit PianoLes tun.
 - **Abzeichendetails.** Wähle ein verdientes Abzeichen für seine Voraussetzungen und das Stück, wenn es sich eindeutig ermitteln lässt.
 - Schließe einen Lektionsschritt mit dem Kreuz oben rechts und setze ihn später fort.
 
+### So sind die Lektionen aufgebaut
+
+PianoLes hat eine eigene Lektionenfolge, die du in deinem Tempo durchgehen kannst. In den ersten zehn Lektionen beginnst du mit der Sitzhaltung, findest das C und spielst eine kurze Melodie mit Fingersatznummern. Danach übst du einen gleichmäßigen Puls, liest deine ersten Noten im Notensystem und arbeitest darauf hin, mit beiden Händen zu spielen. In den zehn weiterführenden Lektionen zum **Notenlesen** geht es unter anderem um Violin- und Bassschlüssel, Noten- und Pausenwerte, Taktarten, Versetzungszeichen, Haltebögen, Wiederholungen und Vortragszeichen.
+
+In der ersten Notenleselektion spielst du eine Melodie, die du schon kennst, diesmal nach Noten. So kannst du dich ganz aufs Lesen konzentrieren. Du ordnest die ersten geschriebenen Noten selbst den Tasten zu und spielst sie danach in einer Melodie. Bei manchen Abschlusstests verweist PianoLes nach wiederholten Versuchen auf einen passenden Lektionsschritt. Bei anderen Übungen kannst du zuerst zuhören, mit einer Hand oder in kurzen Phrasen üben und das Tempo anpassen. Beim **Geführten Üben** wartet die App auf die richtigen Tasten. Beim **Spielen im Tempo** läuft die Musik weiter; anschließend bekommst du Rückmeldung zum Timing und zu ausgelassenen oder zusätzlichen Tönen. Während einer Lektion kannst du Musikzeichen im Offline-Nachschlagewerk nachsehen.
+
+### Forschung zum Üben
+
+- [Duke, Simmons und Cash (2009)](https://journals.sagepub.com/doi/10.1177/0022429408328851) beobachteten fortgeschrittene Klavierstudierende. Wie genau sie beim Üben spielten und wie sie mit Fehlern umgingen, hing mit ihrer Leistung am nächsten Tag zusammen.
+- [Caramiaux et al. (2018)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0193580) untersuchten, wie Anfänger eine kurze Tonfolge in verschiedenen Tempi lernten. Die Art der Tempovariation beeinflusste das Erlernen der Bewegungen; der Effekt auf das Timing war in diesem Experiment gering.
+
+Die Studien geben Hintergrund dazu, warum richtige Töne und Timing getrennt geübt werden können. Weder PianoLes noch die Lektionenfolge wurden darin getestet.
+
+### Theorie und weiterführende Lektüre
+
+Die Lektionen behandeln die übliche westliche Notenschrift. Für die ursprünglichen Lektionen wurde keine Liste verwendeter Websites, Lehrbücher oder externer Klavierschulen festgehalten. [Open Music Theory: Fundamentals](https://viva.pressbooks.pub/openmusictheory/part/fundamentals/) bietet auf Englisch eine Vertiefung zu Tonhöhe, Rhythmus, Metrum und Vortragszeichen. Es ist keine dokumentierte Quelle der Lektionen. Angaben zu Urheber, Quellausgabe, Lizenz und Bearbeitungen einzelner Stücke findest du unter [Musikquellen](../music-sources/).
+
 {% include feature-banner.html theme="practice" title="Übe so, wie es zu dir passt" description="Spiele mit fallenden Noten oder vom Blatt, eine Phrase oder das ganze Stück." %}
 
 ## Üben und anhören
