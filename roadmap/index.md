@@ -36,21 +36,16 @@ De volgorde kan veranderen.
 ### Android-onderhoud
 
 - Controleer het gedrag op de oudste ondersteunde en een recente Android-versie.
+- Een nieuwe installatie via Google Play testen en controleren of gebruikers van de losse APK kunnen overstappen met behoud van hun oefengegevens.
+- Bij updates de Google Play-eisen, privacyverklaringen, muziekrechten en bronvermeldingen controleren.
 
 ### Platformuitbreiding
 
 - Maak een versie van PianoLes voor iPhone en iPad (iOS en iPadOS).
 
-### Eerste Google Play-release
-
-- De actuele Play-eisen controleren en een schone installatie testen op Android 16 en de oudste ondersteunde versie.
-- Play App Signing en de uploadsleutel in Play Console verifiëren en de overstap voor bestaande APK-gebruikers regelen.
-- De link naar het privacybeleid in de winkelvermelding invullen of controleren en de winkelverklaringen afronden.
-- De muziekrechten voor de distributielanden en de credits in de release controleren.
-- Het ontwikkelaarsaccount, de winkelvermelding en de productietoegang afronden en kiezen waar en hoe de app wordt aangeboden.
-
 ## Gerealiseerd
 
+- PianoLes 0.27.2 is uitgebracht op Google Play.
 - Tien vervolglessen Muziek lezen, een offline naslagkaart en details bij behaalde badges.
 - Uitleg over Muziektekens in de rondleiding en tijdens de eerste notenleesles, met een eenmalige melding over de vervolglessen.
 - De naslagkaart Muziektekens is tijdens lesoefeningen beschikbaar via het menu en het muzieknooticoon naast de lesuitleg.

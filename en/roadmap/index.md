@@ -36,21 +36,16 @@ Priorities may change.
 ### Android maintenance
 
 - Check behaviour on the oldest supported Android version and on a recent version.
+- Test a fresh installation from Google Play and check whether users of the standalone APK can switch without losing their practice data.
+- Review Google Play requirements, privacy disclosures, music rights and credits with each update.
 
 ### Platform expansion
 
 - Create a version of PianoLes for iPhone and iPad (iOS and iPadOS).
 
-### First Google Play release
-
-- Check current Play requirements and test a clean installation on Android 16 and the oldest supported version.
-- Verify the upload key and Play App Signing in Play Console and plan the transition for existing APK users.
-- Add or verify the privacy policy link in the store listing and finalise the store disclosures.
-- Check music rights in the distribution countries and audit the release credits.
-- Finalise the developer account, store listing and production access, and decide where and how to distribute the app.
-
 ## Completed
 
+- PianoLes 0.27.2 is available on Google Play.
 - Ten further music-reading lessons, an offline notation reference and details for earned badges.
 - Notation reference guidance in the tour and first note-reading lesson, with a one-time notice about the follow-up lessons.
 - The notation reference is available during lesson exercises from the menu and the music note icon beside lesson help.

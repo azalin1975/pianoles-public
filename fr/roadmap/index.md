@@ -36,21 +36,16 @@ L’ordre des priorités peut évoluer.
 ### Maintenance Android
 
 - Vérifier le comportement sur la version minimale prise en charge et sur une version récente d’Android.
+- Tester une nouvelle installation depuis Google Play et vérifier que les utilisateurs de l’APK autonome peuvent passer à la version Google Play sans perdre leurs données d’entraînement.
+- À chaque mise à jour, vérifier les exigences de Google Play, les déclarations de confidentialité, les droits musicaux et les crédits.
 
 ### Nouvelles plateformes
 
 - Créer une version de PianoLes pour iPhone et iPad (iOS et iPadOS).
 
-### Première publication sur Google Play
-
-- Vérifier les exigences actuelles de Google Play et tester une installation neuve sur Android 16 et sur la version minimale prise en charge.
-- Vérifier la clé d’importation et Play App Signing dans la Play Console et préparer la transition pour les personnes qui utilisent l’APK.
-- Ajouter ou vérifier le lien vers la politique de confidentialité dans la fiche Play Store et finaliser les déclarations.
-- Vérifier les droits musicaux dans les pays de distribution et les crédits de la version publiée.
-- Finaliser le compte développeur, la fiche Play Store et l’accès à la production, puis choisir où et comment diffuser l’application.
-
 ## Réalisé
 
+- PianoLes 0.27.2 est disponible sur Google Play.
 - Dix leçons supplémentaires de lecture, un mémo hors ligne et des détails pour les badges obtenus.
 - Présentation du mémo dans la visite guidée et la première leçon de lecture, avec une annonce unique des nouvelles leçons.
 - Le mémo de notation est disponible pendant les exercices depuis le menu et l’icône de note de musique à côté des explications.

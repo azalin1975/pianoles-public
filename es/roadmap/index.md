@@ -36,21 +36,16 @@ El orden puede cambiar.
 ### Mantenimiento de Android
 
 - Comprobar el funcionamiento en la versión más antigua compatible y en una versión reciente de Android.
+- Probar una instalación limpia desde Google Play y comprobar si quienes instalaron el APK por separado pueden cambiar de versión sin perder sus datos de práctica.
+- Revisar los requisitos de Google Play, las declaraciones de privacidad, los derechos musicales y los créditos en cada actualización.
 
 ### Nuevas plataformas
 
 - Crear una versión de PianoLes para iPhone y iPad (iOS y iPadOS).
 
-### Primera publicación en Google Play
-
-- Comprobar los requisitos actuales de Google Play y probar una instalación limpia en Android 16 y en la versión más antigua compatible.
-- Verificar la clave de subida y Play App Signing en Play Console y preparar la transición para quienes ya usan el APK.
-- Añadir o verificar el enlace de la política de privacidad en la ficha de Play Store y finalizar las declaraciones.
-- Comprobar los derechos musicales en los países de distribución y los créditos de la versión publicada.
-- Finalizar la cuenta de desarrollador, la ficha de Play Store y el acceso a producción, y decidir dónde y cómo se distribuirá la aplicación.
-
 ## Realizado
 
+- PianoLes 0.27.2 está disponible en Google Play.
 - Diez lecciones más de lectura musical, una referencia sin conexión y detalles de las insignias conseguidas.
 - Presentación de la referencia en el recorrido y la primera lección de lectura, con un aviso único sobre las lecciones adicionales.
 - La referencia de signos musicales está disponible durante los ejercicios desde el menú y el icono de nota musical junto a la explicación.
