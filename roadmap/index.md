@@ -36,7 +36,7 @@ De volgorde kan veranderen.
 ### Android-onderhoud
 
 - Controleer het gedrag op de oudste ondersteunde en een recente Android-versie.
-- Een nieuwe installatie via Google Play testen en controleren of gebruikers van de losse APK kunnen overstappen met behoud van hun oefengegevens.
+- Een nieuwe installatie via Google Play testen.
 - Bij updates de Google Play-eisen, privacyverklaringen, muziekrechten en bronvermeldingen controleren.
 
 ### Platformuitbreiding
@@ -46,6 +46,7 @@ De volgorde kan veranderen.
 ## Gerealiseerd
 
 - PianoLes 0.27.2 is uitgebracht op Google Play.
+- Overstappen van de losse APK naar Google Play? Maak via **Oefengegevens → Exporteren** een back-up en controleer of het JSON-bestand buiten de app is opgeslagen. Verwijder dan pas PianoLes en installeer de app via Google Play. Selecteer de back-up via **Oefengegevens → Importbestand kiezen** en tik op **Importeren**.
 - Tien vervolglessen Muziek lezen, een offline naslagkaart en details bij behaalde badges.
 - Uitleg over Muziektekens in de rondleiding en tijdens de eerste notenleesles, met een eenmalige melding over de vervolglessen.
 - De naslagkaart Muziektekens is tijdens lesoefeningen beschikbaar via het menu en het muzieknooticoon naast de lesuitleg.

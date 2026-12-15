@@ -36,7 +36,7 @@ El orden puede cambiar.
 ### Mantenimiento de Android
 
 - Comprobar el funcionamiento en la versión más antigua compatible y en una versión reciente de Android.
-- Probar una instalación limpia desde Google Play y comprobar si quienes instalaron el APK por separado pueden cambiar de versión sin perder sus datos de práctica.
+- Probar una instalación limpia desde Google Play.
 - Revisar los requisitos de Google Play, las declaraciones de privacidad, los derechos musicales y los créditos en cada actualización.
 
 ### Nuevas plataformas
@@ -46,6 +46,7 @@ El orden puede cambiar.
 ## Realizado
 
 - PianoLes 0.27.2 está disponible en Google Play.
+- ¿Quieres pasar del APK instalado por separado a la versión de Google Play? Crea una copia de seguridad en **Datos de práctica → Exportar** y comprueba que el archivo JSON se haya guardado fuera de la aplicación. Solo entonces desinstala PianoLes e instala la aplicación desde Google Play. Selecciona la copia en **Datos de práctica → Elegir un archivo para importar** y pulsa **Importar**.
 - Diez lecciones más de lectura musical, una referencia sin conexión y detalles de las insignias conseguidas.
 - Presentación de la referencia en el recorrido y la primera lección de lectura, con un aviso único sobre las lecciones adicionales.
 - La referencia de signos musicales está disponible durante los ejercicios desde el menú y el icono de nota musical junto a la explicación.

@@ -36,7 +36,7 @@ Priorities may change.
 ### Android maintenance
 
 - Check behaviour on the oldest supported Android version and on a recent version.
-- Test a fresh installation from Google Play and check whether users of the standalone APK can switch without losing their practice data.
+- Test a fresh installation from Google Play.
 - Review Google Play requirements, privacy disclosures, music rights and credits with each update.
 
 ### Platform expansion
@@ -46,6 +46,7 @@ Priorities may change.
 ## Completed
 
 - PianoLes 0.27.2 is available on Google Play.
+- Switching from the standalone APK to Google Play? Use **Practice data → Export** and check that the JSON backup is saved outside the app. Only then uninstall PianoLes and install it from Google Play. Select the backup under **Practice data → Choose a file to import** and tap **Import**.
 - Ten further music-reading lessons, an offline notation reference and details for earned badges.
 - Notation reference guidance in the tour and first note-reading lesson, with a one-time notice about the follow-up lessons.
 - The notation reference is available during lesson exercises from the menu and the music note icon beside lesson help.
