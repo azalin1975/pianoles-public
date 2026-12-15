@@ -9,6 +9,7 @@ Todas las versiones documentadas en el historial del proyecto, incluidas las ver
 
 | Versión | Cambios completados |
 | --- | --- |
+| 0.27.1 | El metrónomo y el pulso visual se mantienen mejor sincronizados con la música. El metrónomo ya no se adelanta poco a poco en *Estrellita, ¿dónde estás?*, *Himno a la alegría* y *Fray Santiago*. En la práctica guiada, el pulso espera a que toques. |
 | 0.27.0 | Diez lecciones adicionales de lectura musical y tres insignias nuevas. La vista general tiene dos bloques y seis secciones. Abre **Signos musicales** desde el menú o con la nota musical durante una lección. Cierra un paso y retómalo más tarde. Los datos de práctica muestran el número de lección y los detalles de las insignias indican los criterios y, cuando se puede, la pieza. |
 | 0.26.4 | Las lecciones para principiantes avanzan de las notas descendentes a la lectura de notas y silencios. Tras tres intentos terminados sin superar una prueba, se ofrece un consejo con la opción de repetir o repasar un paso. Los botones de lección muestran la mejor medalla por ejercicio. Las insignias aparecen al conseguirlas. Récords y medallas muestra puntuaciones del 50 % o superiores. |
 | 0.26.3 | Las pruebas de las lecciones 8 y 10 explican mejor cómo tocar y qué hace falta para aprobar. En la lectura a primera vista se iluminan las notas y se ven los nombres de las teclas. |

@@ -9,6 +9,7 @@ Alle in der Projektgeschichte dokumentierten Versionen, einschließlich Test- un
 
 | Version | Abgeschlossene Änderungen |
 | --- | --- |
+| 0.27.1 | Das Metronom und die visuelle Taktanzeige bleiben zuverlässiger im Takt mit der Musik. Bei *Morgen kommt der Weihnachtsmann*, *Ode an die Freude* und *Bruder Jakob* eilt das Metronom nicht mehr allmählich voraus. Beim geführten Üben wartet der Takt auf deinen Anschlag. |
 | 0.27.0 | Zehn weitere Lektionen zum Notenlesen und drei neue Abzeichen. Die Lektionsübersicht hat zwei Blöcke und sechs Abschnitte. Öffne **Musikzeichen** im Menü oder während einer Lektion über das Notensymbol. Schließe einen Schritt und setze ihn später fort. Übungsdaten zeigen Lektionsnummern. Abzeichendetails nennen die Kriterien und nach Möglichkeit das Stück. |
 | 0.26.4 | Die Einstiegslektionen führen von fallenden Noten zum Lesen von Noten und Pausen. Nach drei erfolglos abgeschlossenen Prüfungsversuchen gibt es einen gezielten Tipp mit Wiederholung oder passendem Lektionsschritt. Die Lektionsschaltflächen zeigen die beste Medaille je Übung. Abzeichen erscheinen nach dem Freischalten. Rekorde und Medaillen zeigt Ergebnisse ab 50 %. |
 | 0.26.3 | Die Prüfungen in Lektion 8 und 10 erklären deutlicher, was zu spielen ist und wie man besteht. Beim Spielen vom Blatt leuchten die Noten auf und die Tastennamen sind sichtbar. |

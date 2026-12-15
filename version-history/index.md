@@ -9,6 +9,7 @@ Overzicht van alle versies die in de projectgeschiedenis zijn vastgelegd, inclus
 
 | Versie | Afgeronde wijzigingen |
 | --- | --- |
+| 0.27.1 | De metronoom en de visuele maatpuls blijven beter in de maat met de muziek. In *Altijd is Kortjakje ziek*, *Ode aan de vreugde* en *Vader Jacob* loopt de metronoom niet meer geleidelijk voor. Bij gewoon oefenen wacht de tel op je aanslag. |
 | 0.27.0 | Tien vervolglessen **Muziek lezen** en drie nieuwe badges. Het lesoverzicht heeft twee blokken en zes secties. Open de naslagkaart **Muziektekens** vanuit het menu of via de muzieknoot tijdens een les. Sluit een lesstap met het kruisje en hervat hem later. In Oefengegevens krijgen lesoefeningen hun lesnummer en verdiende badges tonen hun voorwaarden en zo mogelijk het bijbehorende nummer. |
 | 0.26.4 | De beginnerslessen bouwen op van vallende noten naar het lezen van noten en rusten. Na drie mislukte afgeronde eindpogingen volgt een gerichte hint met een herkansing of lesstap. Lesknoppen tonen de hoogste medaille per oefening. Badges verschijnen zodra ze zijn behaald. Records en medailles toont alleen scores vanaf 50%. |
 | 0.26.3 | De proeven in les 8 en 10 leggen duidelijker uit hoe je speelt en wanneer je slaagt. Bij van blad spelen lichten de noten op en zijn de toetsnamen zichtbaar. |
