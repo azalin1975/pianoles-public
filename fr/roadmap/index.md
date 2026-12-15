@@ -36,7 +36,7 @@ L’ordre des priorités peut évoluer.
 ### Maintenance Android
 
 - Vérifier le comportement sur la version minimale prise en charge et sur une version récente d’Android.
-- Tester une nouvelle installation depuis Google Play et vérifier que les utilisateurs de l’APK autonome peuvent passer à la version Google Play sans perdre leurs données d’entraînement.
+- Tester une nouvelle installation depuis Google Play.
 - À chaque mise à jour, vérifier les exigences de Google Play, les déclarations de confidentialité, les droits musicaux et les crédits.
 
 ### Nouvelles plateformes
@@ -46,6 +46,7 @@ L’ordre des priorités peut évoluer.
 ## Réalisé
 
 - PianoLes 0.27.2 est disponible sur Google Play.
+- Vous passez de l’APK installé séparément à la version Google Play ? Créez une sauvegarde via **Données d’entraînement → Exporter** et vérifiez que le fichier JSON est enregistré en dehors de l’application. Désinstallez ensuite PianoLes et réinstallez l’application depuis Google Play. Sélectionnez la sauvegarde via **Données d’entraînement → Choisir un fichier à importer** et appuyez sur **Importer**.
 - Dix leçons supplémentaires de lecture, un mémo hors ligne et des détails pour les badges obtenus.
 - Présentation du mémo dans la visite guidée et la première leçon de lecture, avec une annonce unique des nouvelles leçons.
 - Le mémo de notation est disponible pendant les exercices depuis le menu et l’icône de note de musique à côté des explications.

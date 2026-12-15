@@ -36,7 +36,7 @@ Die Reihenfolge kann sich ändern.
 ### Android-Wartung
 
 - Das Verhalten auf der ältesten unterstützten und einer aktuellen Android-Version prüfen.
-- Eine Neuinstallation über Google Play testen und prüfen, ob beim Wechsel von der separat installierten APK die Übungsdaten erhalten bleiben.
+- Eine Neuinstallation über Google Play testen.
 - Bei Updates die Google Play-Anforderungen, Datenschutzangaben, Musikrechte und Quellenangaben prüfen.
 
 ### Weitere Plattformen
@@ -46,6 +46,7 @@ Die Reihenfolge kann sich ändern.
 ## Umgesetzt
 
 - PianoLes 0.27.2 ist bei Google Play verfügbar.
+- Du möchtest von der separat installierten APK zu Google Play wechseln? Erstelle über **Übungsdaten → Exportieren** eine Sicherung und prüfe, ob die JSON-Datei außerhalb der App gespeichert ist. Deinstalliere PianoLes erst dann und installiere die App über Google Play. Wähle die Sicherung unter **Übungsdaten → Datei zum Importieren auswählen** aus und tippe auf **Importieren**.
 - Zehn weitere Lektionen zum Notenlesen, eine Offline-Übersicht und Details zu verdienten Abzeichen.
 - Hinweise auf Musikzeichen in der Einführung und ersten Leselektion sowie eine einmalige Meldung über die weiteren Lektionen.
 - Die Übersicht Musikzeichen ist während Übungen über das Menü und das Notensymbol neben der Lektionserklärung verfügbar.
