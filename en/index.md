@@ -4,12 +4,6 @@ lang: en
 description: Practise piano independently with sheet music or falling notes. Learn about the Android app, its music sources and its privacy policy.
 ---
 
-{% include page-heading.html title="PianoLes" %}
-
-{% include tester-recruitment.html %}
-
-![PianoLes: practise at your own pace with falling notes above a piano keyboard.](../assets/pianoles-feature-en.webp)
-
 PianoLes is an Android app for independent piano practice. It helps beginners and experienced players find notes, repeat passages and play more accurately in time. Practise on an acoustic or digital piano using the microphone, or play the on-screen keys.
 
 ## How to practise

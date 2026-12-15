@@ -1,9 +1,9 @@
 ---
-title: "Versie geschiedenis | PianoLes"
+title: "Versiegeschiedenis | PianoLes"
 lang: nl
 ---
 
-{% include page-heading.html title="Versie geschiedenis" section="version-history" %}
+{% include page-heading.html title="Versiegeschiedenis" section="version-history" %}
 
 Overzicht van alle versies die in de projectgeschiedenis zijn vastgelegd, inclusief test- en voorbereidingsversies. Bekijk de [beschikbare functies](../features/).
 

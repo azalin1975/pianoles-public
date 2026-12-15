@@ -120,8 +120,8 @@ body:has(.feature-screenshot-dialog[open]) { overflow: hidden; }
   margin-block: 2rem;
   overflow: hidden;
   border: 1px solid var(--piano-border);
-  border-radius: 1rem;
-  background: #f5eefb;
+  border-radius: 1.5rem;
+  background: var(--piano-lilac);
 }
 
 .feature-banner-copy {
@@ -135,7 +135,8 @@ body:has(.feature-screenshot-dialog[open]) { overflow: hidden; }
   margin-bottom: .5rem;
   color: #442567;
   font-size: clamp(1.3rem, 2.8vw, 2rem);
-  font-weight: 750;
+  font-family: var(--serif);
+  font-weight: 400;
   line-height: 1.12;
   letter-spacing: -.025em;
 }

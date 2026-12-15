@@ -4,12 +4,6 @@ lang: es
 description: Practica piano por tu cuenta con partituras o notas que caen. Conoce la aplicación para Android, sus fuentes musicales y su política de privacidad.
 ---
 
-{% include page-heading.html title="PianoLes" %}
-
-{% include tester-recruitment.html %}
-
-![PianoLes: practica a tu ritmo con notas que caen sobre el teclado.](../assets/pianoles-feature-es.webp)
-
 PianoLes es una aplicación para Android que te ayuda a practicar piano por tu cuenta. Sirve tanto a principiantes como a pianistas con experiencia para encontrar notas, repetir pasajes y tocar con mayor precisión rítmica. Puedes usar el micrófono con un piano acústico o digital, o tocar con las teclas en pantalla.
 
 ## Cómo practicar

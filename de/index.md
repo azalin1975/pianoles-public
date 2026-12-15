@@ -4,12 +4,6 @@ lang: de
 description: Übe selbstständig Klavier mit Noten oder fallenden Notenbalken. Informationen zur Android-App, zu Musikquellen und zum Datenschutz.
 ---
 
-{% include page-heading.html title="PianoLes" %}
-
-{% include tester-recruitment.html %}
-
-![PianoLes: Übe in deinem eigenen Tempo mit fallenden Noten über einer Klaviatur.](../assets/pianoles-feature-de.webp)
-
 PianoLes ist eine Android-App zum selbstständigen Klavierüben. Sie hilft Einsteigern und Fortgeschrittenen, Noten zu finden, Passagen zu wiederholen und genauer im Takt zu spielen. Übe am akustischen oder digitalen Klavier mit dem Mikrofon oder direkt über die Bildschirmtasten.
 
 ## So übst du

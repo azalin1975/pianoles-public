@@ -1,0 +1,67 @@
+{% assign photos = "practice,library,progress" | split: "," %}
+{% assign files = "01-vallende-noten.png,02-bladmuziek.png,05-pianolessen.webp,03-muziekbibliotheek.png,04-timinganalyse.png" | split: "," %}
+{% assign folder = "/assets/feature-screenshots/" %}
+{% unless locale == "nl" %}
+  {% assign folder = folder | append: locale | append: "/" %}
+  {% assign files = files | join: "," | replace: ".png", ".webp" | split: "," %}
+{% endunless %}
+<section class="hero">
+  <div>
+    <div class="eyebrow">{{ copy.platform }}</div>
+    <h1>{{ copy.title }}<br><em>{{ copy.emphasis }}</em></h1>
+    <p>{{ copy.intro }}</p>
+    <div class="actions">
+      <a class="action" href="#demo">{{ copy.explore }} <span aria-hidden="true">↓</span></a>
+      <a href="#test">{{ copy.join }} →</a>
+    </div>
+    <ul class="facts">
+      <li><b>20</b> {{ copy.lessons }}</li>
+      <li><b>83</b> {{ copy.pieces }}</li>
+      <li>{{ copy.offline }}</li>
+    </ul>
+  </div>
+  <div class="hero-photo">
+    <img src="{{ '/assets/feature-banners/lessons.webp' | relative_url }}" alt="" fetchpriority="high">
+    <img class="phone" src="{{ folder | append: files[0] | relative_url }}" alt="{{ copy.screens[0].title }}">
+  </div>
+</section>
+<section class="topics">
+  <div class="topic-heading">
+    <h2>{{ copy.question }}</h2>
+    <a href="{{ root | append: 'features/' | relative_url }}">{{ copy.all }} →</a>
+  </div>
+  <div class="topics-grid">
+    {% for card in copy.cards %}
+      <div>
+        <img src="{{ '/assets/feature-banners/' | append: photos[forloop.index0] | append: '.webp' | relative_url }}" alt="">
+        <h3>{{ card.title }}</h3>
+        <p>{{ card.body }}</p>
+        <a href="#demo" data-screen="{{ forloop.index0 | plus: 2 }}">{{ card.link }} →</a>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+<section class="demo" id="demo" tabindex="-1">
+  <div>
+    <div class="eyebrow">{{ copy.preview }}</div>
+    <h2>{{ copy.play }}</h2>
+    <p>{{ copy.input }}</p>
+    <div class="choices">
+      {% for screen in copy.screens %}
+        <button type="button" data-screen="{{ forloop.index0 }}" aria-pressed="{{ forloop.first }}">{{ screen.title }}</button>
+      {% endfor %}
+    </div>
+    <div aria-live="polite">
+      {% for screen in copy.screens %}
+        <p class="hint" {% unless forloop.first %}hidden{% endunless %}>{{ screen.body }}</p>
+      {% endfor %}
+    </div>
+  </div>
+  <div class="screens">
+    {% for screen in copy.screens %}
+      <img class="phone" src="{{ folder | append: files[forloop.index0] | relative_url }}"
+           loading="lazy" alt="{{ screen.title }}" {% unless forloop.first %}hidden{% endunless %}>
+    {% endfor %}
+  </div>
+</section>
+{% include tester-recruitment.html %}
