@@ -1,0 +1,14 @@
+{%- assign updated = site.data.page_updates[page.path] -%}
+{%- if updated -%}
+  {%- assign language = page.lang | default: site.lang | split: "-" | first -%}
+  {%- case language -%}
+    {%- when "en" -%}{%- assign label = "Last updated" -%}
+    {%- when "de" -%}{%- assign label = "Zuletzt geändert" -%}
+    {%- when "fr" -%}{%- assign label = "Dernière modification" -%}
+    {%- when "es" -%}{%- assign label = "Última modificación" -%}
+    {%- else -%}{%- assign label = "Laatst gewijzigd" -%}
+  {%- endcase -%}
+  <footer class="page-updated">
+    {{ label }} <time datetime="{{ updated }}">{{ updated | date: "%d-%m-%Y %H:%M:%S" }}</time>
+  </footer>
+{%- endif -%}

@@ -177,3 +177,14 @@ a:focus-visible { outline: 3px solid #8761c8; outline-offset: 3px; border-radius
   width: clamp(6.5rem, 26vw, 8rem);
   height: auto;
 }
+
+.page-updated {
+  clear: both;
+  margin-top: 2rem;
+  padding-top: .75rem;
+  border-top: 1px solid var(--piano-border);
+  color: #62566f;
+  font-size: .875rem;
+  text-align: end;
+}
+.page-updated time { white-space: nowrap; font-variant-numeric: tabular-nums; }
