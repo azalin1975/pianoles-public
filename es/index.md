@@ -4,7 +4,8 @@ lang: es
 description: Practica piano por tu cuenta con partituras o notas que caen. Conoce la aplicación para Android, sus fuentes musicales y su política de privacidad.
 ---
 
-PianoLes es una aplicación para Android que te ayuda a practicar piano por tu cuenta. Sirve tanto a principiantes como a pianistas con experiencia para encontrar notas, repetir pasajes y tocar con mayor precisión rítmica. Puedes usar el micrófono con un piano acústico o digital, o tocar con las teclas en pantalla.
+<section class="practice-method" markdown="1">
+<img class="phone" src="{{ '/assets/feature-screenshots/es/06-eerste-melodie.webp' | relative_url }}" alt="" width="540" height="960" loading="lazy">
 
 ## Cómo practicar
 
@@ -13,7 +14,17 @@ Elige una pieza y sigue la partitura o las notas que caen. Puedes escuchar prime
 - En **Práctica guiada**, PianoLes espera a que toques las teclas indicadas. Así puedes encontrar las notas o el acorde siguiente a tu ritmo.
 - En **Tocar a tempo**, la pieza sigue avanzando. El análisis muestra las pulsaciones adelantadas, tardías, omitidas y adicionales. El reconocimiento por micrófono es una estimación, especialmente con acordes.
 
+</section>
+
+<section class="research" markdown="1">
+
+## Investigación sobre la práctica del piano
+
 Los estudios sobre la práctica del piano y la variación del tempo aportan contexto al trabajo de la precisión de las notas y el ritmo. [Duke, Simmons y Cash (2009)](https://doi.org/10.1177/0022429408328851) · [Caramiaux et al. (2018)](https://doi.org/10.1371/journal.pone.0193580)
+
+</section>
+
+<section class="credits" markdown="1">
 
 ## Fuentes musicales y créditos
 
@@ -25,20 +36,16 @@ Puedes consultar los mismos créditos sin conexión en la aplicación, en **Men�
 
 La aplicación usa iconos de [Font Awesome Free 7.3.1](https://fontawesome.com/), de Fonticons, Inc., con licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Los SVG se convirtieron en recursos vectoriales de Android. Los símbolos musicales usan [Bravura](https://github.com/steinbergmedia/bravura), de Steinberg Media Technologies GmbH, con la licencia [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/).
 
-{% capture kofi_button %}{% include kofi-button.html %}{% endcapture %}
+</section>
 
-| <span class="kofi-heading">☕ Invítame a un café {{ kofi_button | strip }}</span> |
-| --- |
-| Desarrollo PianoLes en mi tiempo libre. Lo que más me gusta es saber que algo que he creado puede ayudarte a disfrutar practicando piano. Si te gusta usar la aplicación y te apetece invitarme a un café, puedes hacerlo en [Ko-fi](https://ko-fi.com/alexvanniel). Es totalmente voluntario: no desbloquea funciones adicionales y no tienes que aportar nada para usar la aplicación. <br><br> ¡Que disfrutes tocando!<br>Alex |
+<section class="support" markdown="1">
 
-## Política de privacidad
+## Apoya PianoLes
 
-[Leer la política de privacidad completa →](./privacy/)
+Desarrollo PianoLes en mi tiempo libre. Lo que más me gusta es saber que algo que he creado puede ayudarte a disfrutar practicando piano. Si te gusta usar la aplicación y te apetece invitarme a un café, puedes hacerlo en [Ko-fi](https://ko-fi.com/alexvanniel). Es totalmente voluntario: no desbloquea funciones adicionales y no tienes que aportar nada para usar la aplicación.
 
-## Hoja de ruta
+¡Que disfrutes tocando!<br>Alex
 
-[Ver las mejoras previstas →](./roadmap/)
+{% include kofi-button.html %}
 
-## Funciones
-
-[Ver todas las funciones →](./features/)
+</section>

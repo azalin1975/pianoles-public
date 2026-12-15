@@ -38,13 +38,13 @@ p { color: #584f61; }
 
 /* Shared navigation */
 .site-header { color: white; background: #251835; }
-.bar, .brand, .site-menu, .site-footer, .actions, .facts, .topic-heading, .kofi-heading {
+.bar, .brand, .site-menu, .site-footer, .actions, .facts, .topic-heading {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 1rem;
 }
-.bar, .site-footer, .topic-heading, .kofi-heading { justify-content: space-between; }
+.bar, .site-footer, .topic-heading { justify-content: space-between; }
 .bar { min-height: 78px; padding-block: .8rem; }
 .site-header a, .site-footer a, .topics a, .actions a { text-decoration: none; }
 .site-header a:hover, .site-footer a:hover, .topics a:hover, .actions a:hover { text-decoration: underline; }
@@ -123,8 +123,38 @@ p { color: #584f61; }
 .demo .hint { min-height: 3.2rem; margin-bottom: 0; }
 .tester-recruitment { text-align: center; }
 .tester-recruitment p { max-width: 37rem; margin: 1rem auto 1.5rem; }
-.home-info { border-top: 1px solid var(--piano-border); padding-block: 1.25rem; }
-.home-info summary { color: var(--piano-violet); font-weight: 600; }
+.home-info section { margin-block: clamp(2.5rem,5vw,4rem); }
+.home-info h2 { margin-bottom: 1.15rem; }
+.home-info p:last-child { margin-bottom: 0; }
+.practice-method {
+  display: flow-root;
+  border-top: 1px solid var(--piano-border);
+  padding: clamp(2rem,4vw,3rem) 5% 0;
+}
+.practice-method img {
+  float: right;
+  width: min(25%,12rem);
+  height: auto;
+  margin: .4rem 3% 1.25rem 8%;
+  transform: rotate(4deg);
+}
+.practice-method ul { padding-left: 1.25rem; }
+.practice-method li { margin-top: .9rem; }
+.practice-method li::marker { color: var(--piano-violet); }
+.research, .support { padding: clamp(1.4rem,4vw,3rem) 5%; border-radius: 1.6rem; }
+.research { background: var(--piano-lilac); }
+.research h2 { font-size: clamp(1.7rem,3vw,2.25rem); }
+.credits { padding-inline: 5%; }
+.credits p:last-child { font-size: .94rem; border-top: 1px solid var(--piano-border); padding-top: 1rem; }
+.support { background: #302040; color: white; text-align: center; }
+.support p { color: #f5edfb; max-width: 46rem; margin: 0 auto 1rem; }
+.support a { color: #efdcff; }
+.support .kofi-button img { width: 10rem; }
+@media (max-width: 640px) {
+  .practice-method, .credits { padding-inline: 0; }
+  .practice-method { display: flex; flex-direction: column; }
+  .practice-method img { order: 1; width: 10rem; margin: 1rem auto; }
+}
 
 /* Reading pages */
 .markdown-body { max-width: 61rem; margin: auto; }

@@ -18,7 +18,6 @@ nl:
   play: "Zo speel je mee"
   input: "Speel op je eigen piano met de microfoon, sluit een digitaal klavier aan via USB-MIDI of tik op de toetsen op je scherm."
   try_app: "Probeer PianoLes op Android"
-  more: "Oefenmethode, bronnen en ondersteuning"
   top: "Naar boven"
   cards:
     - title: "Je eerste melodie"
@@ -61,7 +60,6 @@ en:
   play: "Play along"
   input: "Use the microphone with your piano, connect a digital keyboard via USB MIDI or tap the on-screen keys."
   try_app: "Try PianoLes on Android"
-  more: "Practice method, credits and support"
   top: "Back to top"
   cards:
     - title: "Your first tune"
@@ -104,7 +102,6 @@ de:
   play: "So spielst du mit"
   input: "Spiele mit dem Mikrofon an deinem Klavier, schließe ein digitales Keyboard über USB-MIDI an oder tippe auf die Bildschirmtasten."
   try_app: "Teste PianoLes auf Android"
-  more: "Übungsmethode, Quellen und Unterstützung"
   top: "Nach oben"
   cards:
     - title: "Deine erste Melodie"
@@ -147,7 +144,6 @@ fr:
   play: "À toi de jouer"
   input: "Utilise le micro avec ton piano, branche un clavier numérique en USB-MIDI ou joue sur le clavier à l’écran."
   try_app: "Essaie PianoLes sur Android"
-  more: "Méthode, sources et soutien"
   top: "Haut de page"
   cards:
     - title: "Ta première mélodie"
@@ -190,7 +186,6 @@ es:
   play: "Toca con PianoLes"
   input: "Usa el micrófono con tu piano, conecta un teclado digital por USB-MIDI o toca las teclas de la pantalla."
   try_app: "Prueba PianoLes en Android"
-  more: "Método de práctica, fuentes y apoyo"
   top: "Volver arriba"
   cards:
     - title: "Tu primera melodía"

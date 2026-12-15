@@ -23,10 +23,7 @@
     <main class="wrap">
       {% if current_url == root %}
         {% include home.html %}
-        <details class="home-info">
-          <summary>{{ copy.more }}</summary>
-          <div class="markdown-body">{{ content }}</div>
-        </details>
+        <div class="home-info">{{ content }}</div>
       {% else %}
         <article class="markdown-body {{ section }}-page">
           {{ content }}
@@ -38,7 +35,7 @@
       <a href="{{ root | relative_url }}"><strong>PianoLes</strong></a>
       <div class="footer-links">{% include navigation-links.html %}</div>
       <a href="#top">{{ copy.top }} ↑</a>
-      {% include kofi-button.html %}
+      {% unless current_url == root %}{% include kofi-button.html %}{% endunless %}
     </footer>
     <script defer src="{{ '/assets/site.js' | relative_url }}"></script>
     {% if page.url contains '/features/' %}
