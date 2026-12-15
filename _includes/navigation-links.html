@@ -1,0 +1,8 @@
+{%- assign sections = "home,features/,roadmap/,version-history/,music-sources/,privacy/" | split: "," -%}
+{%- for item in sections -%}
+  {%- assign target = root -%}
+  {%- unless item == "home" -%}
+    {%- assign target = target | append: item -%}
+  {%- endunless -%}
+  <a href="{{ target | relative_url }}"{% if current_url == target %} aria-current="page"{% endif %}>{{ copy.links[forloop.index0] | escape }}</a>
+{%- endfor -%}
