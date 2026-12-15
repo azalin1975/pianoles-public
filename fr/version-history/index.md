@@ -9,6 +9,7 @@ Toutes les versions documentées dans l’historique du projet, y compris les ve
 
 | Version | Modifications réalisées |
 | --- | --- |
+| 0.27.2 | Dans **La Campanella**, le métronome tient désormais compte du demi-soupir initial. Les clics en trop ont été supprimés à neuf transitions dans huit autres morceaux. Le si bémol manquant se fait entendre à chacun des deux passages dans **Arietta**. |
 | 0.27.1 | Le métronome et la pulsation visuelle restent mieux synchronisés avec la musique. Le métronome ne prend plus progressivement de l’avance dans *Ah ! vous dirai-je, maman*, *Hymne à la joie* et *Frère Jacques*. En mode guidé, la pulsation attend que tu joues. |
 | 0.27.0 | Dix leçons supplémentaires de lecture et trois nouveaux badges. L’aperçu comprend deux blocs et six sections. Ouvre le mémo **Notation musicale** depuis le menu ou via la note de musique pendant une leçon. Ferme une étape et reprends-la plus tard. Les données de pratique indiquent le numéro de leçon et les badges expliquent les critères et, si possible, le morceau associé. |
 | 0.26.4 | Les leçons débutantes passent des notes descendantes à la lecture des notes et des silences. Après trois épreuves terminées sans succès, un conseil ciblé permet de réessayer ou de revoir une étape de leçon. Chaque bouton de leçon affiche la meilleure médaille par exercice. Les badges apparaissent une fois obtenus. Records et médailles affiche les scores d’au moins 50 %. |

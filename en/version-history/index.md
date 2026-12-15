@@ -9,6 +9,7 @@ All versions recorded in the project history, including test and preparation bui
 
 | Version | Completed changes |
 | --- | --- |
+| 0.27.2 | In **La Campanella**, the metronome now follows the opening eighth rest. Extra clicks at nine transitions in eight other pieces have been removed. The missing B-flat now sounds in both passes of **Arietta**. |
 | 0.27.1 | The metronome and visual beat stay in sync with the music more reliably. The metronome no longer drifts ahead in *Twinkle, Twinkle, Little Star*, *Ode to Joy* and *Frère Jacques*. During guided practice, the beat waits for you to play. |
 | 0.27.0 | Ten follow-up music-reading lessons and three new badges. The lesson overview has two blocks and six sections. Open the **Music notation** reference from the menu or via the music note during a lesson. Close a lesson step and resume it later. Practice data shows lesson numbers, and badge details explain the criteria and identify the piece where possible. |
 | 0.26.4 | Beginner lessons progress from falling notes to reading notes and rests. Three unsuccessful completed checks trigger a targeted hint with a retry or lesson step. Lesson buttons show the best medal per exercise. Badges appear when earned. Records and medals lists scores of 50% or higher. |
