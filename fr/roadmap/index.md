@@ -45,6 +45,7 @@ L’ordre des priorités peut évoluer.
 
 ## Réalisé
 
+- Dans PianoLes 0.27.3 pour Google Play, R8 a réduit la taille du code exécutable Android (DEX) de 34,5 % par rapport à la version 0.27.2. R8 raccourcit aussi les noms internes. Le fichier de correspondance permet aux développeurs de retrouver les noms d’origine dans les rapports de plantage.
 - PianoLes 0.27.2 est disponible sur Google Play.
 - Vous passez de l’APK installé séparément à la version Google Play ? Créez une sauvegarde via **Données d’entraînement → Exporter** et vérifiez que le fichier JSON est enregistré en dehors de l’application. Désinstallez ensuite PianoLes et réinstallez l’application depuis Google Play. Sélectionnez la sauvegarde via **Données d’entraînement → Choisir un fichier à importer** et appuyez sur **Importer**.
 - Dix leçons supplémentaires de lecture, un mémo hors ligne et des détails pour les badges obtenus.
