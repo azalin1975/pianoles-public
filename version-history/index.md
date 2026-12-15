@@ -9,6 +9,7 @@ Overzicht van alle versies die in de projectgeschiedenis zijn vastgelegd, inclus
 
 | Versie | Afgeronde wijzigingen |
 | --- | --- |
+| 0.27.3 | De Android-versie voor Google Play bevat minder uitvoerbare code. R8 verwijdert ongebruikte code en verkort interne namen. Bij elke build controleert PianoLes of de partituren, vertalingen en lesbestanden ongewijzigd zijn meegeleverd. |
 | 0.27.2 | In **La Campanella** houdt de metronoom vanaf het begin rekening met de achtste rust. In acht andere stukken zijn extra tikken bij negen overgangen verholpen. In **Arietta** hoor je de ontbrekende bes nu zowel de eerste als de tweede keer. |
 | 0.27.1 | De metronoom en de visuele maatpuls blijven beter in de maat met de muziek. In *Altijd is Kortjakje ziek*, *Ode aan de vreugde* en *Vader Jacob* loopt de metronoom niet meer geleidelijk voor. Bij gewoon oefenen wacht de tel op je aanslag. |
 | 0.27.0 | Tien vervolglessen **Muziek lezen** en drie nieuwe badges. Het lesoverzicht heeft twee blokken en zes secties. Open de naslagkaart **Muziektekens** vanuit het menu of via de muzieknoot tijdens een les. Sluit een lesstap met het kruisje en hervat hem later. In Oefengegevens krijgen lesoefeningen hun lesnummer en verdiende badges tonen hun voorwaarden en zo mogelijk het bijbehorende nummer. |
