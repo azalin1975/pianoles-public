@@ -29,6 +29,8 @@ Lokale Daten bleiben verfügbar, solange sie im App-Speicher liegen. Importierte
 
 Google verarbeitet Daten für Play-Funktionen wie Downloads und Updates. GitHub Pages hostet diese Seite. GitHub protokolliert die IP-Adressen von Besuchern aus Sicherheitsgründen. Für externe Seiten gelten deren eigene Datenschutzerklärungen. [Google-Datenschutzerklärung](https://policies.google.com/privacy?hl=de) · [Datenerhebung bei GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) · [GitHub-Datenschutzerklärung](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
+Wenn du auf dieser Website den hellen oder dunklen Modus wählst, speichert dein Browser diese Auswahl lokal. Sie wird nicht übertragen.
+
 Diese Website verwendet Simple Analytics, um Seitenaufrufe zu zählen. Dabei werden keine Cookies verwendet und keine IP-Adressen gespeichert. Die Einstellung „Do Not Track“ wird respektiert. Das gilt nur für die öffentliche Website; die Android-App verwendet keine Webanalyse. [So erhebt Simple Analytics Daten](https://docs.simpleanalytics.com/data-collection)
 
 ## Kontakt per E-Mail
