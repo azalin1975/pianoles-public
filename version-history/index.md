@@ -9,6 +9,7 @@ Overzicht van alle versies die in de projectgeschiedenis zijn vastgelegd, inclus
 
 | Versie | Afgeronde wijzigingen |
 | --- | --- |
+| 0.29.0 | Acht nieuwe pianolessen **Muziek begrijpen** (21–28) over hele en halve stappen, toonladders, intervallen, toonsoorten, drieklanken, majeur en mineur, omkeringen en het begeleiden van een melodie. Je oefent met korte opdrachten waarin je toetsen aantikt, een notenbeeld leest of klanken vergelijkt. Bij een fout krijg je meteen uitleg. Rond alle acht lessen af voor de badge **Muziek begrijpen**. **Muziekbronnen** vermeldt nu dat de eigen code van PianoLes onder de GPL-3.0-licentie valt. |
 | 0.28.0 | Kies in elk catalogusstuk een **Eigen fragment** met je eerste en laatste maat. PianoLes herhaalt het automatisch tot je pauzeert en toont de score van de vorige ronde. Met **Menu → Invoer controleren** zie je vóór het oefenen welke noten de microfoon of je MIDI-klavier doorgeeft, met tips als er iets niet goed binnenkomt. |
 | 0.27.5 | Op brede schermen staat het klavier in het midden en groeit het mee tot 88 toetsen (A0–C8). Alleen als de muziek dat vereist, verschijnen toetsen buiten dit bereik. De bron- en licentievermeldingen zijn verduidelijkt. |
 | 0.27.4 | Speel je een noot op tijd, dan licht ze goud op bij de vallende noten en in de bladmuziek. De gloed verdwijnt zodra je de toets loslaat of de noot eindigt. De gouden aanwijzing voor de volgende toets is verwijderd. |

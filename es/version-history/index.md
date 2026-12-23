@@ -9,6 +9,7 @@ Todas las versiones documentadas en el historial del proyecto, incluidas las ver
 
 | Versión | Cambios completados |
 | --- | --- |
+| 0.29.0 | Ocho nuevas lecciones de piano **Entender la música** (21–28) sobre tonos y semitonos, escalas, intervalos, tonalidades, tríadas, mayor y menor, inversiones y el acompañamiento de una melodía. Practicas con ejercicios cortos: tocar teclas, leer una partitura o comparar sonidos. Si te equivocas, recibes una explicación al momento. Completa las ocho lecciones para conseguir la insignia **Entender la música**. **Fuentes musicales** indica ahora que el código propio de PianoLes tiene licencia GPL-3.0. |
 | 0.28.0 | Elige **Tu propio fragmento** en cualquier pieza del catálogo indicando el primer y el último compás. PianoLes lo repite automáticamente hasta que pauses y muestra la puntuación de la ronda anterior. Antes de practicar, **Menú → Comprobar la entrada** te muestra qué notas llegan por el micrófono o por tu teclado MIDI, con consejos si algo no se reconoce bien. |
 | 0.27.5 | En pantallas anchas, el teclado se mantiene centrado y se amplía hasta 88 teclas (la 0 a do 8). Solo aparecen teclas fuera de este rango si la pieza las requiere. Se han aclarado las fuentes y licencias de la música. |
 | 0.27.4 | Si tocas una nota a tiempo, se ilumina en dorado tanto en la vista de notas descendentes como en la partitura. El brillo desaparece cuando sueltas la tecla o termina la nota. Se ha eliminado la indicación dorada de la siguiente tecla. |
