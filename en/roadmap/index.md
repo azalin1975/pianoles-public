@@ -47,6 +47,7 @@ Priorities may change.
 - In PianoLes 0.27.3 for Google Play, R8 reduced the size of the Android executable code (DEX) by 34.5% compared with 0.27.2. R8 also shortens internal names. The accompanying mapping file lets developers recover the original names in crash reports.
 - PianoLes is available in a closed test on Google Play. [Become a tester](../#test)
 - Switching from the standalone APK to Google Play? Use **Practice data → Export** and check that the JSON backup is saved outside the app. Only then uninstall PianoLes and install it from Google Play. Select the backup under **Practice data → Choose a file to import** and tap **Import**.
+- Eight lessons on understanding music, with interactive tasks on scales, intervals, keys and chords, leading up to accompanying a melody.
 - Ten further music-reading lessons, an offline notation reference and details for earned badges.
 - Notation reference guidance in the tour and first note-reading lesson, with a one-time notice about the follow-up lessons.
 - The notation reference is available during lesson exercises from the menu and the music note icon beside lesson help.

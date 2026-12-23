@@ -47,6 +47,7 @@ De volgorde kan veranderen.
 - In PianoLes 0.27.3 voor Google Play verkleinde R8 de uitvoerbare Android-code (DEX) met 34,5% ten opzichte van 0.27.2. R8 verkort ook interne namen. Het bijbehorende mappingbestand maakt crashrapporten weer leesbaar voor ontwikkelaars.
 - PianoLes is beschikbaar in een gesloten test op Google Play. [Meedoen als tester](../#test)
 - Overstappen van de losse APK naar Google Play? Maak via **Oefengegevens → Exporteren** een back-up en controleer of het JSON-bestand buiten de app is opgeslagen. Verwijder dan pas PianoLes en installeer de app via Google Play. Selecteer de back-up via **Oefengegevens → Importbestand kiezen** en tik op **Importeren**.
+- Acht vervolglessen Muziek begrijpen met interactieve opdrachten over toonladders, intervallen, toonsoorten en akkoorden, tot en met het begeleiden van een melodie.
 - Tien vervolglessen Muziek lezen, een offline naslagkaart en details bij behaalde badges.
 - Uitleg over Muziektekens in de rondleiding en tijdens de eerste notenleesles, met een eenmalige melding over de vervolglessen.
 - De naslagkaart Muziektekens is tijdens lesoefeningen beschikbaar via het menu en het muzieknooticoon naast de lesuitleg.
