@@ -12,7 +12,7 @@ lang: nl
 <h3>Licentievoorwaarden</h3>
 <p><strong>CC BY en CC BY-SA.</strong> Commercieel gebruik is toegestaan onder de voorwaarden van de genoemde versie. Behoud de maker, bron, licentie en bestaande rechtenvermeldingen en vermeld de bewerking. Afgeleide nootdata uit BY-SA-bronnen worden onder dezelfde of een toegestane compatibele licentie aangeboden, zonder aanvullende beperkingen op hergebruik. De licentie van elke bron staat bij het stuk. <a target="_blank" rel="noopener noreferrer" href="https://www.mutopiaproject.org/legal.html">Bron en voorwaarden</a></p>
 <p><strong>Publiek domein en CC0.</strong> De bron vermeldt publiek domein of biedt de eigen bijdrage aan onder CC0. De bron, maker en bewerking blijven hier vermeld. De oorspronkelijke status kan per land verschillen. <a target="_blank" rel="noopener noreferrer" href="https://creativecommons.org/publicdomain/zero/1.0/">Bron en voorwaarden</a></p>
-<p>De muzieklicenties gelden voor de betreffende muziekdata. Ze geven geen toestemming om de appcode te hergebruiken.</p>
+<p>De muzieklicenties gelden voor de betreffende muziekdata. De eigen code van PianoLes valt onder de GNU General Public License versie 3 (GPL-3.0).</p>
 <h3>Beginner</h3>
 <p data-song-id="c-major-scale-right"><strong>Toonladder C majeur · rechterhand · PianoLes</strong> — Eigen PianoLes-oefening over één octaaf op 60 tellen per minuut.</p>
 <p data-song-id="c-major-scale-left"><strong>Toonladder C majeur · linkerhand · PianoLes</strong> — Eigen PianoLes-oefening over één octaaf op 60 tellen per minuut.</p>
