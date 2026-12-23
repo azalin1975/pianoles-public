@@ -13,7 +13,6 @@ De volgorde kan veranderen.
 
 - Zelf een begin- en eindmaat kiezen met behoud van de handmodus.
 - Een gekozen fragment automatisch laten herhalen.
-- Vóór het oefenen de microfoon of MIDI-verbinding testen en tonen welke noten PianoLes herkent.
 
 ### Persoonlijke begeleiding en nieuwe oefenvormen
 

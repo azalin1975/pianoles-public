@@ -13,7 +13,6 @@ Die Reihenfolge kann sich ändern.
 
 - Den ersten und letzten Übungstakt selbst wählen und dabei die Handeinstellung beibehalten.
 - Einen ausgewählten Abschnitt automatisch wiederholen.
-- Vor dem Üben Mikrofon oder MIDI-Verbindung prüfen und anzeigen, welche Noten PianoLes erkennt.
 
 ### Persönliche Begleitung und neue Übungsformen
 

@@ -13,7 +13,6 @@ El orden puede cambiar.
 
 - Elegir el compás inicial y final sin perder la configuración de manos.
 - Repetir automáticamente un fragmento seleccionado.
-- Comprobar el micrófono o la conexión MIDI antes de practicar y mostrar qué notas reconoce PianoLes.
 
 ### Orientación personal y nuevas formas de practicar
 

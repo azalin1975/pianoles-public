@@ -13,7 +13,6 @@ Priorities may change.
 
 - Choose the first and last bar to practise while keeping the selected hand mode.
 - Loop a selected passage automatically.
-- Check the microphone or MIDI connection before practice and see which notes PianoLes recognises.
 
 ### Personal guidance and new ways to practise
 

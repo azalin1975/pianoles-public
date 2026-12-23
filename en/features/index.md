@@ -70,6 +70,7 @@ The lessons cover standard Western music notation. No list of websites, textbook
 - **Microphone.** Let PianoLes listen to your acoustic or digital piano. Recognition is approximate, especially for chords.
 - **Keyboard focus.** Keyboard focus gives the required on-screen keys more space. On wide screens, left-hand scales stay entirely on the left and right-hand scales stay entirely on the right, including with keyboard focus. On wide screens the keyboard stays centered and expands up to the 88 keys of a piano (A0–C8).
 - **USB MIDI.** Use a digital keyboard on Android or in a browser with Web MIDI. PianoLes detects the keyboard and pauses practice if it disconnects.
+- **Check your input.** Before you practise, play a few notes in **Menu → Check your input**. See which notes PianoLes recognises through the microphone or USB MIDI, with tips on placing your device or fixing the connection if needed.
 - **Settings menu.** Open settings and information over your exercise. Select the question mark next to a setting for help.
 - **Tour.** Open **Menu → Getting started with PianoLes** to learn how to choose a piece, adjust practice settings and review your progress.
 

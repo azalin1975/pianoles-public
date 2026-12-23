@@ -13,7 +13,6 @@ L’ordre des priorités peut évoluer.
 
 - Choisir la première et la dernière mesure à travailler tout en conservant la configuration des mains.
 - Répéter automatiquement un passage sélectionné.
-- Vérifier le microphone ou la connexion MIDI avant la pratique et afficher les notes reconnues par PianoLes.
 
 ### Accompagnement personnalisé et nouvelles façons de pratiquer
 

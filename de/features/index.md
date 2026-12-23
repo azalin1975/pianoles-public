@@ -70,6 +70,7 @@ Die Lektionen behandeln die übliche westliche Notenschrift. Für die ursprüngl
 - **Mikrofon.** Lass PianoLes deinem akustischen oder digitalen Klavier zuhören. Die Erkennung ist eine Schätzung, besonders bei Akkorden.
 - **Tastenfokus.** Mit dem Tastenfokus bekommen die benötigten Bildschirmtasten mehr Platz. Auf breiten Bildschirmen liegen Tonleitern für die linke Hand vollständig links und für die rechte Hand vollständig rechts, auch mit Tastenfokus. Auf breiten Bildschirmen bleibt die Tastatur zentriert und wächst auf bis zu 88 Klaviertasten (A0–C8).
 - **USB-MIDI.** Nutze ein Digitalpiano auf Android oder in einem Browser mit Web MIDI. PianoLes erkennt es und pausiert die Übung bei einer Unterbrechung.
+- **Eingabe prüfen.** Spiele vor dem Üben ein paar Töne unter **Menü → Eingabe prüfen**. Du siehst, welche Töne PianoLes über Mikrofon oder USB-MIDI erkennt, und bekommst bei Bedarf Tipps zur Position deines Geräts oder zur Verbindung.
 - **Einstellungsmenü.** Öffne Einstellungen und Informationen über deiner Übung. Tippe auf das Fragezeichen neben einer Einstellung, um die Erklärung zu sehen.
 - **Rundgang.** Unter **Menü → Erste Schritte mit PianoLes** erfährst du, wie du Stücke auswählst, Übungseinstellungen anpasst und deinen Fortschritt ansiehst.
 

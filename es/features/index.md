@@ -70,6 +70,7 @@ Las lecciones abordan la notación musical occidental habitual. No quedó regist
 - **Micrófono.** Deja que PianoLes escuche tu piano acústico o digital. El reconocimiento es aproximado, sobre todo con acordes.
 - **Enfoque del teclado.** El enfoque del teclado da más espacio a las teclas de práctica en pantalla. En pantallas anchas, las escalas de mano izquierda quedan enteramente a la izquierda y las de mano derecha a la derecha, incluso con el enfoque del teclado. En pantallas anchas, el teclado se mantiene centrado y se amplía hasta las 88 teclas de un piano (la 0 a do 8).
 - **MIDI por USB.** Usa un teclado digital en Android o en un navegador con Web MIDI. PianoLes detecta el teclado y pausa la práctica si se desconecta.
+- **Comprobar la entrada.** Antes de practicar, toca algunas notas en **Menú → Comprobar la entrada**. Verás qué notas reconoce PianoLes por el micrófono o por MIDI USB, con consejos sobre la posición del dispositivo o la conexión si hace falta.
 - **Menú de ajustes.** Abre los ajustes y la información sin salir del ejercicio. Toca el signo de interrogación junto a un ajuste para ver su explicación.
 - **Recorrido.** Abre **Menú → Comenzar con PianoLes** para aprender a elegir una pieza, ajustar la práctica y consultar tu progreso.
 
