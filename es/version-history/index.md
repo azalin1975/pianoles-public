@@ -9,6 +9,7 @@ Todas las versiones documentadas en el historial del proyecto, incluidas las ver
 
 | Versión | Cambios completados |
 | --- | --- |
+| 0.27.4 | Si tocas una nota a tiempo, se ilumina en dorado tanto en la vista de notas descendentes como en la partitura. El brillo desaparece cuando sueltas la tecla o termina la nota. Se ha eliminado la indicación dorada de la siguiente tecla. |
 | 0.27.3 | La versión de Android para Google Play contiene menos código ejecutable. R8 elimina el código sin usar y acorta los nombres internos. En cada compilación se comprueba que las partituras, las traducciones y los archivos de las lecciones se incluyan sin cambios. |
 | 0.27.2 | En **La Campanella**, el metrónomo ya respeta el silencio de corchea inicial. Se han eliminado los clics de más en nueve transiciones de otras ocho piezas. El si bemol que faltaba en **Arietta** ya se oye las dos veces que se toca el fragmento. |
 | 0.27.1 | El metrónomo y el pulso visual se mantienen mejor sincronizados con la música. El metrónomo ya no se adelanta poco a poco en *Estrellita, ¿dónde estás?*, *Himno a la alegría* y *Fray Santiago*. En la práctica guiada, el pulso espera a que toques. |

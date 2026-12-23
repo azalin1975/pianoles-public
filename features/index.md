@@ -55,7 +55,7 @@ De lessen behandelen gangbare westerse muzieknotatie. Voor de oorspronkelijke le
 - **Vingerzetting.** Kies voor 37 stukken en oefeningen tussen alle vingercijfers, alleen sleutelmomenten of geen cijfers. Dit kan voor een frase of het hele stuk.
 - **Vingercijfers in beeld.** De cijfers staan boven de toetsen bij vallende noten en naast de noten in bladmuziek. Roze vierkanten wijzen links aan, lila cirkels rechts.
 - **Notenweergave.** Speel vanaf bladmuziek of met vallende noten. Tijdens het oefenen helpt een leeslijn of nootmarkering je om je plaats te houden.
-- **Toetsaanwijzingen.** Bij vallende noten licht de volgende toets op. Speel op de oplichtende aanslaglijn en volg bij oefenen op tempo de markering voor de duur.
+- **Gloed bij op tijd spelen.** Speel je op tijd, dan licht de vallende noot of de noot op de notenbalk goud op. De gloed verdwijnt zodra je de toets loslaat of de noot eindigt.
 - **Metronoom.** Hoor de tel bij catalogusstukken tijdens het aftellen, oefenen en luisteren. Je kunt het metronoomspoor apart regelen of dempen.
 - **Visuele maatpuls.** Volg de tel op een stille gouden ruit, ook tijdens het aftellen en bij oefenen met de microfoon.
 - **Hulpmiddelen.** Zet onder **Visuele hulpmiddelen** onder meer nootnamen, toetsfocus, aanslagmarkeringen en maatpuls apart of tegelijk aan en uit.

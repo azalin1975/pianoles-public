@@ -55,7 +55,7 @@ Les leçons portent sur la notation musicale occidentale courante. Il n’existe
 - **Doigté.** Pour 37 morceaux et exercices, affiche tous les numéros de doigts, seulement les passages clés ou aucun numéro. Disponible pour une phrase ou le morceau entier.
 - **Numéros de doigts à l’écran.** Ils apparaissent au-dessus des touches avec les notes descendantes et près des notes dans la partition. Carré rose pour la gauche, cercle lilas pour la droite.
 - **Affichage des notes.** Joue sur partition ou avec les notes défilantes. Un curseur ou un repère de note t’aide à garder ta place pendant la pratique.
-- **Repères de touches.** Avec les notes descendantes, la prochaine touche s’allume. Joue quand la ligne de frappe s’éclaire et suis le repère de durée en jouant au tempo.
+- **Notes jouées au bon moment.** Si tu joues au bon moment, la note qui descend ou celle de la partition s’illumine en doré. La lueur disparaît dès que tu relâches la touche ou que la note se termine.
 - **Métronome.** Entends la pulsation au décompte, pendant la pratique et à l’écoute des morceaux du catalogue. Règle ou coupe le métronome séparément.
 - **Pulsation visuelle.** Suis le temps sur un losange doré silencieux, y compris au décompte et en jouant avec le micro.
 - **Aides visuelles.** Active ou désactive ensemble ou séparément les noms des notes, le focus clavier, les repères de frappe et la pulsation.

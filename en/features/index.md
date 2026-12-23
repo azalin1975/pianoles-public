@@ -55,7 +55,7 @@ The lessons cover standard Western music notation. No list of websites, textbook
 - **Fingering.** For 37 pieces and exercises, show every finger number, show them at key moments or turn them off. Works for a phrase or the whole piece.
 - **Finger numbers on screen.** Numbers appear above the keys in falling-note view and beside the notes in sheet music. Pink squares mark the left hand and lilac circles the right.
 - **Note display.** Follow sheet music or falling notes. A playhead or note marker helps you keep your place during practice.
-- **Key cues.** In falling-note view, the next key lights up. Play when the strike line flashes, then follow the hold marker in timed practice.
+- **On-time highlighting.** Play on time and the falling note or the note on the staff glows gold. The glow disappears when you release the key or the note ends.
 - **Metronome.** Hear the beat during the countdown, practice and playback of catalog pieces. Adjust or mute the metronome independently.
 - **Visual beat.** Follow the beat on a silent golden diamond, including during the countdown and while using the microphone.
 - **Practice aids.** In **Visual aids**, toggle note names, keyboard focus, strike markers and the visual beat individually or together.

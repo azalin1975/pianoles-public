@@ -55,7 +55,7 @@ Las lecciones abordan la notación musical occidental habitual. No quedó regist
 - **Digitación.** En 37 piezas y ejercicios puedes mostrar todos los números de los dedos, solo los momentos clave o ninguno. Funciona en una frase o en la pieza completa.
 - **Números de dedos en pantalla.** Aparecen sobre las teclas con las notas que caen y junto a las notas en la partitura. Los cuadrados rosas indican la izquierda y los círculos lilas, la derecha.
 - **Vista de notas.** Toca siguiendo la partitura o las notas descendentes. Un cursor o un resaltado te ayuda a seguir el lugar de la pieza durante la práctica.
-- **Indicaciones de teclas.** Con las notas que caen, se ilumina la siguiente tecla. Toca cuando se ilumine la línea de pulsación y sigue la marca de duración al practicar a tempo.
+- **Notas tocadas a tiempo.** Si tocas a tiempo, la nota que cae o la de la partitura se ilumina en dorado. El brillo desaparece cuando sueltas la tecla o termina la nota.
 - **Metrónomo.** Oye el pulso durante la cuenta atrás, la práctica y la escucha de piezas del catálogo. Ajusta o silencia el metrónomo por separado.
 - **Pulso visual.** Sigue el tiempo en un rombo dorado silencioso, también durante la cuenta atrás y al practicar con el micrófono.
 - **Ayudas visuales.** Activa o desactiva por separado o en conjunto los nombres de las notas, el enfoque del teclado, las marcas de pulsación y el pulso visual.

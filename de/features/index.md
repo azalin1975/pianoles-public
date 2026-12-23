@@ -55,7 +55,7 @@ Die Lektionen behandeln die übliche westliche Notenschrift. Für die ursprüngl
 - **Fingersatz.** Wähle bei 37 Stücken und Übungen alle Fingerzahlen, nur wichtige Stellen oder keine Zahlen. Das geht für eine Phrase oder das ganze Stück.
 - **Fingerzahlen in der Ansicht.** Bei fallenden Noten stehen sie über den Tasten, im Notenblatt neben den Noten. Rosa Quadrate markieren links, lilafarbene Kreise rechts.
 - **Notenansicht.** Spiele nach Noten oder fallenden Notenbalken. Beim Üben hilft dir ein Positionszeiger oder eine Notenmarkierung, die Stelle im Stück zu finden.
-- **Tastenhinweise.** Bei fallenden Noten leuchtet die nächste Taste auf. Spiele beim Aufleuchten der Anschlaglinie und folge beim Üben im Tempo der Haltemarkierung.
+- **Gold bei richtigem Timing.** Spielst du im richtigen Moment, leuchtet die fallende Note oder die Note im Notensystem golden. Das Leuchten erlischt, sobald du die Taste loslässt oder die Note endet.
 - **Metronom.** Höre den Takt beim Einzählen, Üben und Anhören von Katalogstücken. Die Metronomlautstärke lässt sich separat regeln oder stummschalten.
 - **Visueller Taktpuls.** Folge dem Zählwert auf einer stillen goldenen Raute, auch beim Einzählen und beim Üben mit dem Mikrofon.
 - **Übungshilfen.** Schalte unter **Visuelle Hilfen** unter anderem Notennamen, Tastenfokus, Anschlagmarkierungen und Taktpuls einzeln oder gemeinsam um.
