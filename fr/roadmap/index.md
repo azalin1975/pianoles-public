@@ -9,11 +9,6 @@ lang: fr
 
 L’ordre des priorités peut évoluer.
 
-### Pratique ciblée
-
-- Choisir la première et la dernière mesure à travailler tout en conservant la configuration des mains.
-- Répéter automatiquement un passage sélectionné.
-
 ### Accompagnement personnalisé et nouvelles façons de pratiquer
 
 - Étendre les suggestions adaptatives à d’autres erreurs récurrentes, phrases musicales et configurations des mains.
@@ -44,6 +39,7 @@ L’ordre des priorités peut évoluer.
 
 ## Réalisé
 
+- Choisir la première et la dernière mesure dans chaque morceau du catalogue et répéter ce passage automatiquement, en conservant la configuration des mains.
 - Dans PianoLes 0.27.3 pour Google Play, R8 a réduit la taille du code exécutable Android (DEX) de 34,5 % par rapport à la version 0.27.2. R8 raccourcit aussi les noms internes. Le fichier de correspondance permet aux développeurs de retrouver les noms d’origine dans les rapports de plantage.
 - PianoLes 0.27.2 est disponible sur Google Play.
 - Vous passez de l’APK installé séparément à la version Google Play ? Créez une sauvegarde via **Données d’entraînement → Exporter** et vérifiez que le fichier JSON est enregistré en dehors de l’application. Désinstallez ensuite PianoLes et réinstallez l’application depuis Google Play. Sélectionnez la sauvegarde via **Données d’entraînement → Choisir un fichier à importer** et appuyez sur **Importer**.

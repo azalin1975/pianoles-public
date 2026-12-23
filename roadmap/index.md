@@ -9,11 +9,6 @@ lang: nl
 
 De volgorde kan veranderen.
 
-### Gericht oefenen
-
-- Zelf een begin- en eindmaat kiezen met behoud van de handmodus.
-- Een gekozen fragment automatisch laten herhalen.
-
 ### Persoonlijke begeleiding en nieuwe oefenvormen
 
 - Adaptieve oefeningen voorstellen voor meer foutpatronen, oefenfrasen en handmodi.
@@ -44,6 +39,7 @@ De volgorde kan veranderen.
 
 ## Gerealiseerd
 
+- Kies in elk catalogusstuk zelf de eerste en laatste maat en laat dat fragment automatisch herhalen, met behoud van je handmodus.
 - In PianoLes 0.27.3 voor Google Play verkleinde R8 de uitvoerbare Android-code (DEX) met 34,5% ten opzichte van 0.27.2. R8 verkort ook interne namen. Het bijbehorende mappingbestand maakt crashrapporten weer leesbaar voor ontwikkelaars.
 - PianoLes 0.27.2 is uitgebracht op Google Play.
 - Overstappen van de losse APK naar Google Play? Maak via **Oefengegevens → Exporteren** een back-up en controleer of het JSON-bestand buiten de app is opgeslagen. Verwijder dan pas PianoLes en installeer de app via Google Play. Selecteer de back-up via **Oefengegevens → Importbestand kiezen** en tik op **Importeren**.
