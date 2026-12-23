@@ -2,6 +2,7 @@ nl:
   navigation: "Hoofdnavigatie"
   links: ["Home", "Functies", "Roadmap", "Versiegeschiedenis", "Muziekbronnen", "Privacy"]
   menu: "Menu"
+  web_app: "Webapp"
   language: "Taalkeuze"
   dark_mode: "Donkere modus"
   platform: "PianoLes voor Android en web"
@@ -46,6 +47,7 @@ en:
   navigation: "Main navigation"
   links: ["Home", "Features", "Roadmap", "Version history", "Music sources", "Privacy"]
   menu: "Menu"
+  web_app: "Web app"
   language: "Language"
   dark_mode: "Dark mode"
   platform: "PianoLes for Android and the web"
@@ -90,6 +92,7 @@ de:
   navigation: "Hauptnavigation"
   links: ["Startseite", "Funktionen", "Roadmap", "Versionsgeschichte", "Musikquellen", "Datenschutz"]
   menu: "Menü"
+  web_app: "Web-App"
   language: "Sprachauswahl"
   dark_mode: "Dunkler Modus"
   platform: "PianoLes für Android und im Web"
@@ -134,6 +137,7 @@ fr:
   navigation: "Navigation principale"
   links: ["Accueil", "Fonctionnalités", "Feuille de route", "Historique des versions", "Sources musicales", "Confidentialité"]
   menu: "Menu"
+  web_app: "App web"
   language: "Choix de la langue"
   dark_mode: "Mode sombre"
   platform: "PianoLes sur Android et sur le Web"
@@ -178,6 +182,7 @@ es:
   navigation: "Navegación principal"
   links: ["Inicio", "Funciones", "Hoja de ruta", "Historial de versiones", "Fuentes musicales", "Privacidad"]
   menu: "Menú"
+  web_app: "App web"
   language: "Selección de idioma"
   dark_mode: "Modo oscuro"
   platform: "PianoLes para Android y la web"
