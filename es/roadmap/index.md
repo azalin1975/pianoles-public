@@ -12,7 +12,11 @@ El orden puede cambiar.
 ### Orientación personal y nuevas formas de practicar
 
 - Ampliar las sugerencias adaptativas a otros patrones de error, frases musicales y configuraciones de manos.
-- Ofrecer una sesión diaria de cinco minutos con un objetivo y un breve repaso.
+- Registrar en cada intento qué ayudas estaban activadas, como los nombres de las notas o las notas que caen, y añadir pasos de tempo del 60 % al 90 %.
+- Ofrecer una sesión diaria de unos cinco minutos que alterne pasajes ya practicados, difíciles y nuevos y termine con un breve repaso.
+- Reducir las ayudas paso a paso en los pasajes conocidos, hasta un intento sin ayuda, y permitir volver a activar las indicaciones.
+- Ofrecer nuevas lecciones de ritmo y sonido: semicorcheas y tresillos, compás de 6/8, anacrusa y síncopa, el pedal derecho y cómo destacar la melodía.
+- Ofrecer dos lecciones independientes para practicar mejor: observar una pieza antes de tocarla y practicar con un plan.
 - Evaluar la facilidad de ejecución y el valor didáctico de las digitaciones existentes, por parte y mano.
 
 ### Profundización
@@ -21,10 +25,8 @@ El orden puede cambiar.
 - Ofrecer una evaluación inicial opcional de la precisión de las notas, el ritmo y la coordinación con ambas manos.
 - Calibrar los umbrales del nivel de interpretación con historiales reales y distintos métodos de entrada.
 - Aumentar el tempo de forma automática y opcional tras varias repeticiones logradas, con la posibilidad de volver al anterior.
-- Volver a practicar los pasajes dominados unos días después para comprobar qué se ha retenido.
 - Practicar juntos fragmentos contiguos, prestando atención a la transición.
 - Convertir los errores recurrentes en ejercicios breves y específicos.
-- Reducir de forma gradual las indicaciones en pasajes conocidos y permitir volver a activarlas.
 - Ofrecer ejercicios independientes de lectura a primera vista, ritmo, entrenamiento auditivo, más escalas y arpegios.
 
 ### Mantenimiento de Android

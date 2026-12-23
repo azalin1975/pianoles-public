@@ -12,7 +12,11 @@ Priorities may change.
 ### Personal guidance and new ways to practise
 
 - Extend adaptive suggestions to more error patterns, practice phrases and hand modes.
-- Offer a daily five-minute practice session with one goal and a short review.
+- Record which aids were on during each attempt, such as note names or falling notes, and add tempo steps from 60% to 90%.
+- Offer a daily practice session of about five minutes that alternates earlier, difficult and new passages and ends with a short review.
+- Reduce help step by step in familiar passages, ending with an attempt without help, and let learners turn cues back on.
+- Offer follow-up lessons on rhythm and sound: sixteenth notes and triplets, 6/8, upbeats and syncopation, the right pedal, and bringing out the melody.
+- Offer two separate lessons on practising well: looking through a piece before playing, and practising with a plan.
 - Review existing fingering suggestions for playability and teaching value, by practice part and hand.
 
 ### Further development
@@ -21,10 +25,8 @@ Priorities may change.
 - Offer an optional initial assessment of note accuracy, rhythm and two-hand coordination.
 - Calibrate the playing level thresholds with real practice histories and different input methods.
 - Optionally raise the tempo after several successful repeats, with a way to return to the previous tempo.
-- Revisit mastered passages after a few days to see what the learner remembers.
 - Practise neighbouring passages together, with attention to the transition.
 - Turn recurring mistakes into short, focused exercises.
-- Gradually reduce cues in familiar passages and let learners turn them back on.
 - Offer separate exercises for sight-reading, rhythm, ear training, more scales and arpeggios.
 
 ### Android maintenance
