@@ -9,6 +9,7 @@ Alle in der Projektgeschichte dokumentierten Versionen, einschließlich Test- un
 
 | Version | Abgeschlossene Änderungen |
 | --- | --- |
+| 0.27.4 | Spielst du eine Note im richtigen Moment, leuchtet sie in beiden Ansichten golden. Das Leuchten erlischt, sobald du die Taste loslässt oder die Note endet. Der goldene Hinweis auf die nächste Taste entfällt. |
 | 0.27.3 | Die Android-Version für Google Play enthält weniger ausführbaren Code. R8 entfernt ungenutzten Code und kürzt interne Namen. Bei jedem Build wird geprüft, ob Noten, Übersetzungen und Unterrichtsdateien unverändert enthalten sind. |
 | 0.27.2 | In **La Campanella** berücksichtigt das Metronom jetzt die Achtelpause am Anfang. In acht weiteren Stücken entfallen zusätzliche Klicks an neun Übergängen. In **Arietta** erklingt das fehlende B jetzt in beiden Durchgängen. |
 | 0.27.1 | Das Metronom und die visuelle Taktanzeige bleiben zuverlässiger im Takt mit der Musik. Bei *Morgen kommt der Weihnachtsmann*, *Ode an die Freude* und *Bruder Jakob* eilt das Metronom nicht mehr allmählich voraus. Beim geführten Üben wartet der Takt auf deinen Anschlag. |
