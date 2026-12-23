@@ -15,15 +15,15 @@ The web app uses no analytics. When loading or updating the app, GitHub Pages re
 
 PianoLes requires no account. It processes your practice data on your device, uses no ads or analytics SDKs, and sends none of your audio, files, settings or results to the publisher, advertisers or partners.
 
-- **Microphone.** If you choose the microphone and grant Android permission, PianoLes analyses sound while you practise to recognise notes and timing. It neither records microphone audio to storage nor transmits it. Use **On-screen keys** to practise without it. You can revoke permission in Android settings at any time.
-- **Practice data.** The app stores practice dates, active practice time, the piece or passage, tempo, hand and practice modes, input method, completion status, score, and available timing and keystroke information. It uses this data for your results, history and personal bests.
+- **Microphone.** If you choose the microphone and grant Android permission, PianoLes analyses sound while you practise and during **Check your input** to recognise notes and timing. It neither records microphone audio to storage nor transmits it. Choose **Screen** to practise without it. You can revoke permission in Android settings at any time.
+- **Practice data.** The app stores practice dates, active practice time, the piece or passage, tempo, hand and practice modes, input method, completion status, score, and available timing and keystroke information. It uses this data for your results, history and personal bests. Your lesson progress and earned badges are also stored locally.
 - **Settings and imported music.** The app remembers your language, practice and sound settings. If you import a supported MIDI or audio file, PianoLes processes it on your device and keeps a local copy and file details so you can use it again.
 
 ## Retention, export and deletion
 
 Local data remains available while it is in app storage. Remove imported music from your library. Clear PianoLes app data in Android or uninstall the app to delete its local data.
 
-Under **Practice data** in the menu, you can export and reimport a JSON file with your practice history and personal bests. You decide where to store it and whom to share it with. If you choose a cloud folder or another storage service, that provider processes the copy under its own terms. Manage and delete exported copies and original music files separately.
+Open **Practice data** with the chart icon next to **Menu** to export or import a backup as a JSON file. It contains your practice history, personal bests, settings, lesson progress and badges, plus your own music if you choose to include it. You decide where to store it and whom to share it with. If you choose a cloud folder or another storage service, that provider processes the copy under its own terms. Manage and delete exported copies and original music files separately.
 
 ## Google Play, this page and external links
 

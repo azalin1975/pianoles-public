@@ -1,7 +1,7 @@
 ---
 title: PianoLes
 lang: en
-description: Practise piano independently with sheet music or falling notes. Learn about the Android app, its music sources and its privacy policy.
+description: Practise piano independently with sheet music or falling notes. Learn about the Android and web app, its music sources and its privacy policy.
 ---
 
 <section class="practice-method" markdown="1">
@@ -20,7 +20,7 @@ Choose a piece and follow sheet music or falling notes. You can listen first, ad
 
 ## Research on piano practice
 
-Research on piano practice and tempo variation provides background for practising note accuracy and timing. [Duke, Simmons and Cash (2009)](https://doi.org/10.1177/0022429408328851) · [Caramiaux et al. (2018)](https://doi.org/10.1371/journal.pone.0193580)
+Research on piano practice and tempo variation provides background for practising note accuracy and timing. The studies looked at advanced piano students and at beginners. They did not test PianoLes itself. [Duke, Simmons and Cash (2009)](https://doi.org/10.1177/0022429408328851) · [Caramiaux et al. (2018)](https://doi.org/10.1371/journal.pone.0193580)
 
 </section>
 
@@ -35,6 +35,16 @@ The full list gives each piece’s creator, edition or transcription, source fil
 You can read the same credits offline in the app under **Menu → Music sources**.
 
 The app uses [Font Awesome Free 7.3.1](https://fontawesome.com/) icons by Fonticons, Inc. under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The SVG icons were converted to Android vector drawables. Music symbols use [Bravura](https://github.com/steinbergmedia/bravura) by Steinberg Media Technologies GmbH under the [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/).
+
+</section>
+
+<section class="open-source" markdown="1">
+
+## Free and open source
+
+PianoLes is free. The source code is on GitHub under the [GPL-3.0](https://github.com/azalin1975/pianoles-app/blob/main/LICENSE), so you can see how the app works and adapt the code yourself.
+
+[View the source code →](https://github.com/azalin1975/pianoles-app)
 
 </section>
 

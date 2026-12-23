@@ -6,7 +6,7 @@ description: Download de drie eigen PianoLes-oefenpartituren en vind hun histori
 
 {% include page-heading.html title="PianoLes-partituren" section="scores" %}
 
-Deze JSON-bestanden bevatten de PianoLes-oefenbewerkingen van drie historische melodieën uit het publieke domein. Ze bevatten de speelnoten, partituur en waar beschikbaar de oefenfrasen. PianoLes heeft voor deze drie bewerkingen de melodie en baspartij zelf uitgewerkt. Bij de historische verwijzingen vind je de herkomst van de melodie.
+Deze JSON-bestanden bevatten de PianoLes-oefenbewerkingen van drie historische melodieën uit het publieke domein. Ze bevatten de speelnoten, partituur, oefenfrasen en vingerzetting. PianoLes heeft voor deze drie bewerkingen de melodie en baspartij zelf uitgewerkt. Bij de historische verwijzingen vind je de herkomst van de melodie.
 
 | Partituur downloaden | Componist en historische bron |
 | --- | --- |
@@ -20,4 +20,4 @@ De drie PianoLes-bewerkingen hierboven zijn van Alex van Niel en worden aangebod
 
 ## English summary
 
-The three JSON files above contain PianoLes practice arrangements of public-domain melodies, with melody and bass parts developed for PianoLes. The table links to the score downloads and their historical sources. The arrangements are by Alex van Niel and licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). When reusing them, credit the title, PianoLes and Alex van Niel, link to the source file and licence, and indicate any changes.
+The three JSON files above contain PianoLes practice arrangements of public-domain melodies, with melody and bass parts, practice phrases and fingering developed for PianoLes. The table links to the score downloads and their historical sources. The arrangements are by Alex van Niel and licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). When reusing them, credit the title, PianoLes and Alex van Niel, link to the source file and licence, and indicate any changes.
