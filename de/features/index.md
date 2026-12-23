@@ -46,6 +46,8 @@ Die Studien geben Hintergrund dazu, warum richtige Töne und Timing getrennt ge�
 
 Die Lektionen behandeln die übliche westliche Notenschrift. Für die ursprünglichen Lektionen wurde keine Liste verwendeter Websites, Lehrbücher oder externer Klavierschulen festgehalten. [Open Music Theory: Fundamentals](https://viva.pressbooks.pub/openmusictheory/part/fundamentals/) bietet auf Englisch eine Vertiefung zu Tonhöhe, Rhythmus, Metrum und Vortragszeichen. Es ist keine dokumentierte Quelle der Lektionen. Angaben zu Urheber, Quellausgabe, Lizenz und Bearbeitungen einzelner Stücke findest du unter [Musikquellen](../music-sources/).
 
+Am 23. Dezember 2026 wurden die Lektionsinhalte nachträglich mit öffentlichen Quellen verglichen. *Open Music Theory* bestätigt die Erklärungen zu Schlüsseln, Notenwerten, Versetzungszeichen und Vortragszeichen. Die Hinweise zur Haltung wurden mit [Yamaha: Piano pedagogy](https://hub.yamaha.com/music-educators/instruments/piano/piano-pedagogy-fix-basic-technique) verglichen, die Vorbereitung auf das Vom-Blatt-Spiel mit [University of Chicago: Sight-Reading](https://music.uchicago.edu/strategies-successful-sight-reading). Das bedeutet nicht, dass die Lektionen auf diesen Quellen beruhen. Die Reihenfolge der Lektionen und die Punktegrenzen sind eigene Entscheidungen von PianoLes, für die keine Quelle gefunden wurde.
+
 {% include feature-banner.html theme="practice" title="Übe so, wie es zu dir passt" description="Spiele mit fallenden Noten oder vom Blatt, eine Phrase oder das ganze Stück." %}
 
 ## Üben und anhören

@@ -46,6 +46,8 @@ Deze studies geven achtergrond bij het apart oefenen van de juiste aanslagen en 
 
 De lessen behandelen gangbare westerse muzieknotatie. Voor de oorspronkelijke lesversies is geen lijst van gebruikte websites, lesboeken of externe pianomethodes vastgelegd. [Open Music Theory: Fundamentals](https://viva.pressbooks.pub/openmusictheory/part/fundamentals/) is een Engelstalige aanrader om meer te lezen over toonhoogte, ritme, maat en speelaanwijzingen. Het is geen gedocumenteerde bron van de lessen. Zoek je de maker, broneditie, licentie of bewerking van een muziekstuk? Die staan bij [Muziekbronnen](../music-sources/).
 
+Op 23 december 2026 is de lesinhoud achteraf vergeleken met openbare bronnen. *Open Music Theory* bevestigt de uitleg over sleutels, nootwaarden, voortekens en speelaanwijzingen. De uitleg over houding is vergeleken met [Yamaha: Piano pedagogy](https://hub.yamaha.com/music-educators/instruments/piano/piano-pedagogy-fix-basic-technique) en de voorbereiding op van blad spelen met [University of Chicago: Sight-Reading](https://music.uchicago.edu/strategies-successful-sight-reading). Dat zegt niet dat de lessen op deze bronnen zijn gebaseerd. De lesvolgorde en de scoregrenzen zijn eigen keuzes van PianoLes waarvoor geen bron is gevonden.
+
 {% include feature-banner.html theme="practice" title="Oefen zoals het bij jou past" description="Speel met vallende noten of bladmuziek. Herhaal een frase of speel het hele stuk." %}
 
 ## Oefenen en luisteren

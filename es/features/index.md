@@ -46,6 +46,8 @@ Estos estudios dan contexto a la decisión de practicar por separado qué notas 
 
 Las lecciones abordan la notación musical occidental habitual. No quedó registrada una lista de los sitios web, libros o métodos externos de piano que se utilizaron para las primeras versiones. [Open Music Theory: Fundamentals](https://viva.pressbooks.pub/openmusictheory/part/fundamentals/) es una lectura complementaria en inglés sobre altura, ritmo, métrica e indicaciones expresivas. No es una fuente documentada de las lecciones. Para saber quién creó una pieza, qué edición se usó, cuál es su licencia o cómo se adaptó, consulta [Fuentes musicales](../music-sources/).
 
+El 23 de diciembre de 2026 se comparó a posteriori el contenido de las lecciones con fuentes públicas. *Open Music Theory* confirma las explicaciones sobre claves, figuras, alteraciones e indicaciones expresivas. Los consejos de postura se compararon con [Yamaha: Piano pedagogy](https://hub.yamaha.com/music-educators/instruments/piano/piano-pedagogy-fix-basic-technique) y la preparación para la lectura a primera vista con [University of Chicago: Sight-Reading](https://music.uchicago.edu/strategies-successful-sight-reading). Esto no significa que las lecciones se basen en estas fuentes. El orden de las lecciones y los umbrales de puntuación son decisiones propias de PianoLes para las que no se encontró ninguna fuente.
+
 {% include feature-banner.html theme="practice" title="Practica a tu manera" description="Toca con notas que caen o con la partitura. Repite una frase o toca la pieza entera." %}
 
 ## Practicar y escuchar
