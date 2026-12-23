@@ -7,7 +7,7 @@ lang: de
 
 Das kannst du jetzt mit PianoLes tun.
 
-[**PianoLes starten**]({{ '/app/' | relative_url }}) · Übe ohne Installation oder füge PianoLes über den Browser zum Startbildschirm hinzu. Bleibe beim ersten Mal online, bis unter **Menü → Über PianoLes** angezeigt wird, dass du offline üben kannst. Nutze die Bildschirmtasten, das Mikrofon oder ein MIDI-Keyboard, sofern dein Browser es unterstützt.
+<a href="{{ '/app/' | relative_url }}" target="_blank" rel="noopener"><strong>PianoLes starten</strong></a> · Übe ohne Installation oder füge PianoLes über den Browser zum Startbildschirm hinzu. Bleibe beim ersten Mal online, bis unter **Menü → Über PianoLes** angezeigt wird, dass du offline üben kannst. Nutze die Bildschirmtasten, das Mikrofon oder ein MIDI-Keyboard, sofern dein Browser es unterstützt.
 
 {% include feature-banner.html theme="lessons" title="Lerne Klavier in deinem Tempo" description="Von der ersten Melodie bis zum beidhändigen Spielen und Notenlesen." %}
 
@@ -68,7 +68,7 @@ Die Lektionen behandeln die übliche westliche Notenschrift. Für die ursprüngl
 - **Übungsphrasen.** Wähle in geeigneten Stücken einen kurzen Abschnitt mit einem eigenen Übungsziel und, wo möglich, einer Hand.
 - **Bildschirmklavier.** Spiele mit mehreren Fingern gleichzeitig auf der Tastatur in der App.
 - **Mikrofon.** Lass PianoLes deinem akustischen oder digitalen Klavier zuhören. Die Erkennung ist eine Schätzung, besonders bei Akkorden.
-- **Tastenfokus.** Mit dem Tastenfokus bekommen die benötigten Bildschirmtasten mehr Platz. Auf breiten Bildschirmen liegen Tonleitern für die linke Hand vollständig links und für die rechte Hand vollständig rechts, auch mit Tastenfokus.
+- **Tastenfokus.** Mit dem Tastenfokus bekommen die benötigten Bildschirmtasten mehr Platz. Auf breiten Bildschirmen liegen Tonleitern für die linke Hand vollständig links und für die rechte Hand vollständig rechts, auch mit Tastenfokus. Auf breiten Bildschirmen bleibt die Tastatur zentriert und wächst auf bis zu 88 Klaviertasten (A0–C8).
 - **USB-MIDI.** Nutze ein Digitalpiano auf Android oder in einem Browser mit Web MIDI. PianoLes erkennt es und pausiert die Übung bei einer Unterbrechung.
 - **Einstellungsmenü.** Öffne Einstellungen und Informationen über deiner Übung. Tippe auf das Fragezeichen neben einer Einstellung, um die Erklärung zu sehen.
 - **Rundgang.** Unter **Menü → Erste Schritte mit PianoLes** erfährst du, wie du Stücke auswählst, Übungseinstellungen anpasst und deinen Fortschritt ansiehst.

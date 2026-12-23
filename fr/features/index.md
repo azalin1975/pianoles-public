@@ -7,7 +7,7 @@ lang: fr
 
 Voici ce que tu peux faire dès maintenant avec PianoLes.
 
-[**Lancer PianoLes**]({{ '/app/' | relative_url }}) · Joue sans installation ou ajoute PianoLes à ton écran d’accueil depuis ton navigateur. La première fois, reste en ligne jusqu’à ce que **Menu → À propos** indique que tu peux travailler hors ligne. Utilise les touches à l’écran, le micro ou un clavier MIDI si ton navigateur le permet.
+<a href="{{ '/app/' | relative_url }}" target="_blank" rel="noopener"><strong>Lancer PianoLes</strong></a> · Joue sans installation ou ajoute PianoLes à ton écran d’accueil depuis ton navigateur. La première fois, reste en ligne jusqu’à ce que **Menu → À propos** indique que tu peux travailler hors ligne. Utilise les touches à l’écran, le micro ou un clavier MIDI si ton navigateur le permet.
 
 {% include feature-banner.html theme="lessons" title="Apprends le piano à ton rythme" description="De ta première mélodie au jeu à deux mains et à la lecture musicale." %}
 
@@ -68,7 +68,7 @@ Les leçons portent sur la notation musicale occidentale courante. Il n’existe
 - **Phrases d’exercice.** Dans les morceaux compatibles, choisis un passage court avec un objectif précis et, si possible, une main.
 - **Clavier à l’écran.** Joue avec plusieurs doigts à la fois sur le clavier de l’application.
 - **Microphone.** Laisse PianoLes écouter ton piano acoustique ou numérique. La reconnaissance est approximative, surtout pour les accords.
-- **Focus clavier.** Le réglage de la zone de jeu agrandit les touches utiles à l’écran. Sur écran large, les gammes pour la main gauche restent entièrement à gauche et celles pour la main droite à droite, même avec la zone de jeu ciblée.
+- **Focus clavier.** Le réglage de la zone de jeu agrandit les touches utiles à l’écran. Sur écran large, les gammes pour la main gauche restent entièrement à gauche et celles pour la main droite à droite, même avec la zone de jeu ciblée. Sur les écrans larges, le clavier reste centré et peut afficher les 88 touches d’un piano (la 0 à do 8).
 - **MIDI USB.** Utilise un clavier numérique sur Android ou dans un navigateur compatible Web MIDI. PianoLes détecte le clavier et met l’exercice en pause si la connexion se coupe.
 - **Menu des réglages.** Ouvre les réglages et les informations par-dessus l’exercice. Touche le point d’interrogation à côté d’un réglage pour obtenir de l’aide.
 - **Visite guidée.** Ouvre **Menu → Commencer avec PianoLes** pour apprendre à choisir un morceau, à régler la pratique et à consulter ta progression.
