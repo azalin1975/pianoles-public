@@ -9,10 +9,6 @@ lang: nl
 
 De volgorde kan veranderen.
 
-### Gericht oefenen
-
-- Vóór het oefenen de microfoon of MIDI-verbinding testen en tonen welke noten PianoLes herkent.
-
 ### Persoonlijke begeleiding en nieuwe oefenvormen
 
 - Adaptieve oefeningen voorstellen voor meer foutpatronen, oefenfrasen en handmodi.

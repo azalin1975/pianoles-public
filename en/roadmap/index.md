@@ -9,10 +9,6 @@ lang: en
 
 Priorities may change.
 
-### Focused practice
-
-- Check the microphone or MIDI connection before practice and see which notes PianoLes recognises.
-
 ### Personal guidance and new ways to practise
 
 - Extend adaptive suggestions to more error patterns, practice phrases and hand modes.
