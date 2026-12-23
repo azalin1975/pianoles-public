@@ -319,6 +319,14 @@ button.settings-help-button:focus-visible { opacity: 1; }
 .settings-help-button .control-icon { width: 11px; height: 11px; }
 .settings-help-dialog p { margin: 0; white-space: pre-line; }
 
+#openInputCheck { width: 100%; margin-top: 6px; }
+#openInputCheck[hidden], #inputCheckRetry[hidden] { display: none; }
+.input-check-input { margin: 0; color: var(--muted); font-size: .8rem; }
+.input-check-note { min-height: 1.2em; color: var(--accent); font-size: 3.5rem; font-weight: 700; line-height: 1.2; text-align: center; }
+.input-check-notes { min-height: 1.5em; color: #f0e7ff; text-align: center; }
+#inputCheckStatus { min-height: 4.5em; }
+#inputCheckRetry { width: 100%; margin-top: 12px; }
+
 .information-dialog.compact-information {
   width: min(420px, calc(100vw - 32px));
   height: fit-content;
@@ -506,6 +514,8 @@ button.settings-help-button:focus-visible { opacity: 1; }
 }
 
 .library-row > :first-child { flex: 1; min-width: 0; }
+#passageStatus { margin: 0; color: #ffb3b9; font-size: .84rem; }
+#passageStatus:empty { display: none; }
 .library-duration { flex: none; white-space: nowrap; color: var(--muted); font-variant-numeric: tabular-nums; text-align: right; }
 .library-check { flex: none; width: 1em; display: grid; place-items: center; }
 .local-music-row { display: flex; align-items: stretch; gap: 5px; margin-bottom: 5px; }

@@ -6,13 +6,13 @@
   <meta name="theme-color" content="#101118">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'">
   <link rel="preload" href="intro/fingers.webp" as="image">
-  <meta name="pianoles-updated" content="23-12-2026 10:05:07">
+  <meta name="pianoles-updated" content="23-12-2026 13:58:09">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icon-192.png">
   <link rel="icon" href="icon-192.png">
   <title>PianoLes</title>
-  <link rel="stylesheet" href="style.css?v=983d87ec4951a668">
-  <script defer src="app.min.js?v=f27bbffecc961c15"></script>
+  <link rel="stylesheet" href="style.css?v=e12c590542c30a5e">
+  <script defer src="app.min.js?v=e8c38369b2b5488b"></script>
 </head>
 <body>
   <!-- Font Awesome Free 7.3.1 icons by Fonticons, Inc. (CC BY 4.0). See README.md. -->
@@ -147,6 +147,7 @@
             <button id="midiInput" type="button" aria-pressed="false"><svg class="control-icon" aria-hidden="true"><use href="#icon-keyboard"/></svg><span data-message="midi"></span></button>
           </div>
           <p id="midiAvailability" class="hint" role="status" hidden></p>
+          <button id="openInputCheck" type="button" aria-haspopup="dialog" aria-controls="inputCheck" data-message="input_check"></button>
         </div>
         <div class="song-control practice-input">
           <div class="settings-help-inline">
@@ -264,6 +265,17 @@
     <div class="information-content"><p id="settingsHelpText"></p></div>
     <form method="dialog"><button type="submit" autofocus data-message="close"></button></form>
   </dialog>
+  <dialog id="inputCheck" class="information-dialog compact-information input-check" aria-labelledby="inputCheckTitle">
+    <h2 id="inputCheckTitle" data-message="input_check"></h2>
+    <div class="information-content">
+      <p id="inputCheckInput" class="input-check-input"></p>
+      <p id="inputCheckNote" class="input-check-note" aria-hidden="true"></p>
+      <p id="inputCheckNotes" class="input-check-notes" aria-live="polite"></p>
+      <p id="inputCheckStatus" role="status"></p>
+      <button id="inputCheckRetry" type="button" data-message="try_again" hidden></button>
+    </div>
+    <form method="dialog"><button id="inputCheckClose" type="submit" autofocus data-message="close"></button></form>
+  </dialog>
   <dialog id="languageDialog" class="information-dialog compact-information" aria-labelledby="languageTitle">
     <h2 id="languageTitle" data-message="language"></h2>
     <div class="language-options">
@@ -301,6 +313,17 @@
         <option value="both" data-message="both_hands"></option>
       </select>
     </label>
+    <div id="passageControls" class="passage-controls" hidden>
+      <div class="practice-columns">
+        <label class="song-control" for="passageFirst"><span data-message="passage_first"></span><select id="passageFirst"></select></label>
+        <label class="song-control" for="passageLast"><span data-message="passage_last"></span><select id="passageLast"></select></label>
+      </div>
+      <label class="note-label-control">
+        <input id="passageRepeat" type="checkbox" role="switch" checked autocomplete="off">
+        <span class="switch-track" aria-hidden="true"></span><span data-message="passage_repeat"></span>
+      </label>
+      <p id="passageStatus" role="status"></p>
+    </div>
     <label class="note-label-control" id="phraseFingeringControl" hidden>
       <input id="phraseFingering" type="checkbox" role="switch" autocomplete="off">
       <span class="switch-track" aria-hidden="true"></span><span data-message="fingering_practice"></span>
