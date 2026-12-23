@@ -15,6 +15,8 @@ Priorities may change.
 - Record which aids were on during each attempt, such as note names or falling notes, and add tempo steps from 60% to 90%.
 - Offer a daily practice session of about five minutes that alternates earlier, difficult and new passages and ends with a short review.
 - Reduce help step by step in familiar passages, ending with an attempt without help, and let learners turn cues back on.
+- Offer follow-up lessons on rhythm and sound: sixteenth notes and triplets, 6/8, upbeats and syncopation, the right pedal, and bringing out the melody.
+- Offer two separate lessons on practising well: looking through a piece before playing, and practising with a plan.
 - Review existing fingering suggestions for playability and teaching value, by practice part and hand.
 
 ### Further development

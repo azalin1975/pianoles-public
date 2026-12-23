@@ -15,6 +15,8 @@ L’ordre des priorités peut évoluer.
 - Enregistrer pour chaque essai les aides activées, comme le nom des notes ou les notes qui tombent, et ajouter des paliers de tempo de 60 % à 90 %.
 - Proposer une séance quotidienne d’environ cinq minutes qui alterne passages déjà travaillés, difficiles et nouveaux, et se termine par un court bilan.
 - Réduire les aides étape par étape dans les passages familiers, jusqu’à un essai sans aide, et permettre de réactiver les indications.
+- Proposer de nouvelles leçons sur le rythme et la sonorité : doubles croches et triolets, mesure à 6/8, levée et syncope, pédale de droite et mise en valeur de la mélodie.
+- Proposer deux leçons indépendantes pour mieux travailler : observer un morceau avant de jouer et suivre un plan de travail.
 - Évaluer la facilité d’exécution et la valeur pédagogique des doigtés existants, par partie et par main.
 
 ### Approfondissement

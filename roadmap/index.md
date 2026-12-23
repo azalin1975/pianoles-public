@@ -15,6 +15,8 @@ De volgorde kan veranderen.
 - Per poging vastleggen welke hulp aanstond, zoals nootnamen of vallende noten, en tempostappen van 60% tot 90% toevoegen.
 - Een dagelijks oefenblokje van ongeveer vijf minuten aanbieden dat eerder geoefende, lastige en nieuwe passages afwisselt en eindigt met een korte terugblik.
 - Bij bekende passages stap voor stap minder hulp geven, met als afsluiting een poging zonder hulp en een optie om aanwijzingen weer aan te zetten.
+- Vervolglessen over ritme en klank aanbieden: zestienden en triolen, 6/8, opmaat en syncope, het rechterpedaal, en de melodie laten uitkomen.
+- Twee losse lessen over slim oefenen aanbieden: een stuk vooraf bekijken en oefenen met een plan.
 - De bestaande vingerzettingsvoorstellen per oefenpartij en hand beoordelen op speelbaarheid en leerwaarde.
 
 ### Verdieping

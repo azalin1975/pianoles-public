@@ -15,6 +15,8 @@ El orden puede cambiar.
 - Registrar en cada intento qué ayudas estaban activadas, como los nombres de las notas o las notas que caen, y añadir pasos de tempo del 60 % al 90 %.
 - Ofrecer una sesión diaria de unos cinco minutos que alterne pasajes ya practicados, difíciles y nuevos y termine con un breve repaso.
 - Reducir las ayudas paso a paso en los pasajes conocidos, hasta un intento sin ayuda, y permitir volver a activar las indicaciones.
+- Ofrecer nuevas lecciones de ritmo y sonido: semicorcheas y tresillos, compás de 6/8, anacrusa y síncopa, el pedal derecho y cómo destacar la melodía.
+- Ofrecer dos lecciones independientes para practicar mejor: observar una pieza antes de tocarla y practicar con un plan.
 - Evaluar la facilidad de ejecución y el valor didáctico de las digitaciones existentes, por parte y mano.
 
 ### Profundización

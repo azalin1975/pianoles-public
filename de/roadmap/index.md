@@ -15,6 +15,8 @@ Die Reihenfolge kann sich ändern.
 - Für jeden Versuch festhalten, welche Hilfen eingeschaltet waren, etwa Notennamen oder fallende Noten, und Tempostufen von 60 % bis 90 % ergänzen.
 - Eine tägliche Übung von etwa fünf Minuten anbieten, die früher geübte, schwierige und neue Passagen abwechselt und mit einem kurzen Rückblick endet.
 - Hilfen in vertrauten Passagen Schritt für Schritt reduzieren, mit einem Versuch ohne Hilfe zum Abschluss. Hinweise lassen sich jederzeit wieder einschalten.
+- Weiterführende Lektionen zu Rhythmus und Klang anbieten: Sechzehntel und Triolen, 6/8-Takt, Auftakt und Synkopen, das rechte Pedal und das Hervorheben der Melodie.
+- Zwei eigenständige Lektionen zum sinnvollen Üben anbieten: ein Stück vor dem Spielen ansehen und mit einem Plan üben.
 - Die vorhandenen Fingersatzvorschläge je Übungsstimme und Hand auf Spielbarkeit und pädagogischen Nutzen prüfen.
 
 ### Vertiefung
