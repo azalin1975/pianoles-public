@@ -66,6 +66,7 @@ De lessen behandelen gangbare westerse muzieknotatie. Voor de oorspronkelijke le
 
 - **Handkeuze.** Oefen één hand, twee handen of alle noten, afhankelijk van het stuk.
 - **Oefenfrasen.** Kies bij geschikte stukken een kort fragment met een eigen oefendoel en waar mogelijk een hand.
+- **Eigen fragment.** Kies bij elk catalogusstuk zelf de eerste en laatste maat. PianoLes herhaalt het fragment tot je pauzeert en toont de score van de vorige ronde.
 - **Schermklavier.** Speel met meerdere vingers tegelijk op het toetsenbord in de app.
 - **Microfoon.** Laat PianoLes luisteren naar je akoestische of digitale piano. Herkenning is een schatting, vooral bij akkoorden.
 - **Toetsfocus.** Met toetsfocus krijgen de benodigde schermtoetsen meer ruimte. Op brede schermen staan linkerhandtoonladders volledig links en rechterhandtoonladders volledig rechts, ook met toetsfocus. Op brede schermen staat het klavier in het midden. Het groeit mee tot de 88 toetsen van een piano (A0–C8).

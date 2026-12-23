@@ -66,6 +66,7 @@ The lessons cover standard Western music notation. No list of websites, textbook
 
 - **Hand selection.** Practise one hand, both hands or all notes, depending on the piece.
 - **Practice phrases.** In supported pieces, select a short passage with a specific goal and, where available, a hand.
+- **Your own passage.** Choose the first and last bar in any catalogue piece. PianoLes repeats the passage until you pause and shows the score of the previous round.
 - **Screen keyboard.** Play with several fingers at once on the app’s keyboard.
 - **Microphone.** Let PianoLes listen to your acoustic or digital piano. Recognition is approximate, especially for chords.
 - **Keyboard focus.** Keyboard focus gives the required on-screen keys more space. On wide screens, left-hand scales stay entirely on the left and right-hand scales stay entirely on the right, including with keyboard focus. On wide screens the keyboard stays centered and expands up to the 88 keys of a piano (A0–C8).

@@ -66,6 +66,7 @@ Las lecciones abordan la notación musical occidental habitual. No quedó regist
 
 - **Selección de manos.** Practica con una mano, con ambas o con todas las notas, según la pieza.
 - **Frases de práctica.** En las piezas compatibles, elige un fragmento corto con un objetivo concreto y, cuando sea posible, una mano.
+- **Tu propio fragmento.** Elige el primer y el último compás en cualquier pieza del catálogo. PianoLes repite el fragmento hasta que pauses y muestra la puntuación de la ronda anterior.
 - **Teclado en pantalla.** Toca con varios dedos a la vez en el teclado de la aplicación.
 - **Micrófono.** Deja que PianoLes escuche tu piano acústico o digital. El reconocimiento es aproximado, sobre todo con acordes.
 - **Enfoque del teclado.** El enfoque del teclado da más espacio a las teclas de práctica en pantalla. En pantallas anchas, las escalas de mano izquierda quedan enteramente a la izquierda y las de mano derecha a la derecha, incluso con el enfoque del teclado. En pantallas anchas, el teclado se mantiene centrado y se amplía hasta las 88 teclas de un piano (la 0 a do 8).

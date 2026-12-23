@@ -11,8 +11,6 @@ El orden puede cambiar.
 
 ### Práctica específica
 
-- Elegir el compás inicial y final sin perder la configuración de manos.
-- Repetir automáticamente un fragmento seleccionado.
 - Comprobar el micrófono o la conexión MIDI antes de practicar y mostrar qué notas reconoce PianoLes.
 
 ### Orientación personal y nuevas formas de practicar
@@ -45,6 +43,7 @@ El orden puede cambiar.
 
 ## Realizado
 
+- Elegir el primer y el último compás en cualquier pieza del catálogo y repetir ese fragmento automáticamente, sin perder la configuración de manos.
 - En PianoLes 0.27.3 para Google Play, R8 redujo el tamaño del código ejecutable de Android (DEX) un 34,5 % respecto a la versión 0.27.2. R8 también acorta los nombres internos. El archivo de correspondencias permite a los desarrolladores recuperar los nombres originales en los informes de fallos.
 - PianoLes 0.27.2 está disponible en Google Play.
 - ¿Quieres pasar del APK instalado por separado a la versión de Google Play? Crea una copia de seguridad en **Datos de práctica → Exportar** y comprueba que el archivo JSON se haya guardado fuera de la aplicación. Solo entonces desinstala PianoLes e instala la aplicación desde Google Play. Selecciona la copia en **Datos de práctica → Elegir un archivo para importar** y pulsa **Importar**.
