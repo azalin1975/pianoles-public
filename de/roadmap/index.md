@@ -12,7 +12,9 @@ Die Reihenfolge kann sich ändern.
 ### Persönliche Begleitung und neue Übungsformen
 
 - Adaptive Vorschläge auf weitere Fehlermuster, Übungsphrasen und Handeinstellungen ausweiten.
-- Eine tägliche Fünf-Minuten-Übung mit einem Ziel und einem kurzen Rückblick anbieten.
+- Für jeden Versuch festhalten, welche Hilfen eingeschaltet waren, etwa Notennamen oder fallende Noten, und Tempostufen von 60 % bis 90 % ergänzen.
+- Eine tägliche Übung von etwa fünf Minuten anbieten, die früher geübte, schwierige und neue Passagen abwechselt und mit einem kurzen Rückblick endet.
+- Hilfen in vertrauten Passagen Schritt für Schritt reduzieren, mit einem Versuch ohne Hilfe zum Abschluss. Hinweise lassen sich jederzeit wieder einschalten.
 - Die vorhandenen Fingersatzvorschläge je Übungsstimme und Hand auf Spielbarkeit und pädagogischen Nutzen prüfen.
 
 ### Vertiefung
@@ -21,10 +23,8 @@ Die Reihenfolge kann sich ändern.
 - Einen freiwilligen Einstiegstest für Notengenauigkeit, Rhythmus und Koordination beider Hände anbieten.
 - Die Schwellenwerte für das Spielniveau mit echten Übungsverläufen und verschiedenen Eingabemethoden kalibrieren.
 - Das Tempo nach mehreren gelungenen Wiederholungen auf Wunsch automatisch erhöhen und das Zurückschalten ermöglichen.
-- Bereits beherrschte Passagen nach einigen Tagen erneut anbieten, um zu sehen, was im Gedächtnis geblieben ist.
 - Benachbarte Abschnitte gemeinsam üben und dabei auf den Übergang achten.
 - Aus wiederkehrenden Fehlern kurze, gezielte Übungen machen.
-- Hinweise in vertrauten Passagen schrittweise reduzieren und jederzeit wieder einschaltbar machen.
 - Eigenständige Übungen für Blattspiel, Rhythmus, Gehörbildung, weitere Tonleitern und Arpeggien anbieten.
 
 ### Android-Wartung

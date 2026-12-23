@@ -12,7 +12,9 @@ De volgorde kan veranderen.
 ### Persoonlijke begeleiding en nieuwe oefenvormen
 
 - Adaptieve oefeningen voorstellen voor meer foutpatronen, oefenfrasen en handmodi.
-- Een dagelijks oefenblokje van vijf minuten aanbieden met één doel en een korte terugblik.
+- Per poging vastleggen welke hulp aanstond, zoals nootnamen of vallende noten, en tempostappen van 60% tot 90% toevoegen.
+- Een dagelijks oefenblokje van ongeveer vijf minuten aanbieden dat eerder geoefende, lastige en nieuwe passages afwisselt en eindigt met een korte terugblik.
+- Bij bekende passages stap voor stap minder hulp geven, met als afsluiting een poging zonder hulp en een optie om aanwijzingen weer aan te zetten.
 - De bestaande vingerzettingsvoorstellen per oefenpartij en hand beoordelen op speelbaarheid en leerwaarde.
 
 ### Verdieping
@@ -21,10 +23,8 @@ De volgorde kan veranderen.
 - Een optionele nulmeting aanbieden voor nootnauwkeurigheid, ritme en tweehandscoördinatie.
 - Kalibreer de drempels voor de speelniveaukaart met echte oefenhistorieën en verschillende invoermethoden.
 - Het tempo optioneel automatisch verhogen na meerdere geslaagde herhalingen, met de mogelijkheid terug te schakelen.
-- Beheerste passages na een paar dagen opnieuw aanbieden om te zien wat is blijven hangen.
 - Aangrenzende fragmenten samen oefenen, met aandacht voor de overgang.
 - Van terugkerende foutpatronen korte, gerichte oefeningen maken.
-- Bij bekende passages geleidelijk minder aanwijzingen geven, met een optie om ze weer aan te zetten.
 - Losse oefeningen aanbieden voor van blad spelen, ritme, gehoortraining, meer toonladders en arpeggio’s.
 
 ### Android-onderhoud

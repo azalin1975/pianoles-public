@@ -12,7 +12,9 @@ L’ordre des priorités peut évoluer.
 ### Accompagnement personnalisé et nouvelles façons de pratiquer
 
 - Étendre les suggestions adaptatives à d’autres erreurs récurrentes, phrases musicales et configurations des mains.
-- Proposer une séance quotidienne de cinq minutes avec un objectif et un court bilan.
+- Enregistrer pour chaque essai les aides activées, comme le nom des notes ou les notes qui tombent, et ajouter des paliers de tempo de 60 % à 90 %.
+- Proposer une séance quotidienne d’environ cinq minutes qui alterne passages déjà travaillés, difficiles et nouveaux, et se termine par un court bilan.
+- Réduire les aides étape par étape dans les passages familiers, jusqu’à un essai sans aide, et permettre de réactiver les indications.
 - Évaluer la facilité d’exécution et la valeur pédagogique des doigtés existants, par partie et par main.
 
 ### Approfondissement
@@ -21,10 +23,8 @@ L’ordre des priorités peut évoluer.
 - Proposer une évaluation initiale facultative de la précision des notes, du rythme et de la coordination à deux mains.
 - Calibrer les seuils du niveau de jeu à partir de véritables historiques et de différents modes de saisie.
 - Permettre au tempo d’augmenter automatiquement après plusieurs répétitions réussies, avec la possibilité de revenir au tempo précédent.
-- Reproposer les passages maîtrisés quelques jours plus tard pour vérifier ce qui a été retenu.
 - Travailler ensemble des passages voisins en prêtant attention à la transition.
 - Transformer les erreurs récurrentes en exercices courts et ciblés.
-- Réduire progressivement les indications dans les passages familiers et permettre de les réactiver.
 - Proposer des exercices de lecture à vue, de rythme, de formation de l’oreille, d’autres gammes et des arpèges.
 
 ### Maintenance Android
