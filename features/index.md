@@ -7,7 +7,7 @@ lang: nl
 
 Dit kun je nu met PianoLes doen.
 
-[**Start PianoLes**]({{ '/app/' | relative_url }}) · Oefen zonder installatie. Je kunt PianoLes ook via je browser op je beginscherm zetten. Laat de app de eerste keer online open tot je in **Menu → Over** ziet dat offline oefenen beschikbaar is. Gebruik de schermtoetsen, de microfoon of een MIDI-klavier als je browser dat ondersteunt.
+<a href="{{ '/app/' | relative_url }}" target="_blank" rel="noopener"><strong>Start PianoLes</strong></a> · Oefen zonder installatie. Je kunt PianoLes ook via je browser op je beginscherm zetten. Laat de app de eerste keer online open tot je in **Menu → Over** ziet dat offline oefenen beschikbaar is. Gebruik de schermtoetsen, de microfoon of een MIDI-klavier als je browser dat ondersteunt.
 
 {% include feature-banner.html theme="lessons" title="Leer pianospelen op je eigen tempo" description="Van je eerste melodie tot spelen met twee handen en muziek lezen." %}
 
@@ -68,7 +68,7 @@ De lessen behandelen gangbare westerse muzieknotatie. Voor de oorspronkelijke le
 - **Oefenfrasen.** Kies bij geschikte stukken een kort fragment met een eigen oefendoel en waar mogelijk een hand.
 - **Schermklavier.** Speel met meerdere vingers tegelijk op het toetsenbord in de app.
 - **Microfoon.** Laat PianoLes luisteren naar je akoestische of digitale piano. Herkenning is een schatting, vooral bij akkoorden.
-- **Toetsfocus.** Met toetsfocus krijgen de benodigde schermtoetsen meer ruimte. Op brede schermen staan linkerhandtoonladders volledig links en rechterhandtoonladders volledig rechts, ook met toetsfocus.
+- **Toetsfocus.** Met toetsfocus krijgen de benodigde schermtoetsen meer ruimte. Op brede schermen staan linkerhandtoonladders volledig links en rechterhandtoonladders volledig rechts, ook met toetsfocus. Op brede schermen staat het klavier in het midden. Het groeit mee tot de 88 toetsen van een piano (A0–C8).
 - **USB-MIDI.** Gebruik een digitaal klavier op Android of in een browser met Web MIDI. PianoLes herkent het klavier en pauzeert de oefening als de verbinding wegvalt.
 - **Instellingenmenu.** Open instellingen en informatie boven je oefening. Tik op het vraagteken bij een instelling voor uitleg.
 - **Rondleiding.** Bekijk via **Menu → Wegwijs in PianoLes** hoe je een stuk kiest, de oefeninstellingen aanpast en je voortgang terugziet.

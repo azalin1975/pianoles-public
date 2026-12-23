@@ -9,6 +9,7 @@ Alle in der Projektgeschichte dokumentierten Versionen, einschließlich Test- un
 
 | Version | Abgeschlossene Änderungen |
 | --- | --- |
+| 0.27.5 | Auf breiten Bildschirmen bleibt die Tastatur zentriert und wächst auf bis zu 88 Tasten (A0–C8). Tasten außerhalb dieses Bereichs erscheinen nur, wenn das Stück sie erfordert. Die Quellen- und Lizenzangaben zur Musik sind jetzt verständlicher. |
 | 0.27.4 | Spielst du eine Note im richtigen Moment, leuchtet sie in beiden Ansichten golden. Das Leuchten erlischt, sobald du die Taste loslässt oder die Note endet. Der goldene Hinweis auf die nächste Taste entfällt. |
 | 0.27.3 | Die Android-Version für Google Play enthält weniger ausführbaren Code. R8 entfernt ungenutzten Code und kürzt interne Namen. Bei jedem Build wird geprüft, ob Noten, Übersetzungen und Unterrichtsdateien unverändert enthalten sind. |
 | 0.27.2 | In **La Campanella** berücksichtigt das Metronom jetzt die Achtelpause am Anfang. In acht weiteren Stücken entfallen zusätzliche Klicks an neun Übergängen. In **Arietta** erklingt das fehlende B jetzt in beiden Durchgängen. |

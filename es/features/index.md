@@ -7,7 +7,7 @@ lang: es
 
 Esto es lo que ya puedes hacer con PianoLes.
 
-[**Abrir PianoLes**]({{ '/app/' | relative_url }}) · Practica sin instalar nada o añade PianoLes a la pantalla de inicio desde el navegador. La primera vez, mantén la conexión hasta que **Menú → Acerca de** indique que puedes practicar sin conexión. Usa las teclas en pantalla, el micrófono o un teclado MIDI si tu navegador lo admite.
+<a href="{{ '/app/' | relative_url }}" target="_blank" rel="noopener"><strong>Abrir PianoLes</strong></a> · Practica sin instalar nada o añade PianoLes a la pantalla de inicio desde el navegador. La primera vez, mantén la conexión hasta que **Menú → Acerca de** indique que puedes practicar sin conexión. Usa las teclas en pantalla, el micrófono o un teclado MIDI si tu navegador lo admite.
 
 {% include feature-banner.html theme="lessons" title="Aprende piano a tu ritmo" description="Desde tu primera melodía hasta tocar con ambas manos y leer música." %}
 
@@ -68,7 +68,7 @@ Las lecciones abordan la notación musical occidental habitual. No quedó regist
 - **Frases de práctica.** En las piezas compatibles, elige un fragmento corto con un objetivo concreto y, cuando sea posible, una mano.
 - **Teclado en pantalla.** Toca con varios dedos a la vez en el teclado de la aplicación.
 - **Micrófono.** Deja que PianoLes escuche tu piano acústico o digital. El reconocimiento es aproximado, sobre todo con acordes.
-- **Enfoque del teclado.** El enfoque del teclado da más espacio a las teclas de práctica en pantalla. En pantallas anchas, las escalas de mano izquierda quedan enteramente a la izquierda y las de mano derecha a la derecha, incluso con el enfoque del teclado.
+- **Enfoque del teclado.** El enfoque del teclado da más espacio a las teclas de práctica en pantalla. En pantallas anchas, las escalas de mano izquierda quedan enteramente a la izquierda y las de mano derecha a la derecha, incluso con el enfoque del teclado. En pantallas anchas, el teclado se mantiene centrado y se amplía hasta las 88 teclas de un piano (la 0 a do 8).
 - **MIDI por USB.** Usa un teclado digital en Android o en un navegador con Web MIDI. PianoLes detecta el teclado y pausa la práctica si se desconecta.
 - **Menú de ajustes.** Abre los ajustes y la información sin salir del ejercicio. Toca el signo de interrogación junto a un ajuste para ver su explicación.
 - **Recorrido.** Abre **Menú → Comenzar con PianoLes** para aprender a elegir una pieza, ajustar la práctica y consultar tu progreso.
