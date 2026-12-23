@@ -11,7 +11,8 @@
     <h1>{{ copy.title }}<br><em>{{ copy.emphasis }}</em></h1>
     <p>{{ copy.intro }}</p>
     <div class="actions">
-      <a class="action" href="#demo">{{ copy.explore }} <span aria-hidden="true">↓</span></a>
+      <a class="action" href="{{ '/app/' | relative_url }}">{{ copy.start }} <span aria-hidden="true">→</span></a>
+      <a href="#demo">{{ copy.explore }} ↓</a>
       <a href="#test">{{ copy.join }} →</a>
     </div>
     <ul class="facts">

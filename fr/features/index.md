@@ -7,6 +7,8 @@ lang: fr
 
 Voici ce que tu peux faire dès maintenant avec PianoLes.
 
+[**Lancer PianoLes**]({{ '/app/' | relative_url }}) · Joue sans installation ou ajoute PianoLes à ton écran d’accueil depuis ton navigateur. La première fois, reste en ligne jusqu’à ce que **Menu → À propos** indique que tu peux travailler hors ligne. Utilise les touches à l’écran, le micro ou un clavier MIDI si ton navigateur le permet.
+
 {% include feature-banner.html theme="lessons" title="Apprends le piano à ton rythme" description="De ta première mélodie au jeu à deux mains et à la lecture musicale." %}
 
 ## Leçons de piano
@@ -48,7 +50,7 @@ Les leçons portent sur la notation musicale occidentale courante. Il n’existe
 
 ## Pratiquer et écouter
 
-- **Catalogue musical.** Choisis parmi 71 morceaux sur cinq niveaux. Recherche par titre ou compositeur et écoute l’interprétation.
+- **Catalogue musical.** Choisis parmi 77 morceaux sur cinq niveaux. Recherche par titre ou compositeur et écoute l’interprétation.
 - **Gammes.** Sous **Débutant**, travaille les gammes de do majeur, de sol majeur et de fa majeur sur une octave, en montant et en descendant, une main à la fois.
 - **Difficulté.** Commence par une mélodie connue ou une gamme. Le classement tient compte du rythme, des sauts et de la coordination des mains au tempo d’origine. La partie complète dans **Toutes les notes** peut être plus exigeante.
 - **Morceaux originaux.** Le niveau **Facile** comprend six courtes compositions originales de PianoLes pour une main, chacune avec deux phrases de travail et un doigté facultatif.

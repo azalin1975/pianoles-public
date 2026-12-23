@@ -7,6 +7,8 @@ lang: en
 
 Here’s what you can do with PianoLes today.
 
+[**Start PianoLes**]({{ '/app/' | relative_url }}) · Practise without installing anything, or add PianoLes to your home screen from your browser. The first time, stay online until **Menu → About** shows that offline practice is available. Use the on-screen keys, microphone or a MIDI keyboard if your browser supports it.
+
 {% include feature-banner.html theme="lessons" title="Learn piano at your own pace" description="Go from your first melody to playing with both hands and reading music." %}
 
 ## Piano lessons
@@ -48,7 +50,7 @@ The lessons cover standard Western music notation. No list of websites, textbook
 
 ## Practise and listen
 
-- **Music catalog.** Choose from 71 pieces across five levels. Search by title or composer and listen to a performance.
+- **Music catalog.** Choose from 77 pieces across five levels. Search by title or composer and listen to a performance.
 - **Scales.** Under **Beginner**, practise one octave of C major, G major and F major up and down, one hand at a time.
 - **Difficulty.** Start with a familiar melody or scale. Catalog levels reflect rhythm, leaps and hand coordination at the original tempo. The full part in **All notes** may be more demanding.
 - **Original pieces.** **Easy** includes six short original PianoLes pieces for one hand, each with two practice phrases and optional fingering.
