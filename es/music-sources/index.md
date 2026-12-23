@@ -12,7 +12,7 @@ lang: es
 <h3>Términos de licencia</h3>
 <p><strong>CC BY y CC BY-SA.</strong> Se permite el uso comercial en los términos de la versión indicada. Conserva el nombre del autor, la fuente, la licencia y los avisos de derechos existentes e indica la adaptación. Los datos de notas derivados de fuentes BY-SA se ofrecen bajo la misma licencia o una licencia compatible autorizada, sin restricciones adicionales de reutilización. Cada pieza indica la licencia de su fuente. <a target="_blank" rel="noopener noreferrer" href="https://www.mutopiaproject.org/legal.html">Fuente y condiciones</a></p>
 <p><strong>Dominio público y CC0.</strong> La fuente identifica el trabajo como dominio público o ofrece su propia contribución en virtud de CC0. La fuente, creador y adaptación siguen figurando aquí. El estatus original puede variar por país. <a target="_blank" rel="noopener noreferrer" href="https://creativecommons.org/publicdomain/zero/1.0/">Fuente y condiciones</a></p>
-<p>Las licencias musicales se aplican a los datos musicales correspondientes. No autorizan la reutilización del código de la aplicación.</p>
+<p>Las licencias musicales se aplican a los datos musicales correspondientes. El código propio de PianoLes se publica bajo la Licencia Pública General de GNU, versión 3 (GPL-3.0).</p>
 <h3>Principiante</h3>
 <p data-song-id="c-major-scale-right"><strong>Escala de do mayor · mano derecha · PianoLes</strong> — Ejercicio original de PianoLes de una octava a 60 pulsos por minuto.</p>
 <p data-song-id="c-major-scale-left"><strong>Escala de do mayor · mano izquierda · PianoLes</strong> — Ejercicio original de PianoLes de una octava a 60 pulsos por minuto.</p>

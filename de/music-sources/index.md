@@ -12,7 +12,7 @@ lang: de
 <h3>Lizenzbedingungen</h3>
 <p><strong>CC BY und CC BY-SA.</strong> Die kommerzielle Nutzung ist nach den Bedingungen der angegebenen Lizenzversion erlaubt. Nenne Urheber, Quelle und Lizenz, erhalte vorhandene Rechtehinweise und kennzeichne die Bearbeitung. Aus BY-SA-Quellen abgeleitete Notendaten werden unter derselben oder einer zulässigen kompatiblen Lizenz ohne zusätzliche Einschränkungen der Weiterverwendung angeboten. Die Lizenz der Quelle steht beim jeweiligen Stück. <a target="_blank" rel="noopener noreferrer" href="https://www.mutopiaproject.org/legal.html">Quelle und Bedingungen</a></p>
 <p><strong>Gemeinfrei und CC0.</strong> Die Quelle identifiziert das Werk als gemeinfrei oder bietet einen eigenen Beitrag unter CC0 an. Quelle, Urheber und Adaption bleiben hier aufgeführt. Der ursprüngliche Status kann je nach Land variieren. <a target="_blank" rel="noopener noreferrer" href="https://creativecommons.org/publicdomain/zero/1.0/">Quelle und Bedingungen</a></p>
-<p>Die Musiklizenzen gelten für die jeweiligen Musikdaten. Sie erlauben keine Wiederverwendung des App-Codes.</p>
+<p>Die Musiklizenzen gelten für die jeweiligen Musikdaten. Der eigene Code von PianoLes steht unter der GNU General Public License Version 3 (GPL-3.0).</p>
 <h3>Anfänger</h3>
 <p data-song-id="c-major-scale-right"><strong>C-Dur-Tonleiter · rechte Hand · PianoLes</strong> — Eigene PianoLes-Übung über eine Oktave bei 60 Schlägen pro Minute.</p>
 <p data-song-id="c-major-scale-left"><strong>C-Dur-Tonleiter · linke Hand · PianoLes</strong> — Eigene PianoLes-Übung über eine Oktave bei 60 Schlägen pro Minute.</p>

@@ -12,7 +12,7 @@ lang: fr
 <h3>Conditions de licence</h3>
 <p><strong>CC BY et CC BY-SA.</strong> L’utilisation commerciale est autorisée aux conditions de la version indiquée. Conservez les mentions d’auteur, de source, de licence et de droits existantes, et signalez l’adaptation. Les données de notes dérivées de sources BY-SA sont proposées sous la même licence ou une licence compatible autorisée, sans restriction supplémentaire de réutilisation. La licence de la source est précisée pour chaque morceau. <a target="_blank" rel="noopener noreferrer" href="https://www.mutopiaproject.org/legal.html">Source et conditions</a></p>
 <p><strong>Domaine public et CC0.</strong> La source identifie l'œuvre comme domaine public ou offre sa propre contribution en vertu de CC0. La source, le créateur et l'adaptation restent énumérés ici. Le statut original peut varier selon le pays. <a target="_blank" rel="noopener noreferrer" href="https://creativecommons.org/publicdomain/zero/1.0/">Source et conditions</a></p>
-<p>Les licences musicales couvrent les données musicales concernées. Elles n’autorisent pas la réutilisation du code de l’appli.</p>
+<p>Les licences musicales couvrent les données musicales concernées. Le code propre à PianoLes est publié sous la licence publique générale GNU version 3 (GPL-3.0).</p>
 <h3>Débutant</h3>
 <p data-song-id="c-major-scale-right"><strong>Gamme de do majeur · main droite · PianoLes</strong> — Exercice original de PianoLes sur une octave à 60 pulsations par minute.</p>
 <p data-song-id="c-major-scale-left"><strong>Gamme de do majeur · main gauche · PianoLes</strong> — Exercice original de PianoLes sur une octave à 60 pulsations par minute.</p>

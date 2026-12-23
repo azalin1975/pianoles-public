@@ -12,7 +12,7 @@ lang: en
 <h3>Licence terms</h3>
 <p><strong>CC BY and CC BY-SA.</strong> Commercial use is allowed under the terms of the licence version listed. Keep the credits for the creator and source, the licence and any existing rights notices, and describe the changes. Note data adapted from BY-SA sources is available under the same licence or a permitted compatible licence, with no extra restrictions on reuse. Each piece lists its source licence. <a target="_blank" rel="noopener noreferrer" href="https://www.mutopiaproject.org/legal.html">Source and terms</a></p>
 <p><strong>Public domain and CC0.</strong> The source identifies the work as public domain or offers its own contribution under CC0. The source, creator and adaptation remain listed here. The original status may vary by country. <a target="_blank" rel="noopener noreferrer" href="https://creativecommons.org/publicdomain/zero/1.0/">Source and terms</a></p>
-<p>Music licences cover the respective music data. They do not grant rights to reuse the app code.</p>
+<p>Music licences cover the respective music data. PianoLes’s own code is licensed under the GNU General Public License version 3 (GPL-3.0).</p>
 <h3>Beginner</h3>
 <p data-song-id="c-major-scale-right"><strong>C major scale · right hand · PianoLes</strong> — Original PianoLes exercise over one octave at 60 beats per minute.</p>
 <p data-song-id="c-major-scale-left"><strong>C major scale · left hand · PianoLes</strong> — Original PianoLes exercise over one octave at 60 beats per minute.</p>
