@@ -3,7 +3,8 @@ nl:
   links: ["Home", "Functies", "Roadmap", "Versiegeschiedenis", "Muziekbronnen", "Privacy"]
   menu: "Menu"
   language: "Taalkeuze"
-  platform: "PianoLes voor Android"
+  platform: "PianoLes voor Android en web"
+  start: "Start PianoLes"
   title: "Speel piano"
   emphasis: "op je eigen tempo."
   intro: "Leer je eerste melodie of oefen een lastig stukje uit je favoriete werk. PianoLes luistert mee en laat zien welke noten je raakt en hoe je in de maat speelt."
@@ -45,7 +46,8 @@ en:
   links: ["Home", "Features", "Roadmap", "Version history", "Music sources", "Privacy"]
   menu: "Menu"
   language: "Language"
-  platform: "PianoLes for Android"
+  platform: "PianoLes for Android and the web"
+  start: "Start PianoLes"
   title: "Play piano"
   emphasis: "at your own pace."
   intro: "Learn your first tune or practise a tricky passage in a favourite piece. PianoLes listens as you play and shows which notes you hit and how closely you follow the beat."
@@ -87,7 +89,8 @@ de:
   links: ["Startseite", "Funktionen", "Roadmap", "Versionsgeschichte", "Musikquellen", "Datenschutz"]
   menu: "Menü"
   language: "Sprachauswahl"
-  platform: "PianoLes für Android"
+  platform: "PianoLes für Android und im Web"
+  start: "PianoLes starten"
   title: "Spiel Klavier"
   emphasis: "in deinem Tempo."
   intro: "Lerne deine erste Melodie oder übe eine knifflige Stelle in deinem Lieblingsstück. PianoLes hört zu und zeigt dir, welche Töne du triffst und wie gut du im Takt bleibst."
@@ -129,7 +132,8 @@ fr:
   links: ["Accueil", "Fonctionnalités", "Feuille de route", "Historique des versions", "Sources musicales", "Confidentialité"]
   menu: "Menu"
   language: "Choix de la langue"
-  platform: "PianoLes pour Android"
+  platform: "PianoLes sur Android et sur le Web"
+  start: "Lancer PianoLes"
   title: "Joue du piano"
   emphasis: "à ton rythme."
   intro: "Apprends ta première mélodie ou travaille un passage difficile de ton morceau préféré. PianoLes t’écoute et te montre quelles notes tu joues et si tu suis le rythme."
@@ -171,7 +175,8 @@ es:
   links: ["Inicio", "Funciones", "Hoja de ruta", "Historial de versiones", "Fuentes musicales", "Privacidad"]
   menu: "Menú"
   language: "Selección de idioma"
-  platform: "PianoLes para Android"
+  platform: "PianoLes para Android y la web"
+  start: "Abrir PianoLes"
   title: "Toca el piano"
   emphasis: "a tu ritmo."
   intro: "Aprende tu primera melodía o practica un pasaje difícil de tu pieza favorita. PianoLes te escucha y te muestra qué notas aciertas y cómo sigues el compás."

@@ -7,6 +7,8 @@ lang: nl
 
 Dit kun je nu met PianoLes doen.
 
+[**Start PianoLes**]({{ '/app/' | relative_url }}) · Oefen zonder installatie. Je kunt PianoLes ook via je browser op je beginscherm zetten. Laat de app de eerste keer online open tot je in **Menu → Over** ziet dat offline oefenen beschikbaar is. Gebruik de schermtoetsen, de microfoon of een MIDI-klavier als je browser dat ondersteunt.
+
 {% include feature-banner.html theme="lessons" title="Leer pianospelen op je eigen tempo" description="Van je eerste melodie tot spelen met twee handen en muziek lezen." %}
 
 ## Pianolessen
@@ -48,7 +50,7 @@ De lessen behandelen gangbare westerse muzieknotatie. Voor de oorspronkelijke le
 
 ## Oefenen en luisteren
 
-- **Muziekcatalogus.** Kies uit 71 stukken op vijf niveaus. Zoek op titel of componist en beluister de uitvoering.
+- **Muziekcatalogus.** Kies uit 77 stukken op vijf niveaus. Zoek op titel of componist en beluister de uitvoering.
 - **Toonladders.** Oefen onder **Beginner** de toonladders van C, G en F majeur over één octaaf, omhoog en omlaag, één hand tegelijk.
 - **Moeilijkheid.** Begin met een bekende melodie of toonladder. De catalogus houdt bij het indelen rekening met het ritme, de sprongen en de handcoördinatie op origineel tempo. In **Alle noten** kan de volledige partij zwaarder zijn.
 - **Originele stukken.** Onder **Makkelijk** staan zes korte, originele PianoLes-stukken voor één hand, elk met twee oefenfrasen en optionele vingerzetting.

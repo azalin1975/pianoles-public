@@ -5,7 +5,11 @@ lang: nl
 
 {% include page-heading.html title="Privacyverklaring" section="privacy" %}
 
-Deze verklaring geldt voor **PianoLes voor Android via Google Play** en voor deze publieke informatiepagina. Alex van Niel is de uitgever en het aanspreekpunt voor privacyvragen. Je kunt hem bereiken via [alexvanniel@gmail.com](mailto:alexvanniel@gmail.com).
+Deze verklaring geldt voor **PianoLes voor Android via Google Play**, de webapp en deze publieke informatiepagina. Alex van Niel is de uitgever en het aanspreekpunt voor privacyvragen. Je kunt hem bereiken via [alexvanniel@gmail.com](mailto:alexvanniel@gmail.com).
+
+**De webapp**
+
+De webapp gebruikt geen bezoekersstatistieken. GitHub Pages ontvangt bij het laden en bijwerken aanvragen voor appbestanden, waaronder partituren, en registreert IP-adressen voor beveiliging. Je oefengegevens en eigen muziek blijven in deze browser, apart van de Android-app. Je browser kan lokale bestanden verwijderen. Exporteer eerst een back-up voordat je sitegegevens wist. Je beheert microfoontoegang in de browser.
 
 ## Gegevens op je toestel
 

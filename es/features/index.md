@@ -7,6 +7,8 @@ lang: es
 
 Esto es lo que ya puedes hacer con PianoLes.
 
+[**Abrir PianoLes**]({{ '/app/' | relative_url }}) · Practica sin instalar nada o añade PianoLes a la pantalla de inicio desde el navegador. La primera vez, mantén la conexión hasta que **Menú → Acerca de** indique que puedes practicar sin conexión. Usa las teclas en pantalla, el micrófono o un teclado MIDI si tu navegador lo admite.
+
 {% include feature-banner.html theme="lessons" title="Aprende piano a tu ritmo" description="Desde tu primera melodía hasta tocar con ambas manos y leer música." %}
 
 ## Lecciones de piano
@@ -48,7 +50,7 @@ Las lecciones abordan la notación musical occidental habitual. No quedó regist
 
 ## Practicar y escuchar
 
-- **Catálogo musical.** Elige entre 71 piezas de cinco niveles. Busca por título o compositor y escucha la interpretación.
+- **Catálogo musical.** Elige entre 77 piezas de cinco niveles. Busca por título o compositor y escucha la interpretación.
 - **Escalas.** En **Principiante**, practica una octava de las escalas de do mayor, sol mayor y fa mayor, ascendente y descendente, con una mano cada vez.
 - **Dificultad.** Empieza por una melodía conocida o una escala. Los niveles tienen en cuenta el ritmo, los saltos y la coordinación de las manos al tempo original. La parte completa en **Todas las notas** puede ser más exigente.
 - **Piezas originales.** En **Fácil** hay seis piezas originales breves de PianoLes para una mano, cada una con dos frases de práctica y digitación opcional.

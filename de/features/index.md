@@ -7,6 +7,8 @@ lang: de
 
 Das kannst du jetzt mit PianoLes tun.
 
+[**PianoLes starten**]({{ '/app/' | relative_url }}) · Übe ohne Installation oder füge PianoLes über den Browser zum Startbildschirm hinzu. Bleibe beim ersten Mal online, bis unter **Menü → Über PianoLes** angezeigt wird, dass du offline üben kannst. Nutze die Bildschirmtasten, das Mikrofon oder ein MIDI-Keyboard, sofern dein Browser es unterstützt.
+
 {% include feature-banner.html theme="lessons" title="Lerne Klavier in deinem Tempo" description="Von der ersten Melodie bis zum beidhändigen Spielen und Notenlesen." %}
 
 ## Klavierlektionen
@@ -48,7 +50,7 @@ Die Lektionen behandeln die übliche westliche Notenschrift. Für die ursprüngl
 
 ## Üben und anhören
 
-- **Musikkatalog.** Wähle aus 71 Stücken in fünf Stufen. Suche nach Titel oder Komponist und höre dir die Aufführung an.
+- **Musikkatalog.** Wähle aus 77 Stücken in fünf Stufen. Suche nach Titel oder Komponist und höre dir die Aufführung an.
 - **Tonleitern.** Übe unter **Anfänger** die C-Dur-, G-Dur- und F-Dur-Tonleitern über eine Oktave auf- und abwärts, jeweils mit einer Hand.
 - **Schwierigkeit.** Beginne mit einer vertrauten Melodie oder Tonleiter. Für die Einstufung zählen Rhythmus, Sprünge und Handkoordination im Originaltempo. Unter **Alle Noten** kann der vollständige Satz anspruchsvoller sein.
 - **Eigene Stücke.** Unter **Leicht** findest du sechs kurze Originalstücke von PianoLes für eine Hand, jeweils mit zwei Übungsphrasen und optionalem Fingersatz.

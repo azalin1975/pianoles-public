@@ -5,7 +5,11 @@ lang: de
 
 {% include page-heading.html title="Datenschutzerklärung" section="privacy" %}
 
-Diese Erklärung gilt für **PianoLes für Android aus Google Play** und diese öffentliche Informationsseite. Alex van Niel ist der Herausgeber und Ansprechpartner für Datenschutzfragen. Du erreichst ihn unter [alexvanniel@gmail.com](mailto:alexvanniel@gmail.com).
+Diese Erklärung gilt für **PianoLes für Android aus Google Play**, die Web-App und diese öffentliche Informationsseite. Alex van Niel ist der Herausgeber und Ansprechpartner für Datenschutzfragen. Du erreichst ihn unter [alexvanniel@gmail.com](mailto:alexvanniel@gmail.com).
+
+**Die Web-App**
+
+Die Web-App verwendet keine Besucherstatistiken. Beim Laden und Aktualisieren erhält GitHub Pages Dateianfragen, auch für Noten, und protokolliert IP-Adressen zur Sicherheit. Übungsdaten und eigene Musik bleiben in diesem Browser, getrennt von der Android-App. Der Browser kann lokale Dateien entfernen. Exportiere eine Sicherung, bevor du die Websitedaten löschst. Den Mikrofonzugriff verwaltest du im Browser.
 
 ## Daten auf deinem Gerät
 

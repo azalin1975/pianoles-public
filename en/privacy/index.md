@@ -5,7 +5,11 @@ lang: en
 
 {% include page-heading.html title="Privacy policy" section="privacy" %}
 
-This policy covers **PianoLes for Android from Google Play** and this public information page. Alex van Niel is the publisher and privacy contact. You can reach him at [alexvanniel@gmail.com](mailto:alexvanniel@gmail.com).
+This policy covers **PianoLes for Android from Google Play**, the web app and this public information page. Alex van Niel is the publisher and privacy contact. You can reach him at [alexvanniel@gmail.com](mailto:alexvanniel@gmail.com).
+
+**The web app**
+
+The web app uses no analytics. When loading or updating the app, GitHub Pages receives requests for files including scores and logs IP addresses for security. Your practice data and imported music stay in this browser, separate from the Android app. Your browser may remove local files. Export a backup before clearing site data. Manage microphone access in your browser.
 
 ## Data on your device
 
