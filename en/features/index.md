@@ -46,6 +46,8 @@ These studies give context for practising correct notes and timing separately. T
 
 The lessons cover standard Western music notation. No list of websites, textbooks, or external piano methods was recorded for the original lessons. The English-language [Open Music Theory: Fundamentals](https://viva.pressbooks.pub/openmusictheory/part/fundamentals/) is recommended further reading on pitch, rhythm, metre, and expression markings. It is not a documented source for the lessons. For each piece’s creator, source edition, licence, and adaptations, see [Music sources](../music-sources/).
 
+On 23 December 2026, the lesson content was checked afterwards against public sources. *Open Music Theory* confirms the explanations of clefs, note values, accidentals, and expression markings. The posture advice was compared with [Yamaha: Piano pedagogy](https://hub.yamaha.com/music-educators/instruments/piano/piano-pedagogy-fix-basic-technique), and the sight-reading preparation with [University of Chicago: Sight-Reading](https://music.uchicago.edu/strategies-successful-sight-reading). This does not mean the lessons were based on these sources. The lesson order and score thresholds are PianoLes’s own choices, for which no source was found.
+
 {% include feature-banner.html theme="practice" title="Practise the way that suits you" description="Play with falling notes or sheet music. Repeat a phrase or play the whole piece." %}
 
 ## Practise and listen

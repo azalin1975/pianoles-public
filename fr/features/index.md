@@ -46,6 +46,8 @@ Ces études éclairent le choix de travailler séparément les bonnes notes et l
 
 Les leçons portent sur la notation musicale occidentale courante. Il n’existe pas de liste consignée des sites, manuels ou méthodes de piano externes utilisés pour les premières versions. [Open Music Theory: Fundamentals](https://viva.pressbooks.pub/openmusictheory/part/fundamentals/) est une lecture complémentaire en anglais sur la hauteur des notes, le rythme, la mesure et les indications d’expression. Ce n’est pas une source documentée des leçons. Pour connaître l’auteur, l’édition de référence, la licence ou les adaptations d’un morceau, consulte les [Sources musicales](../music-sources/).
 
+Le 23 décembre 2026, le contenu des leçons a été comparé après coup à des sources publiques. *Open Music Theory* confirme les explications sur les clés, les valeurs de notes, les altérations et les indications d’expression. Les conseils de posture ont été comparés à [Yamaha: Piano pedagogy](https://hub.yamaha.com/music-educators/instruments/piano/piano-pedagogy-fix-basic-technique) et la préparation au déchiffrage à [University of Chicago: Sight-Reading](https://music.uchicago.edu/strategies-successful-sight-reading). Cela ne signifie pas que les leçons s’appuient sur ces sources. L’ordre des leçons et les seuils de score sont des choix propres à PianoLes, pour lesquels aucune source n’a été trouvée.
+
 {% include feature-banner.html theme="practice" title="Entraîne-toi à ta façon" description="Joue avec les notes défilantes ou la partition, par phrase ou sur le morceau entier." %}
 
 ## Pratiquer et écouter
