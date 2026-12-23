@@ -73,6 +73,7 @@ Op 23 december 2026 is de lesinhoud achteraf vergeleken met openbare bronnen. *O
 - **Microfoon.** Laat PianoLes luisteren naar je akoestische of digitale piano. Herkenning is een schatting, vooral bij akkoorden.
 - **Toetsfocus.** Met toetsfocus krijgen de benodigde schermtoetsen meer ruimte. Op brede schermen staan linkerhandtoonladders volledig links en rechterhandtoonladders volledig rechts, ook met toetsfocus. Op brede schermen staat het klavier in het midden. Het groeit mee tot de 88 toetsen van een piano (A0–C8).
 - **USB-MIDI.** Gebruik een digitaal klavier op Android of in een browser met Web MIDI. PianoLes herkent het klavier en pauzeert de oefening als de verbinding wegvalt.
+- **Invoer controleren.** Speel voor het oefenen een paar noten via **Menu → Invoer controleren**. Je ziet welke noten PianoLes via de microfoon of USB-MIDI herkent en krijgt zo nodig tips voor de plek van je apparaat of de verbinding.
 - **Instellingenmenu.** Open instellingen en informatie boven je oefening. Tik op het vraagteken bij een instelling voor uitleg.
 - **Rondleiding.** Bekijk via **Menu → Wegwijs in PianoLes** hoe je een stuk kiest, de oefeninstellingen aanpast en je voortgang terugziet.
 

@@ -73,6 +73,7 @@ Le 23 décembre 2026, le contenu des leçons a été comparé après coup à des
 - **Microphone.** Laisse PianoLes écouter ton piano acoustique ou numérique. La reconnaissance est approximative, surtout pour les accords.
 - **Focus clavier.** Le réglage de la zone de jeu agrandit les touches utiles à l’écran. Sur écran large, les gammes pour la main gauche restent entièrement à gauche et celles pour la main droite à droite, même avec la zone de jeu ciblée. Sur les écrans larges, le clavier reste centré et peut afficher les 88 touches d’un piano (la 0 à do 8).
 - **MIDI USB.** Utilise un clavier numérique sur Android ou dans un navigateur compatible Web MIDI. PianoLes détecte le clavier et met l’exercice en pause si la connexion se coupe.
+- **Vérifier l’entrée.** Avant de t’exercer, joue quelques notes dans **Menu → Vérifier l’entrée**. Tu vois les notes que PianoLes reconnaît par le microphone ou en MIDI USB, avec des conseils sur la position de l’appareil ou la connexion si nécessaire.
 - **Menu des réglages.** Ouvre les réglages et les informations par-dessus l’exercice. Touche le point d’interrogation à côté d’un réglage pour obtenir de l’aide.
 - **Visite guidée.** Ouvre **Menu → Commencer avec PianoLes** pour apprendre à choisir un morceau, à régler la pratique et à consulter ta progression.
 

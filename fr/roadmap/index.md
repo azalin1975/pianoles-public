@@ -9,10 +9,6 @@ lang: fr
 
 L’ordre des priorités peut évoluer.
 
-### Pratique ciblée
-
-- Vérifier le microphone ou la connexion MIDI avant la pratique et afficher les notes reconnues par PianoLes.
-
 ### Accompagnement personnalisé et nouvelles façons de pratiquer
 
 - Étendre les suggestions adaptatives à d’autres erreurs récurrentes, phrases musicales et configurations des mains.

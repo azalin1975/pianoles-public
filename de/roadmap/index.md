@@ -9,10 +9,6 @@ lang: de
 
 Die Reihenfolge kann sich ändern.
 
-### Gezieltes Üben
-
-- Vor dem Üben Mikrofon oder MIDI-Verbindung prüfen und anzeigen, welche Noten PianoLes erkennt.
-
 ### Persönliche Begleitung und neue Übungsformen
 
 - Adaptive Vorschläge auf weitere Fehlermuster, Übungsphrasen und Handeinstellungen ausweiten.

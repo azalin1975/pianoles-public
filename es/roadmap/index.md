@@ -9,10 +9,6 @@ lang: es
 
 El orden puede cambiar.
 
-### Práctica específica
-
-- Comprobar el micrófono o la conexión MIDI antes de practicar y mostrar qué notas reconoce PianoLes.
-
 ### Orientación personal y nuevas formas de practicar
 
 - Ampliar las sugerencias adaptativas a otros patrones de error, frases musicales y configuraciones de manos.
