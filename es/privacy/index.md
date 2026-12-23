@@ -15,15 +15,15 @@ La aplicación web no usa herramientas de análisis de visitas. Al cargarla y ac
 
 PianoLes funciona sin cuenta. Procesa los datos de práctica en tu dispositivo, no usa publicidad ni SDK de análisis y no envía tu audio, archivos, ajustes ni resultados al editor, a anunciantes o a socios.
 
-- **Micrófono.** Si eliges el micrófono y autorizas el acceso en Android, PianoLes analiza el sonido durante la práctica para reconocer las notas y cuándo las tocas. La aplicación no guarda ni transmite el audio del micrófono. Puedes usar las teclas en pantalla y retirar el permiso en los ajustes de Android en cualquier momento.
-- **Datos de práctica.** La aplicación guarda la fecha, la duración activa, la pieza o el fragmento, el tempo, la mano y el modo de práctica, el método de entrada, el estado del intento, la puntuación y los datos disponibles sobre el tiempo y las pulsaciones. Los usa para mostrar resultados, historial y marcas personales.
+- **Micrófono.** Si eliges el micrófono y autorizas el acceso en Android, PianoLes analiza el sonido durante la práctica y en **Comprobar la entrada** para reconocer las notas y cuándo las tocas. La aplicación no guarda ni transmite el audio del micrófono. Puedes usar las teclas en pantalla y retirar el permiso en los ajustes de Android en cualquier momento.
+- **Datos de práctica.** La aplicación guarda la fecha, la duración activa, la pieza o el fragmento, el tempo, la mano y el modo de práctica, el método de entrada, el estado del intento, la puntuación y los datos disponibles sobre el tiempo y las pulsaciones. Los usa para mostrar resultados, historial y marcas personales. Tu progreso en las lecciones y tus insignias también se guardan localmente.
 - **Ajustes y música importada.** La aplicación recuerda el idioma y las preferencias de práctica y sonido. Si importas un archivo MIDI o de audio compatible, la aplicación lo procesa en tu dispositivo y guarda allí una copia y los datos del archivo para volver a usarlo.
 
 ## Conservación, exportación y borrado
 
 Los datos locales siguen disponibles mientras estén en el almacenamiento de la aplicación. Puedes quitar la música importada de tu biblioteca. Para borrar los datos locales de PianoLes, elimina los datos de la aplicación en Android o desinstálala.
 
-En **Datos de práctica**, en el menú, puedes exportar y volver a importar un archivo JSON con el historial y las marcas personales. Tú decides dónde guardarlo y con quién compartirlo. Si eliges una carpeta en la nube u otro servicio, ese proveedor procesa la copia según sus propias condiciones. Tú administras y borras por separado las copias exportadas y los archivos musicales originales.
+Abre **Datos de práctica** con el icono de gráfico junto a **Menú** para exportar o importar una copia de seguridad en JSON. Contiene el historial, las marcas personales, los ajustes, el progreso y las insignias, y también tu música si decides incluirla. Tú decides dónde guardarlo y con quién compartirlo. Si eliges una carpeta en la nube u otro servicio, ese proveedor procesa la copia según sus propias condiciones. Tú administras y borras por separado las copias exportadas y los archivos musicales originales.
 
 ## Google Play, esta página y enlaces externos
 

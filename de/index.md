@@ -1,7 +1,7 @@
 ---
 title: PianoLes
 lang: de
-description: Übe selbstständig Klavier mit Noten oder fallenden Notenbalken. Informationen zur Android-App, zu Musikquellen und zum Datenschutz.
+description: Übe selbstständig Klavier mit Noten oder fallenden Notenbalken. Informationen zur Android- und Web-App, zu Musikquellen und zum Datenschutz.
 ---
 
 <section class="practice-method" markdown="1">
@@ -20,7 +20,7 @@ Wähle ein Stück aus der Bibliothek und spiele nach Noten oder fallenden Notenb
 
 ## Forschung zum Klavierüben
 
-Forschung zum Klavierüben und zur Tempovariation liefert Hintergrund zum Üben von Notengenauigkeit und Timing. [Duke, Simmons und Cash (2009)](https://doi.org/10.1177/0022429408328851) · [Caramiaux et al. (2018)](https://doi.org/10.1371/journal.pone.0193580)
+Forschung zum Klavierüben und zur Tempovariation liefert Hintergrund zum Üben von Notengenauigkeit und Timing. Die Studien untersuchten fortgeschrittene Klavierstudierende und Anfänger. PianoLes selbst wurde darin nicht getestet. [Duke, Simmons und Cash (2009)](https://doi.org/10.1177/0022429408328851) · [Caramiaux et al. (2018)](https://doi.org/10.1371/journal.pone.0193580)
 
 </section>
 
@@ -35,6 +35,16 @@ Die vollständige Übersicht nennt zu jedem Stück die Urheber, die verwendete A
 In der App kannst du dieselben Angaben unter **Menü → Musikquellen** offline lesen.
 
 Die App nutzt Symbole aus [Font Awesome Free 7.3.1](https://fontawesome.com/) von Fonticons, Inc. unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Die SVG-Symbole wurden in Android-Vektorgrafiken umgewandelt. Die Notensymbole stammen aus [Bravura](https://github.com/steinbergmedia/bravura) von Steinberg Media Technologies GmbH unter der [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/).
+
+</section>
+
+<section class="open-source" markdown="1">
+
+## Kostenlos und Open Source
+
+PianoLes ist kostenlos. Der Quellcode steht auf GitHub unter der [GPL-3.0](https://github.com/azalin1975/pianoles-app/blob/main/LICENSE). So kannst du sehen, wie die App funktioniert, und den Code selbst anpassen.
+
+[Quellcode ansehen →](https://github.com/azalin1975/pianoles-app)
 
 </section>
 

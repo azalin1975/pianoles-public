@@ -1,7 +1,7 @@
 ---
 title: PianoLes
 lang: fr
-description: Travaille le piano en autonomie avec une partition ou des notes qui défilent. Découvre l’application Android, les sources musicales et la politique de confidentialité.
+description: Travaille le piano en autonomie avec une partition ou des notes qui défilent. Découvre l’application Android et web, les sources musicales et la politique de confidentialité.
 ---
 
 <section class="practice-method" markdown="1">
@@ -20,7 +20,7 @@ Choisis un morceau et suis la partition ou les notes qui défilent. Tu peux éco
 
 ## La recherche sur la pratique du piano
 
-Les recherches sur l’étude du piano et la variation du tempo éclairent le travail sur la précision des notes et du rythme. [Duke, Simmons et Cash (2009)](https://doi.org/10.1177/0022429408328851) · [Caramiaux et al. (2018)](https://doi.org/10.1371/journal.pone.0193580)
+Les recherches sur l’étude du piano et la variation du tempo éclairent le travail sur la précision des notes et du rythme. Ces études ont porté sur des étudiants en piano avancés et sur des débutants. Elles n’ont pas testé PianoLes. [Duke, Simmons et Cash (2009)](https://doi.org/10.1177/0022429408328851) · [Caramiaux et al. (2018)](https://doi.org/10.1371/journal.pone.0193580)
 
 </section>
 
@@ -35,6 +35,16 @@ La liste complète indique pour chaque morceau les créateurs, l’édition ou l
 Tu peux consulter les mêmes crédits hors ligne dans l’application via **Menu → Sources musicales**.
 
 L’application utilise les icônes de [Font Awesome Free 7.3.1](https://fontawesome.com/) de Fonticons, Inc. sous [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Les SVG ont été convertis en ressources vectorielles Android. Les symboles musicaux proviennent de [Bravura](https://github.com/steinbergmedia/bravura), de Steinberg Media Technologies GmbH, sous [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/).
+
+</section>
+
+<section class="open-source" markdown="1">
+
+## Gratuit et open source
+
+PianoLes est gratuit. Le code source est sur GitHub sous licence [GPL-3.0](https://github.com/azalin1975/pianoles-app/blob/main/LICENSE) : tu peux voir comment l’application fonctionne et adapter le code toi-même.
+
+[Voir le code source →](https://github.com/azalin1975/pianoles-app)
 
 </section>
 

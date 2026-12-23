@@ -17,8 +17,8 @@ Voor PianoLes heb je geen account nodig. De app verwerkt je oefengegevens op je 
 
 | Gegevens | Gebruik en opslag |
 | --- | --- |
-| Microfoongeluid | Als je kiest voor de microfoon en in Android toegang geeft, analyseert PianoLes het geluid tijdens het oefenen om noten en timing te herkennen. De app bewaart of verstuurt het microfoongeluid niet. Gebruik **Schermtoetsen** om zonder microfoon te oefenen. Je kunt de toestemming altijd intrekken in de Android-instellingen. |
-| Oefengegevens | PianoLes bewaart lokaal je oefendatums, actieve oefentijd, gekozen stuk of fragment, tempo, handmodus, oefenstand, invoermethode, afrondingsstatus, score en beschikbare informatie over timing en aanslagen. De app gebruikt die gegevens voor je oefenresultaten, geschiedenis en persoonlijke records. |
+| Microfoongeluid | Als je kiest voor de microfoon en in Android toegang geeft, analyseert PianoLes het geluid tijdens het oefenen en bij **Invoer controleren** om noten en timing te herkennen. De app bewaart of verstuurt het microfoongeluid niet. Kies **Scherm** om zonder microfoon te oefenen. Je kunt de toestemming altijd intrekken in de Android-instellingen. |
+| Oefengegevens | PianoLes bewaart lokaal je oefendatums, actieve oefentijd, gekozen stuk of fragment, tempo, handmodus, oefenstand, invoermethode, afrondingsstatus, score en beschikbare informatie over timing en aanslagen. De app gebruikt die gegevens voor je oefenresultaten, geschiedenis en persoonlijke records. Ook je lesvoortgang en behaalde badges blijven lokaal bewaard. |
 | Instellingen | PianoLes onthoudt lokaal onder meer je taal, oefenvoorkeuren en geluidsinstellingen. |
 | Eigen muziek | Als je zelf een ondersteund MIDI- of audiobestand importeert, verwerkt PianoLes het op je toestel. De app bewaart een lokale kopie en bestandsinformatie om het stuk opnieuw beschikbaar te maken in je bibliotheek. |
 
@@ -26,7 +26,7 @@ Voor PianoLes heb je geen account nodig. De app verwerkt je oefengegevens op je 
 
 Je lokale gegevens blijven beschikbaar zolang ze in de appopslag staan. Verwijder eigen muziek via je bibliotheek. Je kunt alle lokale appgegevens wissen via Android of door PianoLes te verwijderen.
 
-Via **Menu → Oefengegevens** kun je je oefengeschiedenis en persoonlijke records als JSON-bestand exporteren en weer importeren. Je kiest zelf waar je het bestand opslaat en met wie je het deelt. Kies je een cloudmap of een andere opslagdienst, dan verwerkt die dienst de kopie volgens zijn eigen voorwaarden. Zelf geëxporteerde bestanden en de oorspronkelijke muziekbestanden beheer en verwijder je afzonderlijk.
+Open **Oefengegevens** via het grafiekicoon naast **Menu** om een back-up als JSON-bestand te exporteren of te importeren. Het bestand bevat je oefengeschiedenis, persoonlijke records, instellingen, lesvoortgang en badges, en eigen muziek als je daarvoor kiest. Je kiest zelf waar je het bestand opslaat en met wie je het deelt. Kies je een cloudmap of een andere opslagdienst, dan verwerkt die dienst de kopie volgens zijn eigen voorwaarden. Zelf geëxporteerde bestanden en de oorspronkelijke muziekbestanden beheer en verwijder je afzonderlijk.
 
 ## Google Play, deze pagina en externe links
 

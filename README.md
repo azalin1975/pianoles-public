@@ -20,7 +20,7 @@ Je kiest een stuk uit de bibliotheek en speelt vanaf bladmuziek of met vallende 
 
 ## Wat onderzoek zegt over pianostudie
 
-De oefenmethode maakt ruimte voor twee aparte vaardigheden. Je oefent om de juiste noten te vinden en ze op tijd te spelen. Onderzoek naar pianostudie en tempovariatie geeft achtergrond bij die aanpak. De studies onderzochten oefengedrag en leerprocessen bij pianisten. [Duke, Simmons en Cash (2009)](https://doi.org/10.1177/0022429408328851) · [Caramiaux e.a. (2018)](https://doi.org/10.1371/journal.pone.0193580)
+De oefenmethode maakt ruimte voor twee aparte vaardigheden. Je oefent om de juiste noten te vinden en ze op tijd te spelen. Onderzoek naar pianostudie en tempovariatie geeft achtergrond bij die aanpak. De studies keken naar gevorderde pianostudenten en naar beginners. Ze hebben PianoLes zelf niet getest. [Duke, Simmons en Cash (2009)](https://doi.org/10.1177/0022429408328851) · [Caramiaux e.a. (2018)](https://doi.org/10.1371/journal.pone.0193580)
 
 </section>
 
@@ -35,6 +35,16 @@ Het volledige overzicht vermeldt per stuk de maker, de gebruikte editie of trans
 In de app kun je dezelfde credits offline lezen via **Menu → Muziekbronnen**.
 
 De app gebruikt pictogrammen uit [Font Awesome Free 7.3.1](https://fontawesome.com/) van Fonticons, Inc. onder [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Voor Android zijn de SVG-pictogrammen omgezet naar vectortekeningen. De muzieksymbolen komen uit [Bravura](https://github.com/steinbergmedia/bravura) van Steinberg Media Technologies GmbH, onder de [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/).
+
+</section>
+
+<section class="open-source" markdown="1">
+
+## Gratis en open source
+
+PianoLes is gratis. De broncode staat op GitHub onder de [GPL-3.0](https://github.com/azalin1975/pianoles-app/blob/main/LICENSE), zodat je kunt zien hoe de app werkt en de code zelf kunt aanpassen.
+
+[Bekijk de broncode →](https://github.com/azalin1975/pianoles-app)
 
 </section>
 

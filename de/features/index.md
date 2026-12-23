@@ -23,7 +23,7 @@ Das kannst du jetzt mit PianoLes tun.
 - **Lektionsergebnis.** Sieh nach einer Spielübung deine Punktzahl und Zusammenfassung. Schließe das Ergebnis, um zu den Klavierlektionen zurückzukehren. Für den Abschluss ist mindestens Bronze (50 %) nötig.
 - **Noten lesen lernen.** Beginne mit fallenden Noten. Ordne in Lektion 5 die Noten C, D und E den Tasten zu und lies die bekannte Melodie aus Lektion 3 in deinem Tempo. Übe in Lektion 8 F und G und eine geschriebene Pause, bevor du eine kurze neue Melodie vom Blatt spielst.
 - **Hilfe bei Lektionsprüfungen.** Nach drei erfolglosen abgeschlossenen Versuchen bei derselben Prüfung erhältst du einen gezielten Tipp. Öffne den empfohlenen Lektionsschritt oder versuche es erneut.
-- Auf der Lektionsschaltfläche steht die beste Medaille je Übung links neben dem Platz für das Häkchen. Die Sammlung zeigt ein Abzeichen mit Titel erst nach dem Freischalten. Bis dahin bleibt der Platz leer. **Rekorde und Medaillen** zeigt nur Ergebnisse ab 50 %.
+- Auf der Lektionsschaltfläche steht die beste Medaille je Übung links neben dem Platz für das Häkchen. Die Sammlung zeigt ein Abzeichen mit Titel erst nach dem Freischalten. Bis dahin bleibt der Platz leer. **Bestleistungen und Medaillen** zeigt nur Ergebnisse ab 50 %.
 - **Noten lesen.** Zehn weitere Lektionen im Web und auf Android erklären Notensysteme, Rhythmus, Vorzeichen, Wiederholungen und Spielzeichen. An drei Meilensteinen gibt es Abzeichen. Die Übersicht gliedert alle zwanzig Lektionen in zwei Blöcke und sechs Abschnitte.
 - **Musikzeichen.** Öffne die Offline-Übersicht oberhalb von **Über PianoLes** oder während einer Übung über das Notensymbol neben der Lektionserklärung. Die Einführung und die erste Leselektion weisen auf die Übersicht hin. Wer wiederkommt, erhält einmalig einen Hinweis auf die weiteren Lektionen.
 - **Abzeichendetails.** Wähle ein verdientes Abzeichen für seine Voraussetzungen und das Stück, wenn es sich eindeutig ermitteln lässt.
@@ -92,11 +92,11 @@ Am 23. Dezember 2026 wurden die Lektionsinhalte nachträglich mit öffentlichen 
 
 {% include feature-screenshots.html items="3|6" captions="Timinganalyse|Abzeichensammlung" %}
 
-- **Punkte und Medaillen.** Erhalte nach einem abgeschlossenen Versuch Punkte und gegebenenfalls eine Medaille. Deine besten Ergebnisse stehen unter **Rekorde und Medaillen**.
+- **Punkte und Medaillen.** Erhalte nach einem abgeschlossenen Versuch Punkte und gegebenenfalls eine Medaille. Deine besten Ergebnisse stehen unter **Bestleistungen und Medaillen**.
 - **Lektionsabzeichen.** Verdiene **Erste Klavierlektionen** für Lektionen 1–3, **Vom Blatt** für Lektionen 1–8 und die Blattspielübung sowie **Zwei Hände** für Lektionen 1–10 und die Übung für beide Hände. Für die Zweihandprüfung brauchst du mindestens Bronze (50 %) und einen gelungenen gemeinsamen Einsatz.
 - **Abzeichenübersicht.** Dein höchstes Lektionsabzeichen erscheint als Sticker in den **Klavierlektionen**. Unter **Übungsdaten → Abzeichen** findest du die Sammlung und Plätze für weitere Abzeichen. Zehn Übungsabzeichen belohnen Meilensteine wie Spielen im Takt, den Aufbau eines Repertoires, beidhändiges Spielen, das Verbinden von Phrasen und die Wiederaufnahme eines Stücks nach einer Woche. Frühere und wiederhergestellte Übungsergebnisse zählen mit. Neu verdiente Abzeichen erscheinen als schräge Sticker am Ergebnisfenster. Abzeichen aus früheren Übungen erscheinen zusammen in einer Meldung unter **Übungsdaten**.
 - **Übungsverlauf.** Über das Diagrammsymbol neben **Menü** siehst du die Punktzahlen vergleichbarer Übungsvarianten. Sieh frühere Versuche, aktive Übungszeit, Timing, Fehlerquoten und oft schwierige Takte ein.
-- **Spielniveau.** Unter **Übungsdaten** siehst du dein Niveau von **Anfänger** bis **Experte** und wie es ermittelt wird. Für **Experte** zählen vollständige Aufführungen auf der höchsten Katalogstufe.
+- **Spielniveau.** Unter **Übungsdaten** siehst du dein Niveau von **Anfänger** bis **Expertenniveau** und wie es ermittelt wird. Für das **Expertenniveau** zählen vollständige Aufführungen auf der höchsten Katalogstufe.
 - **Schwierige Übergänge.** Bei einem vorgeschlagenen schwierigen Übergang öffnest du zwei Takte mit Anlauf. Wähle dein Übungstempo und spiele anschließend das ganze Stück im Tempo deiner früheren Versuche, um dein Timing zu vergleichen.
 - In den Übungsdaten und Rekorden steht die Lektionsnummer vor dem Titel einer Klavierübung aus einer Lektion.
 
@@ -114,6 +114,8 @@ Am 23. Dezember 2026 wurden die Lektionsinhalte nachträglich mit öffentlichen 
 
 ## PianoLes verwenden
 
+- **Android und Web.** Die Android-App läuft ab Android 8.0. Lade die [neueste APK von GitHub](https://github.com/azalin1975/pianoles-app/releases/latest) herunter oder [mach beim geschlossenen Test](../#test) bei Google Play mit. Im Browser spielst du mit der [Web-App]({{ '/app/' | relative_url }}).
+- **Kostenlos und Open Source.** Der [Quellcode steht auf GitHub](https://github.com/azalin1975/pianoles-app) unter der [GPL-3.0](https://github.com/azalin1975/pianoles-app/blob/main/LICENSE). Für Musik, Symbole und die Notenschrift gelten eigene Lizenzen.
 - **Offline üben.** Übe ohne Konto und ohne Internetverbindung.
 - **Bildschirmlayout.** Nutze die App im Hoch- oder Querformat. Auf Android bleibt das Display beim Üben an.
 - **Sprache.** Wähle Niederländisch, Englisch, Deutsch, Französisch, Spanisch oder die Systemsprache.

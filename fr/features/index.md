@@ -94,9 +94,9 @@ Le 23 décembre 2026, le contenu des leçons a été comparé après coup à des
 
 - **Scores et médailles.** Obtiens un score et, selon ton résultat, une médaille après un essai terminé. Retrouve tes meilleurs résultats dans **Records et médailles**.
 - **Badges des leçons.** Obtiens **Premiers pas** avec les leçons 1 à 3, **Lecture à vue** avec les leçons 1 à 8 et l’épreuve de lecture, puis **Deux mains** avec les leçons 1 à 10 et l’épreuve à deux mains. L’épreuve à deux mains demande au moins le bronze (50 %) et un départ commun réussi.
-- **Collection de badges.** Ton meilleur badge de leçon apparaît comme autocollant dans **Leçons de piano**. Retrouve toute la collection et les places pour les prochains dans **Données de pratique → Badges**. Dix badges récompensent des étapes comme jouer en rythme, constituer un répertoire, jouer à deux mains, relier des phrases et reprendre un morceau après une semaine. Les résultats précédents et restaurés comptent. Les nouveaux badges apparaissent comme des autocollants inclinés sur la fenêtre de résultat. Les badges des exercices précédents apparaissent dans une seule notification sous **Données de pratique**.
+- **Collection de badges.** Ton meilleur badge de leçon apparaît comme autocollant dans **Leçons de piano**. Retrouve toute la collection et les places pour les prochains dans **Données d’entraînement → Badges**. Dix badges récompensent des étapes comme jouer en rythme, constituer un répertoire, jouer à deux mains, relier des phrases et reprendre un morceau après une semaine. Les résultats précédents et restaurés comptent. Les nouveaux badges apparaissent comme des autocollants inclinés sur la fenêtre de résultat. Les badges des exercices précédents apparaissent dans une seule notification sous **Données d’entraînement**.
 - **Historique de pratique.** Utilise l’icône du graphique à côté de **Menu** pour suivre tes scores par variante comparable. Consulte les tentatives précédentes, le temps de pratique actif, la précision rythmique, le taux d’erreurs et les mesures souvent difficiles.
-- **Niveau de jeu.** Dans **Données de pratique**, vois ton niveau de **Débutant** à **Expert** et la base de l’estimation. Pour **Expert**, les interprétations complètes au plus haut niveau du catalogue comptent.
+- **Niveau de jeu.** Dans **Données d’entraînement**, vois ton niveau de **Débutant** à **Expert** et la base de l’estimation. Pour **Expert**, les interprétations complètes au plus haut niveau du catalogue comptent.
 - **Transitions difficiles.** Si PianoLes te propose une transition difficile, ouvre deux mesures avec une mesure d’approche. Choisis ton tempo, puis rejoue le morceau entier au tempo de tes tentatives précédentes pour comparer ta précision rythmique.
 - Dans les données de pratique et les records, le numéro de leçon précède le titre des exercices de piano.
 
@@ -114,6 +114,8 @@ Le 23 décembre 2026, le contenu des leçons a été comparé après coup à des
 
 ## Utiliser PianoLes
 
+- **Android et Web.** L’application Android fonctionne à partir d’Android 8.0. Télécharge le [dernier APK sur GitHub](https://github.com/azalin1975/pianoles-app/releases/latest) ou [participe au test fermé](../#test) sur Google Play. Dans ton navigateur, utilise l’[application web]({{ '/app/' | relative_url }}).
+- **Gratuit et open source.** Le [code source est sur GitHub](https://github.com/azalin1975/pianoles-app) sous licence [GPL-3.0](https://github.com/azalin1975/pianoles-app/blob/main/LICENSE). La musique, les icônes et la police de notation gardent leur propre licence.
 - **Mode hors ligne.** Entraîne-toi sans compte et sans connexion Internet.
 - **Affichage.** Utilise l’application en portrait ou en paysage. Sur Android, l’écran reste allumé pendant la pratique.
 - **Langue.** Choisis le néerlandais, l’anglais, l’allemand, le français, l’espagnol ou la langue du système.

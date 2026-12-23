@@ -29,6 +29,7 @@ L’ordre des priorités peut évoluer.
 
 ### Maintenance Android
 
+- Remplacer les composants Android obsolètes pour le bouton Retour, l’affichage, l’accessibilité et le MIDI.
 - Vérifier le comportement sur la version minimale prise en charge et sur une version récente d’Android.
 - Tester une nouvelle installation depuis Google Play.
 - À chaque mise à jour, vérifier les exigences de Google Play, les déclarations de confidentialité, les droits musicaux et les crédits.
@@ -39,10 +40,11 @@ L’ordre des priorités peut évoluer.
 
 ## Réalisé
 
+- Voir avant de jouer, via **Menu → Vérifier l’entrée**, quelles notes PianoLes reconnaît par le microphone ou en USB-MIDI.
 - Choisir la première et la dernière mesure dans chaque morceau du catalogue et répéter ce passage automatiquement, en conservant la configuration des mains.
 - Dans PianoLes 0.27.3 pour Google Play, R8 a réduit la taille du code exécutable Android (DEX) de 34,5 % par rapport à la version 0.27.2. R8 raccourcit aussi les noms internes. Le fichier de correspondance permet aux développeurs de retrouver les noms d’origine dans les rapports de plantage.
-- PianoLes 0.27.2 est disponible sur Google Play.
-- Vous passez de l’APK installé séparément à la version Google Play ? Créez une sauvegarde via **Données d’entraînement → Exporter** et vérifiez que le fichier JSON est enregistré en dehors de l’application. Désinstallez ensuite PianoLes et réinstallez l’application depuis Google Play. Sélectionnez la sauvegarde via **Données d’entraînement → Choisir un fichier à importer** et appuyez sur **Importer**.
+- PianoLes est disponible dans un test fermé sur Google Play. [Participer au test](../#test)
+- Tu passes de l’APK installé séparément à la version Google Play ? Crée une sauvegarde via **Données d’entraînement → Exporter** et vérifie que le fichier JSON est enregistré en dehors de l’application. Désinstalle ensuite PianoLes et réinstalle l’application depuis Google Play. Sélectionne la sauvegarde via **Données d’entraînement → Choisir un fichier à importer** et appuie sur **Importer**.
 - Dix leçons supplémentaires de lecture, un mémo hors ligne et des détails pour les badges obtenus.
 - Présentation du mémo dans la visite guidée et la première leçon de lecture, avec une annonce unique des nouvelles leçons.
 - Le mémo de notation est disponible pendant les exercices depuis le menu et l’icône de note de musique à côté des explications.

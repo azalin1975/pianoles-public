@@ -114,6 +114,8 @@ On 23 December 2026, the lesson content was checked afterwards against public so
 
 ## Using PianoLes
 
+- **Android and web.** The Android app runs on Android 8.0 and later. Download the [latest APK from GitHub](https://github.com/azalin1975/pianoles-app/releases/latest) or [join the closed test](../#test) on Google Play. To play in your browser, use the [web app]({{ '/app/' | relative_url }}).
+- **Free and open source.** The [source code is on GitHub](https://github.com/azalin1975/pianoles-app) under the [GPL-3.0](https://github.com/azalin1975/pianoles-app/blob/main/LICENSE). Music, icons and the notation font keep their own licences.
 - **Offline use.** Practise without an account or internet connection.
 - **Screen layout.** Use the app in portrait or landscape. On Android, the screen stays on during practice.
 - **Language.** Choose Dutch, English, German, French, Spanish or the system language.

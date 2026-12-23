@@ -15,15 +15,15 @@ Die Web-App verwendet keine Besucherstatistiken. Beim Laden und Aktualisieren er
 
 PianoLes benötigt kein Konto. Die App verarbeitet deine Übungsdaten auf deinem Gerät, nutzt keine Werbung oder Analyse-SDKs und übermittelt Audio, Dateien, Einstellungen oder Ergebnisse weder an den Herausgeber noch an Werbetreibende oder Partner.
 
-- **Mikrofon.** Wenn du das Mikrofon auswählst und den Zugriff in Android erlaubst, analysiert die App beim Üben den Ton, um Noten und Timing zu erkennen. Sie speichert und überträgt keinen Mikrofonton. Mit den Bildschirmtasten kannst du ohne Mikrofon üben. Du kannst den Zugriff jederzeit in den Android-Einstellungen widerrufen.
-- **Übungsdaten.** Die App speichert Übungsdatum, aktive Übungszeit, Stück oder Abschnitt, Tempo, Hand- und Übungsmodus, Eingabemethode, Abschlussstatus, Punktzahl und verfügbare Angaben zu Timing und Anschlägen. Sie verwendet diese Daten für Ergebnisse, Verlauf und Bestleistungen.
+- **Mikrofon.** Wenn du das Mikrofon auswählst und den Zugriff in Android erlaubst, analysiert die App beim Üben und unter **Eingabe prüfen** den Ton, um Noten und Timing zu erkennen. Sie speichert und überträgt keinen Mikrofonton. Mit den Bildschirmtasten kannst du ohne Mikrofon üben. Du kannst den Zugriff jederzeit in den Android-Einstellungen widerrufen.
+- **Übungsdaten.** Die App speichert Übungsdatum, aktive Übungszeit, Stück oder Abschnitt, Tempo, Hand- und Übungsmodus, Eingabemethode, Abschlussstatus, Punktzahl und verfügbare Angaben zu Timing und Anschlägen. Sie verwendet diese Daten für Ergebnisse, Verlauf und Bestleistungen. Auch dein Lernfortschritt und deine Abzeichen bleiben lokal gespeichert.
 - **Einstellungen und eigene Musik.** Die App merkt sich deine Sprache, Übungs- und Toneinstellungen. Importierte unterstützte MIDI- und Audiodateien verarbeitet sie auf deinem Gerät und speichert eine lokale Kopie und Dateidaten für die weitere Nutzung.
 
 ## Aufbewahrung, Export und Löschung
 
 Lokale Daten bleiben verfügbar, solange sie im App-Speicher liegen. Importierte Musik kannst du aus deiner Bibliothek entfernen. Lösche die App-Daten in Android oder deinstalliere PianoLes, um die lokalen App-Daten zu entfernen.
 
-Unter **Übungsdaten** im Menü kannst du Verlauf und Bestleistungen als JSON-Datei exportieren und wieder importieren. Du entscheidest, wo du die Datei speicherst und mit wem du sie teilst. Bei einem Cloud-Ordner oder einem anderen Speicherdienst gelten dessen Bedingungen. Exportierte Kopien und Originaldateien verwaltest und löschst du separat.
+Öffne **Übungsdaten** über das Diagrammsymbol neben **Menü**, um eine Sicherung als JSON-Datei zu exportieren oder zu importieren. Sie enthält Verlauf, Bestleistungen, Einstellungen, Lernfortschritt und Abzeichen und auf Wunsch auch deine eigene Musik. Du entscheidest, wo du die Datei speicherst und mit wem du sie teilst. Bei einem Cloud-Ordner oder einem anderen Speicherdienst gelten dessen Bedingungen. Exportierte Kopien und Originaldateien verwaltest und löschst du separat.
 
 ## Google Play, diese Seite und externe Links
 

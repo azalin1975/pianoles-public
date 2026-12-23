@@ -114,6 +114,8 @@ Op 23 december 2026 is de lesinhoud achteraf vergeleken met openbare bronnen. *O
 
 ## Gebruik en toegankelijkheid
 
+- **Android en web.** De Android-app werkt vanaf Android 8.0. Download de [nieuwste APK via GitHub](https://github.com/azalin1975/pianoles-app/releases/latest) of [doe mee aan de gesloten test](../#test) op Google Play. In je browser speel je via de [webapp]({{ '/app/' | relative_url }}).
+- **Gratis en open source.** De [broncode staat op GitHub](https://github.com/azalin1975/pianoles-app) onder de [GPL-3.0](https://github.com/azalin1975/pianoles-app/blob/main/LICENSE). Muziek, pictogrammen en het notatiefont houden hun eigen licentie.
 - **Offline gebruiken.** Oefen zonder account en zonder internetverbinding.
 - **Schermindeling.** Gebruik de app in portret of landschap. Op Android blijft het scherm tijdens het oefenen aan.
 - **Taal.** Kies Nederlands, Engels, Duits, Frans, Spaans of de systeemtaal.

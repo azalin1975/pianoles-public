@@ -1,7 +1,7 @@
 ---
 title: PianoLes
 lang: es
-description: Practica piano por tu cuenta con partituras o notas que caen. Conoce la aplicación para Android, sus fuentes musicales y su política de privacidad.
+description: Practica piano por tu cuenta con partituras o notas que caen. Conoce la aplicación para Android y web, sus fuentes musicales y su política de privacidad.
 ---
 
 <section class="practice-method" markdown="1">
@@ -20,7 +20,7 @@ Elige una pieza y sigue la partitura o las notas que caen. Puedes escuchar prime
 
 ## Investigación sobre la práctica del piano
 
-Los estudios sobre la práctica del piano y la variación del tempo aportan contexto al trabajo de la precisión de las notas y el ritmo. [Duke, Simmons y Cash (2009)](https://doi.org/10.1177/0022429408328851) · [Caramiaux et al. (2018)](https://doi.org/10.1371/journal.pone.0193580)
+Los estudios sobre la práctica del piano y la variación del tempo aportan contexto al trabajo de la precisión de las notas y el ritmo. Los estudios analizaron a estudiantes de piano avanzados y a principiantes. No evaluaron PianoLes. [Duke, Simmons y Cash (2009)](https://doi.org/10.1177/0022429408328851) · [Caramiaux et al. (2018)](https://doi.org/10.1371/journal.pone.0193580)
 
 </section>
 
@@ -35,6 +35,16 @@ La lista completa indica, para cada pieza, sus autores, la edición o transcripc
 Puedes consultar los mismos créditos sin conexión en la aplicación, en **Menú → Fuentes musicales**.
 
 La aplicación usa iconos de [Font Awesome Free 7.3.1](https://fontawesome.com/), de Fonticons, Inc., con licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Los SVG se convirtieron en recursos vectoriales de Android. Los símbolos musicales usan [Bravura](https://github.com/steinbergmedia/bravura), de Steinberg Media Technologies GmbH, con la licencia [SIL Open Font License 1.1](https://openfontlicense.org/open-font-license-official-text/).
+
+</section>
+
+<section class="open-source" markdown="1">
+
+## Gratis y de código abierto
+
+PianoLes es gratis. El código fuente está en GitHub con licencia [GPL-3.0](https://github.com/azalin1975/pianoles-app/blob/main/LICENSE), así que puedes ver cómo funciona la aplicación y adaptar el código.
+
+[Ver el código fuente →](https://github.com/azalin1975/pianoles-app)
 
 </section>
 
