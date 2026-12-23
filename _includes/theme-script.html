@@ -1,0 +1,21 @@
+<script>
+  // Run before the first paint so a dark page never flashes light.
+  const systemDark = matchMedia("(prefers-color-scheme: dark)");
+
+  /** Return the visitor's saved mode, or an empty string to follow the device. */
+  function savedTheme() {
+    try {
+      const theme = localStorage.getItem("pianoles.site.theme");
+      return theme === "dark" || theme === "light" ? theme : "";
+    } catch {
+      return "";
+    }
+  }
+
+  /** Apply the saved mode, falling back to the device setting. */
+  function applyTheme() {
+    document.documentElement.dataset.bsTheme = savedTheme() || (systemDark.matches ? "dark" : "light");
+  }
+
+  applyTheme();
+</script>

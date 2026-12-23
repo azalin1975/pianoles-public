@@ -32,6 +32,8 @@ Open **Oefengegevens** via het grafiekicoon naast **Menu** om een back-up als JS
 
 Google verwerkt gegevens voor functies van Google Play, zoals het downloaden en bijwerken van apps. Daarvoor geldt het [privacybeleid van Google](https://policies.google.com/privacy). Deze pagina wordt gehost via GitHub Pages. GitHub registreert bij een bezoek het IP-adres voor beveiligingsdoeleinden. Zie de [uitleg over gegevensverzameling bij GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) en de [privacyverklaring van GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). Volg je vanuit PianoLes of deze pagina een externe link, dan geldt op die bestemming de privacyverklaring van de aanbieder.
 
+Kies je op deze website voor de lichte of donkere modus, dan bewaart je browser die keuze lokaal. De keuze wordt niet verstuurd.
+
 Deze website gebruikt Simple Analytics om te tellen welke pagina’s worden bekeken. Deze meting gebruikt geen cookies, slaat geen IP-adressen op en respecteert de instelling ‘Niet volgen’ (Do Not Track). Dit geldt alleen voor de openbare website; de Android-app gebruikt geen analytics. [Zo verzamelt Simple Analytics gegevens](https://docs.simpleanalytics.com/data-collection)
 
 ## Als je ons mailt

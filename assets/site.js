@@ -2,6 +2,7 @@
 
 const menuToggle = document.querySelector(".menu-toggle");
 const languages = document.querySelector(".languages");
+const themeToggle = document.querySelector(".theme-toggle");
 const choices = document.querySelectorAll(".choices button");
 const screens = document.querySelectorAll(".screens img");
 const hints = document.querySelectorAll(".hint");
@@ -40,7 +41,30 @@ function dismissMenu(event) {
   }
 }
 
+/** Apply the current mode and match the button's pressed state to it. */
+function showTheme() {
+  applyTheme();
+  themeToggle.setAttribute("aria-pressed", String(document.documentElement.dataset.bsTheme === "dark"));
+}
+
+/** Switch modes and remember the choice when browser storage is available. */
+function toggleTheme() {
+  const theme = document.documentElement.dataset.bsTheme === "dark" ? "light" : "dark";
+  try {
+    localStorage.setItem("pianoles.site.theme", theme);
+  } catch {
+    // Without storage the choice lasts until the visitor leaves this page.
+  }
+  document.documentElement.dataset.bsTheme = theme;
+  themeToggle.setAttribute("aria-pressed", String(theme === "dark"));
+}
+
 menuToggle.hidden = false;
+themeToggle.hidden = false;
+showTheme();
+themeToggle.addEventListener("click", toggleTheme);
+systemDark.addEventListener("change", showTheme);
+window.addEventListener("storage", showTheme);
 menuToggle.addEventListener("click", toggleNavigation);
 document.addEventListener("click", closeLanguages);
 document.addEventListener("keydown", dismissMenu);

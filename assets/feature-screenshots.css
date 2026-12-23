@@ -45,7 +45,7 @@
 .feature-screenshot-trigger:hover { color: var(--bs-link-hover-color); }
 .feature-screenshot-trigger:focus-visible,
 .feature-screenshot-close:focus-visible {
-  outline: 3px solid #8761c8;
+  outline: 3px solid var(--piano-focus);
   outline-offset: 3px;
   border-radius: .2rem;
 }
@@ -57,7 +57,7 @@
   padding: clamp(.65rem, 2vw, 1rem);
   border: 1px solid var(--piano-border);
   border-radius: .85rem;
-  background: #fff;
+  background: var(--piano-surface);
   color: var(--piano-ink);
   overflow: auto;
 }
@@ -75,7 +75,7 @@ body:has(.feature-screenshot-dialog[open]) { overflow: hidden; }
   padding: .3rem .7rem;
   border: 1px solid var(--piano-border);
   border-radius: .4rem;
-  background: #f4ecff;
+  background: var(--piano-lilac);
   color: var(--piano-violet);
 }
 
@@ -133,7 +133,7 @@ body:has(.feature-screenshot-dialog[open]) { overflow: hidden; }
 
 .markdown-body .feature-banner-copy .feature-banner-title {
   margin-bottom: .5rem;
-  color: #442567;
+  color: var(--piano-heading);
   font-size: clamp(1.3rem, 2.8vw, 2rem);
   font-family: var(--serif);
   font-weight: 400;

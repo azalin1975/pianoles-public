@@ -29,6 +29,8 @@ Abre **Datos de práctica** con el icono de gráfico junto a **Menú** para expo
 
 Google trata datos para prestar funciones de Play, como descargas y actualizaciones. GitHub Pages aloja esta página y GitHub registra la dirección IP de los visitantes por motivos de seguridad. Los sitios externos aplican sus propias políticas de privacidad. [Política de Google](https://policies.google.com/privacy?hl=es) · [Recogida de datos de GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection) · [Declaración de privacidad de GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
+Si eliges el modo claro u oscuro en este sitio, tu navegador guarda esa elección localmente. No se envía a ningún sitio.
+
 Este sitio web utiliza Simple Analytics para contar las visitas a sus páginas. La medición no utiliza cookies, no almacena direcciones IP y respeta la opción «No rastrear» (Do Not Track). Solo se aplica al sitio web público; la aplicación de Android no utiliza herramientas de analítica. [Cómo recopila datos Simple Analytics](https://docs.simpleanalytics.com/data-collection)
 
 ## Contacto por correo electrónico

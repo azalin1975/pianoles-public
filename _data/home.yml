@@ -3,6 +3,7 @@ nl:
   links: ["Home", "Functies", "Roadmap", "Versiegeschiedenis", "Muziekbronnen", "Privacy"]
   menu: "Menu"
   language: "Taalkeuze"
+  dark_mode: "Donkere modus"
   platform: "PianoLes voor Android en web"
   start: "Start PianoLes"
   title: "Speel piano"
@@ -46,6 +47,7 @@ en:
   links: ["Home", "Features", "Roadmap", "Version history", "Music sources", "Privacy"]
   menu: "Menu"
   language: "Language"
+  dark_mode: "Dark mode"
   platform: "PianoLes for Android and the web"
   start: "Start PianoLes"
   title: "Play piano"
@@ -89,6 +91,7 @@ de:
   links: ["Startseite", "Funktionen", "Roadmap", "Versionsgeschichte", "Musikquellen", "Datenschutz"]
   menu: "Menü"
   language: "Sprachauswahl"
+  dark_mode: "Dunkler Modus"
   platform: "PianoLes für Android und im Web"
   start: "PianoLes starten"
   title: "Spiel Klavier"
@@ -132,6 +135,7 @@ fr:
   links: ["Accueil", "Fonctionnalités", "Feuille de route", "Historique des versions", "Sources musicales", "Confidentialité"]
   menu: "Menu"
   language: "Choix de la langue"
+  dark_mode: "Mode sombre"
   platform: "PianoLes sur Android et sur le Web"
   start: "Lancer PianoLes"
   title: "Joue du piano"
@@ -175,6 +179,7 @@ es:
   links: ["Inicio", "Funciones", "Hoja de ruta", "Historial de versiones", "Fuentes musicales", "Privacidad"]
   menu: "Menú"
   language: "Selección de idioma"
+  dark_mode: "Modo oscuro"
   platform: "PianoLes para Android y la web"
   start: "Abrir PianoLes"
   title: "Toca el piano"
