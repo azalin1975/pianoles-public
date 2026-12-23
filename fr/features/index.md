@@ -68,6 +68,7 @@ Le 23 décembre 2026, le contenu des leçons a été comparé après coup à des
 
 - **Choix des mains.** Travaille une main, les deux mains ou toutes les notes selon le morceau.
 - **Phrases d’exercice.** Dans les morceaux compatibles, choisis un passage court avec un objectif précis et, si possible, une main.
+- **Ton propre passage.** Choisis la première et la dernière mesure dans chaque morceau du catalogue. PianoLes répète le passage jusqu’à la pause et affiche le score du tour précédent.
 - **Clavier à l’écran.** Joue avec plusieurs doigts à la fois sur le clavier de l’application.
 - **Microphone.** Laisse PianoLes écouter ton piano acoustique ou numérique. La reconnaissance est approximative, surtout pour les accords.
 - **Focus clavier.** Le réglage de la zone de jeu agrandit les touches utiles à l’écran. Sur écran large, les gammes pour la main gauche restent entièrement à gauche et celles pour la main droite à droite, même avec la zone de jeu ciblée. Sur les écrans larges, le clavier reste centré et peut afficher les 88 touches d’un piano (la 0 à do 8).

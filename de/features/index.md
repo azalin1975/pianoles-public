@@ -68,6 +68,7 @@ Am 23. Dezember 2026 wurden die Lektionsinhalte nachträglich mit öffentlichen 
 
 - **Handauswahl.** Übe je nach Stück mit einer Hand, mit beiden Händen oder alle Noten.
 - **Übungsphrasen.** Wähle in geeigneten Stücken einen kurzen Abschnitt mit einem eigenen Übungsziel und, wo möglich, einer Hand.
+- **Eigene Passage.** Wähle in jedem Katalogstück selbst den ersten und letzten Takt. PianoLes wiederholt die Passage, bis du pausierst, und zeigt die Punktzahl der vorigen Runde.
 - **Bildschirmklavier.** Spiele mit mehreren Fingern gleichzeitig auf der Tastatur in der App.
 - **Mikrofon.** Lass PianoLes deinem akustischen oder digitalen Klavier zuhören. Die Erkennung ist eine Schätzung, besonders bei Akkorden.
 - **Tastenfokus.** Mit dem Tastenfokus bekommen die benötigten Bildschirmtasten mehr Platz. Auf breiten Bildschirmen liegen Tonleitern für die linke Hand vollständig links und für die rechte Hand vollständig rechts, auch mit Tastenfokus. Auf breiten Bildschirmen bleibt die Tastatur zentriert und wächst auf bis zu 88 Klaviertasten (A0–C8).
