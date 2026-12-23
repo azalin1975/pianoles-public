@@ -9,6 +9,7 @@ All versions recorded in the project history, including test and preparation bui
 
 | Version | Completed changes |
 | --- | --- |
+| 0.28.0 | Choose **Your own passage** in any catalogue piece by setting the first and last bar. PianoLes repeats it automatically until you pause and shows the score of the previous round. Use **Menu → Check your input** before you practise to see which notes come in through the microphone or your MIDI keyboard, with tips if something is not picked up properly. |
 | 0.27.5 | On wide screens the keyboard stays centered and expands to 88 keys (A0–C8). Keys beyond this range appear only when the music requires them. Music credits and license information are clearer. |
 | 0.27.4 | When you play a note on time, it glows gold in both the falling notes and sheet music views. The glow disappears when you release the key or the note ends. The gold cue for the next key has been removed. |
 | 0.27.3 | The Android version for Google Play contains less executable code. R8 removes unused code and shortens internal names. Each build checks that scores, translations and lesson files are included unchanged. |

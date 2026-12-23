@@ -9,6 +9,7 @@ Toutes les versions documentées dans l’historique du projet, y compris les ve
 
 | Version | Modifications réalisées |
 | --- | --- |
+| 0.28.0 | Choisis **Votre propre passage** dans chaque morceau du catalogue en indiquant la première et la dernière mesure. PianoLes le répète automatiquement jusqu’à la pause et affiche le score du tour précédent. Avant de t’exercer, **Menu → Vérifier l’entrée** te montre les notes reçues par le microphone ou ton clavier MIDI, avec des conseils si quelque chose est mal reconnu. |
 | 0.27.5 | Sur les écrans larges, le clavier reste centré et peut afficher les 88 touches du piano (la 0 à do 8). Les touches au-delà de cette plage apparaissent uniquement si le morceau les exige. Les sources et les licences des morceaux sont mieux expliquées. |
 | 0.27.4 | Quand tu joues une note au bon moment, elle s’illumine en doré dans les notes descendantes comme sur la partition. La lueur disparaît dès que tu relâches la touche ou que la note se termine. Le repère doré de la prochaine touche a été supprimé. |
 | 0.27.3 | La version Android pour Google Play contient moins de code exécutable. R8 supprime le code inutilisé et raccourcit les noms internes. Chaque compilation vérifie que les partitions, les traductions et les fichiers des leçons sont inclus sans modification. |

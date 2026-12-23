@@ -9,6 +9,7 @@ Overzicht van alle versies die in de projectgeschiedenis zijn vastgelegd, inclus
 
 | Versie | Afgeronde wijzigingen |
 | --- | --- |
+| 0.28.0 | Kies in elk catalogusstuk een **Eigen fragment** met je eerste en laatste maat. PianoLes herhaalt het automatisch tot je pauzeert en toont de score van de vorige ronde. Met **Menu → Invoer controleren** zie je vóór het oefenen welke noten de microfoon of je MIDI-klavier doorgeeft, met tips als er iets niet goed binnenkomt. |
 | 0.27.5 | Op brede schermen staat het klavier in het midden en groeit het mee tot 88 toetsen (A0–C8). Alleen als de muziek dat vereist, verschijnen toetsen buiten dit bereik. De bron- en licentievermeldingen zijn verduidelijkt. |
 | 0.27.4 | Speel je een noot op tijd, dan licht ze goud op bij de vallende noten en in de bladmuziek. De gloed verdwijnt zodra je de toets loslaat of de noot eindigt. De gouden aanwijzing voor de volgende toets is verwijderd. |
 | 0.27.3 | De Android-versie voor Google Play bevat minder uitvoerbare code. R8 verwijdert ongebruikte code en verkort interne namen. Bij elke build controleert PianoLes of de partituren, vertalingen en lesbestanden ongewijzigd zijn meegeleverd. |
